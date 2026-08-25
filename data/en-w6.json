@@ -1,0 +1,217 @@
+{
+"course": "en",
+"w": 6,
+"title": "Reading and writing papers",
+"days": [
+{
+  "d": 31,
+  "w": 6,
+  "title": "IMRAD: qué va en cada sección",
+  "rule": {
+    "h": "Introduction, Methods, Results and Discussion: cada sección tiene su contenido fijo y su tiempo verbal fijo",
+    "body": "La Introduction va en presente para lo que se sabe y en present perfect para lo que se ha publicado, y termina siempre con el objetivo. Methods y Results van en pasado, casi siempre en pasiva, y no interpretan nada. La Discussion vuelve al presente para explicar qué significan tus hallazgos.",
+    "pairs": [
+      ["Methods en presente: Patients are randomized to two groups", "Methods en pasado: Patients were randomized to two groups"],
+      ["Results interpretando: The results were excellent and confirm our hypothesis", "Results con datos: The mean Constant score was 82 points"],
+      ["Discussion en pasado: Reverse arthroplasty was a reliable option in these patients", "Discussion en presente: Reverse arthroplasty is a reliable option in these patients"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"¿En qué tiempo verbal se escribe casi toda la sección de Methods?","opts":["Present simple","Past simple, muy a menudo en pasiva","Present perfect continuous"],"a":1,"why":"Methods cuenta lo que hiciste una vez y ya terminó, por eso va en pasado."},
+    {"t":"mc","q":"¿Con qué frase termina casi siempre la Introduction de un paper clínico?","opts":["The purpose of this study was to evaluate the results of biceps tenodesis","Our results were excellent in all patients","Patients were randomized to two treatment groups"],"a":0,"why":"La Introduction se estrecha desde el problema general hasta el objetivo concreto."},
+    {"t":"tr","q":"El objetivo de este estudio fue evaluar los resultados de la tenodesis del bíceps a los dos años.","a":["The purpose of this study was to evaluate the outcomes of biceps tenodesis at two years.","The aim of this study was to assess the outcomes of biceps tenodesis at two years."],"why":"En inglés esta frase va en pasado porque el estudio ya se hizo."},
+    {"t":"fix","q":"In the Methods we describe the patients that are included between 2019 and 2023.","a":["In the Methods we describe the patients who were included between 2019 and 2023."],"why":"Para personas se usa \"who\" y la inclusión ya ocurrió, así que va en pasado pasivo."},
+    {"t":"listen","q":"The Methods section describes what you did, and the Results section describes what you found.","a":["The Methods section describes what you did, and the Results section describes what you found."],"why":"Es la frase que te evita meter resultados dentro de Methods."},
+    {"t":"fix","q":"In the Discussion we explain what mean our findings.","a":["In the Discussion we explain what our findings mean."],"why":"En inglés la pregunta indirecta mantiene el orden sujeto-verbo, sin inversión."},
+    {"t":"mc","q":"¿En qué sección va la frase \"Three patients were lost to follow-up\"?","opts":["Introduction","Results","Discussion"],"a":1,"why":"Es un dato del seguimiento, y todos los datos viven en Results."},
+    {"t":"tr","q":"En la discusión comparamos nuestros resultados con los de series previas.","a":["In the Discussion we compare our results with those of previous series.","In the Discussion we compare our results with those reported in previous series."],"why":"La Discussion va en presente porque interpreta, y \"those\" evita repetir \"results\"."},
+    {"t":"listen","q":"The Introduction moves from the general problem to your specific question.","a":["The Introduction moves from the general problem to your specific question."],"why":"Es la regla del embudo que ordena los tres párrafos de la Introduction."},
+    {"t":"mc","q":"El present perfect en la Introduction sirve para ___","opts":["resumir lo que se ha publicado hasta hoy","contar lo que hiciste tú en este estudio","dar tu opinión sobre tus resultados"],"a":0,"why":"El present perfect conecta la literatura previa con el momento en que escribes."}
+  ],
+  "vocab": [
+    ["purpose of the study", "objetivo del estudio"],
+    ["background", "antecedentes / contexto"],
+    ["findings", "hallazgos"],
+    ["outcome", "resultado clínico"],
+    ["previous series", "series previas"],
+    ["lost to follow-up", "perdido en el seguimiento"]
+  ],
+  "mission": "Coge tu manuscrito de cúbito varo y escribe en inglés una sola frase que resuma cada una de las cuatro secciones IMRAD. Si alguna te sale de tres líneas, la sección no está clara todavía."
+},
+{
+  "d": 32,
+  "w": 6,
+  "title": "El abstract: una frase por sección",
+  "rule": {
+    "h": "Un abstract estructurado son cinco frases fijas, y cada una tiene su fórmula",
+    "body": "Background dice por qué importa el problema, en presente. Purpose va en pasado con \"The purpose of this study was to...\". Methods dice el diseño, los pacientes y la variable principal. Results da números, no adjetivos. Conclusion responde exactamente a la pregunta del Purpose, sin añadir nada nuevo.",
+    "pairs": [
+      ["The objective of the present work is to make a study about cubitus varus", "The purpose of this study was to evaluate correction accuracy in cubitus varus"],
+      ["Twenty-two patients were operated between 2018 and 2023", "Twenty-two patients underwent surgery between 2018 and 2023"],
+      ["In conclusion, the results of our study are very good", "In conclusion, three-dimensional planning provided accurate correction of the deformity"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"La frase de Background de un abstract va normalmente en ___","opts":["present simple","past continuous","future simple"],"a":0,"why":"El contexto del problema sigue siendo verdad hoy, por eso va en presente."},
+    {"t":"tr","q":"El objetivo de este estudio fue comparar la osteotomía planificada en 3D con la técnica convencional.","a":["The purpose of this study was to compare 3D-planned osteotomy with the conventional technique.","The aim of this study was to compare three-dimensional planned osteotomy with the conventional technique."],"why":"Es la fórmula de Purpose que se repite igual en casi todas las revistas de hombro y codo."},
+    {"t":"fix","q":"Twenty-two patients with cubitus varus were operated between 2018 and 2023.","a":["Twenty-two patients with cubitus varus underwent surgery between 2018 and 2023.","Twenty-two patients with cubitus varus were operated on between 2018 and 2023."],"why":"\"Operate\" pide la preposición \"on\", y en registro de revista se prefiere \"underwent surgery\"."},
+    {"t":"listen","q":"The purpose of this study was to compare two techniques of biceps tenodesis.","a":["The purpose of this study was to compare two techniques of biceps tenodesis."],"why":"Frase modelo de Purpose que puedes copiar cambiando solo el final."},
+    {"t":"fix","q":"The purpose of this study is to evaluate the results of subpectoral biceps tenodesis.","a":["The purpose of this study was to evaluate the results of subpectoral biceps tenodesis."],"why":"En el abstract el objetivo se escribe en pasado porque el estudio ya está hecho."},
+    {"t":"tr","q":"Se incluyeron treinta y cuatro hombros con rotura masiva del manguito rotador.","a":["Thirty-four shoulders with massive rotator cuff tears were included.","Thirty-four shoulders with a massive rotator cuff tear were included."],"why":"Methods del abstract va en pasiva y sin \"we\", para dejar el foco en los pacientes."},
+    {"t":"mc","q":"___ patients were available for final follow-up at a minimum of two years.","opts":["Thirty-one","31","Thirty one"],"a":0,"why":"Una cifra que abre la frase se escribe con letras y con guion en las decenas."},
+    {"t":"listen","q":"The mean Constant score improved from forty-one to seventy-nine points at final follow-up.","a":["The mean Constant score improved from forty-one to seventy-nine points at final follow-up.","The mean Constant score improved from 41 to 79 points at final follow-up."],"why":"Los Results del abstract se cuentan así: media, valor inicial, valor final y momento."},
+    {"t":"tr","q":"No hubo diferencias significativas entre los dos grupos en cuanto al dolor.","a":["There was no significant difference between the two groups in terms of pain.","There were no significant differences between the two groups in terms of pain."],"why":"El inglés dice \"the two groups\" donde el español dice \"ambos grupos\"."},
+    {"t":"mc","q":"¿Cuál de estas frases sirve como Conclusion de un abstract?","opts":["Subpectoral tenodesis provided reliable pain relief at two years","We are the first group in the country to use this technique","Further studies about the shoulder are always necessary"],"a":0,"why":"La Conclusion responde a la pregunta del objetivo con lo que tus datos permiten decir."}
+  ],
+  "vocab": [
+    ["to undergo surgery", "ser intervenido"],
+    ["mean", "media / promedio"],
+    ["follow-up period", "periodo de seguimiento"],
+    ["to enroll", "reclutar / incluir en el estudio"],
+    ["consecutive patients", "pacientes consecutivos"],
+    ["primary outcome measure", "variable principal"]
+  ],
+  "mission": "Escribe hoy el abstract de tu paper de tenodesis del bíceps en cinco frases, una por sección, sin mirar ningún modelo. Luego cuenta las palabras: si pasas de 250, sobra Background."
+},
+{
+  "d": 33,
+  "w": 6,
+  "title": "Describir los métodos: la voz pasiva",
+  "rule": {
+    "h": "Methods se escribe en pasado y en pasiva: were included, were excluded, were randomized, were assessed",
+    "body": "En Methods el protagonista es el paciente o la medida, no tú, así que el verbo va en pasiva y desaparece el \"we\". Los criterios se enuncian con \"Patients were excluded if they had...\". Y todo lo que se midió necesita decir quién lo midió, cuántas veces y con qué fiabilidad.",
+    "pairs": [
+      ["We included 34 patients that had a massive tear", "Thirty-four patients with a massive tear were included"],
+      ["The patients were excluded if they have previous surgery", "Patients were excluded if they had undergone previous surgery"],
+      ["Two observers measured the angle two times", "Two independent observers measured the angle on two occasions"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Patients ___ randomized to arthroscopic or open tenodesis.","opts":["are","were","have been"],"a":1,"why":"La aleatorización ocurrió una vez y en un momento cerrado del pasado."},
+    {"t":"fix","q":"We excluded the patients that have less than two years of follow-up.","a":["Patients with less than two years of follow-up were excluded."],"why":"El criterio se enuncia en pasiva y en pasado, sin sujeto personal."},
+    {"t":"tr","q":"Se excluyeron los pacientes con cirugía previa del codo.","a":["Patients with previous elbow surgery were excluded.","Patients who had undergone previous elbow surgery were excluded."],"why":"El impersonal español \"se excluyeron\" se traduce por pasiva inglesa."},
+    {"t":"listen","q":"All radiographs were assessed by two independent observers blinded to the treatment group.","a":["All radiographs were assessed by two independent observers blinded to the treatment group."],"why":"Frase completa de fiabilidad: quién midió, cuántos eran y qué no sabían."},
+    {"t":"mc","q":"La fiabilidad interobservador se cuantifica con ___","opts":["the intraclass correlation coefficient","the standard deviation","the odds ratio"],"a":0,"why":"El coeficiente de correlación intraclase mide acuerdo entre observadores, no dispersión ni riesgo."},
+    {"t":"tr","q":"La fiabilidad interobservador se evaluó con el coeficiente de correlación intraclase.","a":["Inter-rater reliability was assessed using the intraclass correlation coefficient.","Interobserver reliability was assessed using the intraclass correlation coefficient."],"why":"\"Assessed using\" es la colocación estándar para decir con qué herramienta se midió."},
+    {"t":"fix","q":"The carrying angle was measured for two independent observers on the preoperative radiographs.","a":["The carrying angle was measured by two independent observers on the preoperative radiographs."],"why":"El agente de una pasiva inglesa va con \"by\", nunca con \"for\"."},
+    {"t":"listen","q":"Written informed consent was obtained from all patients before enrollment in the study.","a":["Written informed consent was obtained from all patients before enrollment in the study."],"why":"Es la frase de consentimiento que toda revista pide en el primer párrafo de Methods."},
+    {"t":"mc","q":"___ approval was obtained before the beginning of the study.","opts":["Institutional review board","Editorial board","Peer review"],"a":0,"why":"El comité que aprueba un estudio clínico es el institutional review board."},
+    {"t":"tr","q":"Los pacientes fueron aleatorizados a tenodesis subpectoral o a tenotomía.","a":["Patients were randomized to subpectoral tenodesis or tenotomy.","Patients were randomly assigned to subpectoral tenodesis or tenotomy."],"why":"\"Randomized to\" lleva siempre la preposición \"to\" delante del brazo del estudio."}
+  ],
+  "vocab": [
+    ["inclusion criteria", "criterios de inclusión"],
+    ["exclusion criteria", "criterios de exclusión"],
+    ["inter-rater reliability", "fiabilidad interobservador"],
+    ["blinded observer", "observador cegado"],
+    ["informed consent", "consentimiento informado"],
+    ["institutional review board", "comité de ética"]
+  ],
+  "mission": "Reescribe hoy en inglés, en pasiva y en pasado, los criterios de inclusión y exclusión de tu estudio de cúbito varo. Ninguna de las frases puede empezar por \"We\"."
+},
+{
+  "d": 34,
+  "w": 6,
+  "title": "Resultados, figuras y tablas",
+  "rule": {
+    "h": "Los resultados se cuentan en pasado y sin interpretarlos, pero las figuras y tablas se citan en presente",
+    "body": "El dato va en pasado: \"pain decreased\", \"the two groups did not differ\". La figura, en cambio, existe ahora mismo delante del lector: \"as shown in Figure 2\", \"Table 1 summarizes the demographic data\". Y el adjetivo es \"significant\" con adverbio \"significantly\": \"significative\" no existe en inglés.",
+    "pairs": [
+      ["The pain was significative better in group A", "Pain was significantly lower in group A"],
+      ["As it is shown in the Figure 2, the correction was maintained", "As shown in Figure 2, the correction was maintained"],
+      ["There were no significant differences between both groups", "There was no significant difference between the two groups"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"___ in the Constant score was observed at six months.","opts":["A significant increase","A significative increase","An increase significant"],"a":0,"why":"El adjetivo inglés es \"significant\" y va delante del sustantivo."},
+    {"t":"fix","q":"The two groups didn't differ significative in the carrying angle.","a":["The two groups did not differ significantly in the carrying angle."],"why":"Aquí modificas un verbo, así que necesitas el adverbio, y en un paper no se usan contracciones."},
+    {"t":"tr","q":"El ángulo de carga mejoró de quince grados de varo a siete grados de valgo.","a":["The carrying angle improved from fifteen degrees of varus to seven degrees of valgus.","The carrying angle improved from 15 degrees of varus to 7 degrees of valgus."],"why":"El cambio entre dos valores se da siempre con la estructura fija \"from\" más \"to\"."},
+    {"t":"listen","q":"Mean forward elevation increased from ninety degrees to one hundred fifty degrees.","a":["Mean forward elevation increased from ninety degrees to one hundred fifty degrees.","Mean forward elevation increased from 90 degrees to 150 degrees."],"why":"El inglés americano dice \"one hundred fifty\", sin la conjunción que pone el británico."},
+    {"t":"mc","q":"Table 1 ___ the demographic data of both cohorts.","opts":["summarizes","resumes","is summarizing"],"a":0,"why":"\"Resume\" en inglés significa reanudar, así que es un falso amigo peligroso aquí."},
+    {"t":"tr","q":"Como se muestra en la Figura 2, la corrección se mantuvo al año de la cirugía.","a":["As shown in Figure 2, the correction was maintained at one year after surgery.","As shown in Figure 2, the correction was maintained one year after surgery."],"why":"\"As shown in\" no lleva sujeto ni verbo auxiliar delante, a diferencia del español."},
+    {"t":"fix","q":"As it is showed in the Table 3, three patients had a reoperation.","a":["As shown in Table 3, three patients underwent reoperation."],"why":"Las tablas y figuras se citan sin artículo y el participio correcto es \"shown\"."},
+    {"t":"listen","q":"There was no significant difference in the rate of complications between the two groups.","a":["There was no significant difference in the rate of complications between the two groups."],"why":"Es la frase negativa más repetida de toda la sección de Results."},
+    {"t":"mc","q":"¿Qué NO debe aparecer nunca en la sección de Results?","opts":["la explicación de por qué crees que ocurrió","la media y la desviación estándar","el número de pacientes perdidos en el seguimiento"],"a":0,"why":"La interpretación pertenece a la Discussion y en Results delata al autor novato."},
+    {"t":"tr","q":"La puntuación de dolor fue significativamente menor en el grupo de tenodesis.","a":["The pain score was significantly lower in the tenodesis group.","Pain scores were significantly lower in the tenodesis group."],"why":"Para una puntuación se dice \"lower\" y no \"less\", porque es un valor en una escala."}
+  ],
+  "vocab": [
+    ["a significant increase", "un aumento significativo"],
+    ["to differ", "diferir / ser distinto"],
+    ["to summarize", "resumir"],
+    ["standard deviation", "desviación estándar"],
+    ["baseline", "valor inicial / preoperatorio"],
+    ["reoperation rate", "tasa de reintervención"]
+  ],
+  "mission": "Abre la Tabla 1 de tu manuscrito de cúbito varo y escribe tres frases en inglés que la describan sin repetir ni un número de la tabla. Cada frase debe empezar de una forma distinta."
+},
+{
+  "d": 35,
+  "w": 6,
+  "title": "Verbos de cita, discusión y limitaciones",
+  "rule": {
+    "h": "El verbo con el que citas dice cuánto te crees lo que citas, y las limitaciones se declaran de frente",
+    "body": "\"Reported\" y \"found\" son neutros, \"demonstrated\" y \"showed\" implican evidencia sólida, \"suggested\" deja la puerta abierta. Para contrastar usas \"in contrast to\" y para coincidir \"consistent with\". El párrafo de limitaciones empieza siempre igual: \"Our study has several limitations\", y luego First, Second, Third.",
+    "pairs": [
+      ["Smith and colleagues affirm that tenodesis is better", "Smith and colleagues reported better outcomes after tenodesis"],
+      ["In contrast with the study of Denard, our patients were younger", "In contrast to the study by Denard, our patients were younger"],
+      ["Our work presents various limitations", "Our study has several limitations"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"¿Cuál de estos verbos de cita implica la evidencia MÁS fuerte?","opts":["suggested","reported","demonstrated"],"a":2,"why":"\"Demonstrated\" afirma que el trabajo citado probó algo, y por eso se usa con cuidado."},
+    {"t":"mc","q":"Boileau ___ that subpectoral tenodesis reduces the risk of a Popeye deformity.","opts":["reported","affirmed","said"],"a":0,"why":"\"Reported\" es el verbo neutro estándar y los otros dos suenan a conversación, no a paper."},
+    {"t":"tr","q":"Varios autores han descrito buenos resultados con la osteotomía en cuña de sustracción lateral.","a":["Several authors have reported good results with lateral closing-wedge osteotomy.","Several authors have reported good outcomes with lateral closing-wedge osteotomy."],"why":"El present perfect conecta la literatura acumulada con el momento en que escribes."},
+    {"t":"fix","q":"In contrast with the study of Denard, our patients were younger and more active.","a":["In contrast to the study by Denard, our patients were younger and more active."],"why":"La locución fija es \"in contrast to\" y la autoría de un estudio se marca con \"by\"."},
+    {"t":"listen","q":"Our findings are consistent with those reported by previous authors.","a":["Our findings are consistent with those reported by previous authors."],"why":"\"Consistent with\" es la fórmula para coincidir sin decir que confirmas nada."},
+    {"t":"tr","q":"Nuestro estudio tiene varias limitaciones: la primera es el diseño retrospectivo.","a":["Our study has several limitations. First, the design was retrospective.","Our study has several limitations; the first is its retrospective design."],"why":"El inglés parte esa frase en dos y ordena las limitaciones con First, Second, Third."},
+    {"t":"fix","q":"This results suggest that the 3D planning improve the accuracy of the correction.","a":["These results suggest that 3D planning improves the accuracy of the correction."],"why":"El demostrativo concuerda en plural y el sustantivo incontable no lleva artículo."},
+    {"t":"listen","q":"The main limitation of this study is the small number of patients in each group.","a":["The main limitation of this study is the small number of patients in each group."],"why":"Declarar tú mismo el tamaño muestral desarma el primer comentario del revisor."},
+    {"t":"mc","q":"\"Suggested\" se usa cuando ___","opts":["la evidencia es indirecta o el hallazgo no es definitivo","el estudio citado es un ensayo aleatorizado grande","los autores demostraron una relación causal"],"a":0,"why":"Es el verbo prudente y elegirlo mal te hace prometer más de lo que el dato aguanta."},
+    {"t":"tr","q":"A diferencia de estudios previos, no encontramos ninguna pérdida de corrección al año.","a":["In contrast to previous studies, we did not find any loss of correction at one year.","In contrast to previous studies, no loss of correction was found at one year."],"why":"En la Discussion sí se permite el \"we\" cuando comparas tu trabajo con otros."}
+  ],
+  "vocab": [
+    ["to report", "describir / comunicar en un paper"],
+    ["to demonstrate", "demostrar"],
+    ["to suggest", "sugerir / apuntar a"],
+    ["consistent with", "concordante con"],
+    ["limitation", "limitación"],
+    ["retrospective design", "diseño retrospectivo"]
+  ],
+  "mission": "Escribe hoy el párrafo de limitaciones de tu manuscrito de cúbito varo: tres limitaciones reales, una frase cada una, ordenadas con First, Second y Third. Ninguna puede ser \"faltan más estudios\"."
+},
+{
+  "d": 36,
+  "w": 6,
+  "title": "Revisión: tu abstract y la carta al editor",
+  "rule": {
+    "h": "El abstract y la carta al editor son textos de fórmula: si te las sabes, escribes en media hora lo que antes te costaba una tarde",
+    "body": "La cover letter tiene cuatro movimientos: qué envías, por qué importa, la declaración de que no está publicado en otro sitio y el cierre cortés. La respuesta a revisores contesta comentario por comentario, agradece, dice qué cambiaste y en qué página y línea. Hoy las frases son largas: léelas en voz alta antes de escribir.",
+    "pairs": [
+      ["I send you my paper so that you publish it in your journal", "We are pleased to submit our manuscript for consideration in your journal"],
+      ["We are waiting your answer", "We look forward to hearing from you"],
+      ["We agree with the reviewer and we changed the Methods", "We thank the reviewer for this comment and have revised the Methods accordingly"]
+    ]
+  },
+  "ex": [
+    {"t":"tr","q":"Adjunto le enviamos nuestro manuscrito titulado \"Osteotomía planificada en 3D para el cúbito varo del adulto\" para que sea considerado para publicación en su revista.","a":["Please find enclosed our manuscript entitled \"Three-dimensional planned osteotomy for cubitus varus in adults\" for consideration for publication in your journal.","We are pleased to submit our manuscript entitled \"Three-dimensional planned osteotomy for cubitus varus in adults\" for consideration for publication in your journal."],"why":"\"Please find enclosed\" y \"for consideration\" son las dos fórmulas que abren cualquier cover letter."},
+    {"t":"listen","q":"We confirm that this manuscript has not been published elsewhere and is not under consideration by another journal.","a":["We confirm that this manuscript has not been published elsewhere and is not under consideration by another journal."],"why":"Es la declaración de originalidad que todas las revistas exigen en la carta."},
+    {"t":"fix","q":"All the authors have read and approve the final version of the manuscript and agree with the submission.","a":["All authors have read and approved the final version of the manuscript and agree to its submission."],"why":"El present perfect exige participio en los dos verbos coordinados y \"agree\" pide \"to\"."},
+    {"t":"tr","q":"Agradecemos al revisor este comentario y hemos modificado la sección de Métodos en consecuencia.","a":["We thank the reviewer for this comment and have revised the Methods section accordingly.","We thank the reviewer for this comment and have modified the Methods section accordingly."],"why":"\"Thank someone for something\" y \"accordingly\" al final son el molde de toda respuesta a revisores."},
+    {"t":"mc","q":"¿Cómo se cierra formalmente una carta al editor?","opts":["We look forward to hearing from you","We are waiting your answer","We hope your fast response"],"a":0,"why":"Es la fórmula de cierre fija y las otras dos son calcos del español que suenan a exigencia."},
+    {"t":"listen","q":"The purpose of this study was to compare arthroscopic and open subpectoral biceps tenodesis at a minimum follow-up of two years.","a":["The purpose of this study was to compare arthroscopic and open subpectoral biceps tenodesis at a minimum follow-up of two years."],"why":"Junta la fórmula de Purpose con la manera correcta de dar el seguimiento mínimo."},
+    {"t":"fix","q":"In the revised version we have added a new paragraph in the Discussion, as the reviewer suggest, in the page 12.","a":["In the revised version we have added a new paragraph to the Discussion, as the reviewer suggested, on page 12."],"why":"Se añade algo \"to\" una sección, la cita del revisor va en pasado y la página lleva \"on\"."},
+    {"t":"tr","q":"Treinta y cuatro hombros se evaluaron de forma retrospectiva y no se encontraron diferencias significativas en el ángulo de carga entre los dos grupos.","a":["Thirty-four shoulders were retrospectively assessed, and no significant difference in the carrying angle was found between the two groups.","Thirty-four shoulders were retrospectively reviewed, and no significant difference in the carrying angle was found between the two groups."],"why":"Encadena la pasiva de Methods con la negación de Results en una sola frase de abstract."},
+    {"t":"mc","q":"En la respuesta a los revisores, cada comentario se contesta ___","opts":["por separado, diciendo qué cambiaste y en qué página","con un único párrafo general al final de la carta","solo cuando estás de acuerdo con el revisor"],"a":0,"why":"El editor lee la respuesta comparándola punto por punto con el informe del revisor."},
+    {"t":"listen","q":"We would be grateful if you would consider our revised manuscript for publication in your journal.","a":["We would be grateful if you would consider our revised manuscript for publication in your journal."],"why":"Es el cierre cortés de la carta de reenvío, con doble condicional para bajar el tono."}
+  ],
+  "vocab": [
+    ["manuscript", "manuscrito"],
+    ["cover letter", "carta de presentación"],
+    ["under consideration", "en evaluación en otra revista"],
+    ["to revise accordingly", "modificar en consecuencia"],
+    ["reviewer", "revisor"],
+    ["submission", "envío del manuscrito"]
+  ],
+  "mission": "Escribe hoy entera la cover letter de tu manuscrito de tenodesis del bíceps, con los cuatro movimientos, y pásasela a un colega del servicio para que te diga si suena a carta o a mensaje de WhatsApp."
+}
+]
+}

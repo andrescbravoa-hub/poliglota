@@ -1,0 +1,217 @@
+{
+"course": "en",
+"w": 8,
+"title": "Professional and social fluency",
+"days": [
+{
+  "d": 43,
+  "w": 8,
+  "title": "El email profesional que sí contestan",
+  "rule": {
+    "h": "Un email académico tiene cuatro bloques fijos: asunto útil, quién eres, qué pides, cierre con salida",
+    "body": "El que lee tu email es un cirujano ocupado que no te conoce: el asunto debe decir qué quieres y cuándo, y la primera línea quién eres. Pide una sola cosa por email y hazlo fácil de contestar con un sí o un no. El cierre americano estándar es \"I look forward to hearing from you\", no traducciones del \"quedo a la espera\" español.",
+    "pairs": [
+      ["I am writing you for ask about an observership", "I am writing to ask about an observership"],
+      ["Waiting your answer soon", "I look forward to hearing from you"],
+      ["Dear Doctor, I need information", "Dear Dr. Warner, I am writing to ask about your observership program"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Escribes por primera vez al autor de un paper que no conoces; el saludo correcto es ___","opts":["Dear Dr. Warner,","Hi Ed,","Hello Doctor,"],"a":0,"why":"Con alguien a quien no conoces va Dear más el título y el apellido, nunca el nombre de pila ni un Doctor suelto."},
+    {"t":"mc","q":"El asunto más eficaz para pedir un observership es ___","opts":["Hello from Brazil","Question","Observership request - shoulder and elbow, March 2027"],"a":2,"why":"Un asunto que ya dice qué pides y para cuándo se abre antes y se contesta antes."},
+    {"t":"tr","q":"Le escribo para preguntar si su servicio acepta observadores en 2027.","a":["I am writing to ask whether your department accepts observers in 2027.","I am writing to ask if your department accepts observers in 2027."],"why":"El propósito de un email va en infinitivo simple con to, sin for delante."},
+    {"t":"fix","q":"I am writing you for ask about an observership in your service.","a":["I am writing to ask about an observership in your department.","I'm writing to ask about an observership in your department."],"why":"En inglés no existe for más infinitivo para el propósito y el servicio hospitalario es department o unit, no service."},
+    {"t":"listen","q":"I am currently a shoulder and elbow fellow at Santa Casa de Porto Alegre, in Brazil.","a":["I am currently a shoulder and elbow fellow at Santa Casa de Porto Alegre, in Brazil.","I'm currently a shoulder and elbow fellow at Santa Casa de Porto Alegre, in Brazil."],"why":"Esta es la línea de presentación que vas a reutilizar en cada email que escribas este año."},
+    {"t":"fix","q":"I wait your answer as soon as possible, thanks for all.","a":["I look forward to hearing from you.","I look forward to your reply."],"why":"El calco del quedo a la espera suena exigente y la fórmula neutra en inglés es look forward to hearing from you."},
+    {"t":"tr","q":"Adjunto mi CV y una carta de mi jefe de servicio.","a":["I have attached my CV and a letter from my department head.","I've attached my CV and a letter from my department head."],"why":"En inglés lo adjunto se expresa con el verbo attach en present perfect, no con un adverbio suelto."},
+    {"t":"listen","q":"Thank you for your time, and please let me know if you need any further information.","a":["Thank you for your time, and please let me know if you need any further information."],"why":"Cerrar ofreciendo más información deja la puerta abierta sin sonar insistente."},
+    {"t":"mc","q":"Un mes después nadie te ha contestado; la mejor apertura del recordatorio es ___","opts":["I am sorry for insist, but you did not answer me","I wanted to follow up on my email from last month about an observership","I write you again because I still have no response"],"a":1,"why":"Follow up es el verbo neutro del recordatorio y no acusa al otro de no haber contestado."},
+    {"t":"tr","q":"Si le parece bien, puedo enviarle más detalles sobre mi formación.","a":["If that works for you, I can send you more details about my training.","If that sounds good, I can send you more details about my training."],"why":"If that works for you es la fórmula americana para ofrecer algo sin presionar."}
+  ],
+  "vocab": [
+    ["to reach out", "ponerse en contacto"],
+    ["observership", "estancia de observación"],
+    ["department head", "jefe de servicio"],
+    ["to attach", "adjuntar"],
+    ["to follow up", "hacer seguimiento / recordar"],
+    ["further information", "más información"]
+  ],
+  "mission": "Escribe hoy un email real de doce líneas al autor del último paper de hombro que hayas leído, con asunto concreto, quién eres y una sola pregunta. Guárdalo en borradores y reléelo mañana antes de enviarlo."
+},
+{
+  "d": 44,
+  "w": 8,
+  "title": "Llamadas y videollamadas",
+  "rule": {
+    "h": "Al teléfono no hay cara ni gestos: identifícate, pide repetición sin vergüenza y anuncia lo que haces",
+    "body": "En inglés uno se identifica con \"This is Andres\", nunca con un \"Here is\" calcado del español. Cuando no oyes bien, el problema se atribuye a la línea, no a tu oído: \"you're breaking up\", \"you cut out\". Y hear es oír mientras listen es escuchar con atención: en una llamada mala siempre es hear.",
+    "pairs": [
+      ["Here is Andres Bravo speaking", "This is Andres Bravo"],
+      ["I don't listen you well", "I can't hear you very well"],
+      ["Wait a moment, the line is cutting", "Hold on, you're breaking up"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Contestas una llamada de un hospital de Estados Unidos y te identificas con ___","opts":["This is Andres Bravo, the shoulder and elbow fellow.","Here is Andres Bravo, the shoulder and elbow fellow.","I am Andres Bravo, that is the shoulder and elbow fellow."],"a":0,"why":"Al teléfono el inglés se identifica con This is y el calco Here is no se usa nunca."},
+    {"t":"fix","q":"Sorry, I don't listen you well, the connection is very bad.","a":["Sorry, I can't hear you very well, the connection is bad.","Sorry, I can't hear you very well, the line is bad."],"why":"Listen es escuchar con intención y lo que falla en una llamada es hear, que además va con can't."},
+    {"t":"listen","q":"Sorry, could you say that again? You cut out for a second.","a":["Sorry, could you say that again? You cut out for a second."],"why":"Could you say that again es más suave que un repeat seco y cut out echa la culpa a la conexión."},
+    {"t":"tr","q":"¿Me oyen bien? Creo que tengo el micrófono silenciado.","a":["Can you hear me? I think my microphone is muted.","Can you hear me okay? I think I'm on mute."],"why":"Estar silenciado se dice to be on mute o to be muted, nunca con el verbo silence."},
+    {"t":"mc","q":"No entiendes el apellido de la persona que llama; lo natural es preguntar ___","opts":["Repeat your name, please.","Sorry, how do you spell that?","Say again your name, please."],"a":1,"why":"Con nombres propios se pide deletrear porque repetirlo otra vez no resuelve nada."},
+    {"t":"listen","q":"Let me share my screen so you can see the preoperative X-rays.","a":["Let me share my screen so you can see the preoperative X-rays."],"why":"Anunciar lo que vas a hacer antes de hacerlo evita el silencio incómodo de la videollamada."},
+    {"t":"fix","q":"I think my connection is bad, I go to turn off the camera.","a":["I think my connection is bad, so I'm going to turn off my camera.","My connection is bad, so I'm going to turn off my camera."],"why":"El voy a español es I'm going to y el go to literal no existe con ese sentido."},
+    {"t":"tr","q":"Perdón por interrumpir, pero quería añadir algo sobre ese caso.","a":["Sorry to interrupt, but I wanted to add something about that case.","Sorry to jump in, but I wanted to add something about that case."],"why":"Sorry to interrupt te da el turno de palabra sin que suene grosero en una reunión con varios."},
+    {"t":"mc","q":"Cierras una videollamada de trabajo con ___","opts":["Well, that is all, goodbye and thanks for all.","Finish here, thank you very much.","Thanks, everyone. I'll send you the notes by email, talk soon."],"a":2,"why":"El cierre natural resume el siguiente paso y se despide, en vez de anunciar que la llamada termina."},
+    {"t":"listen","q":"Thanks for making the time, I'll follow up with an email this afternoon.","a":["Thanks for making the time, I'll follow up with an email this afternoon.","Thanks for making the time, I will follow up with an email this afternoon."],"why":"Agradecer el tiempo y dejar claro el siguiente paso es el cierre estándar de cualquier llamada profesional."}
+  ],
+  "vocab": [
+    ["to hang up", "colgar"],
+    ["to be on mute", "estar silenciado"],
+    ["to break up", "cortarse la voz"],
+    ["to spell", "deletrear"],
+    ["to share your screen", "compartir pantalla"],
+    ["Hold on", "espera un momento"]
+  ],
+  "mission": "Llama al buzón de voz de tu propio móvil y grábate treinta segundos presentándote en inglés como si fuera una llamada al coordinador de un fellowship. Escúchalo y comprueba si dijiste This is y no Here is."
+},
+{
+  "d": 45,
+  "w": 8,
+  "title": "Entrevista de fellowship",
+  "rule": {
+    "h": "En la entrevista no se premia el inglés bonito, sino la respuesta concreta y con números",
+    "body": "\"Why this fellowship?\" se contesta uniendo algo específico de ese grupo con lo que tú quieres construir después, no con elogios generales. Los casos difíciles se cuentan en tres pasos: qué pasó, qué hiciste, qué harías distinto. Y cuando te pregunten si tienes dudas, ten dos preguntas preparadas: decir que no es la peor respuesta.",
+    "pairs": [
+      ["I want this fellowship because I need more experience", "I'm applying here because your group does high-volume elbow trauma"],
+      ["I don't have experience in that", "I haven't done many of those on my own yet, but I've assisted in about fifteen"],
+      ["My weak point is that I am perfectionist", "My weakness is that I take on too much myself, so I've been delegating more to the residents"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"La mejor respuesta a \"Why this fellowship?\" es ___","opts":["Because it is one of the best fellowships in the world.","Because your group does high-volume elbow trauma, which is exactly what I want to build in Ecuador.","Because I need to learn more about shoulder and elbow surgery."],"a":1,"why":"Solo la respuesta específica demuestra que has mirado lo que hace ese grupo en concreto."},
+    {"t":"tr","q":"Ahora mismo estoy haciendo un fellowship de hombro y codo en la Santa Casa de Porto Alegre.","a":["I'm currently doing a shoulder and elbow fellowship at Santa Casa de Porto Alegre.","I am currently doing a shoulder and elbow fellowship at Santa Casa de Porto Alegre."],"why":"Currently marca que sigue en curso y evita el pasado que sugeriría que ya lo terminaste."},
+    {"t":"fix","q":"I have interest in your fellowship because I want to learn the reverse prosthesis.","a":["I'm interested in your fellowship because I want to learn more about reverse arthroplasty.","I am interested in your fellowship because I want to learn more about reverse arthroplasty."],"why":"Se dice to be interested in y en inglés americano la prótesis invertida es reverse arthroplasty."},
+    {"t":"listen","q":"Tell me about a difficult case you managed and what you would do differently today.","a":["Tell me about a difficult case you managed and what you would do differently today."],"why":"Es la pregunta que más aparece en entrevistas y conviene reconocerla de oído a la primera."},
+    {"t":"tr","q":"El caso más difícil que llevé fue una fractura-luxación de húmero proximal en un paciente joven.","a":["The most difficult case I managed was a proximal humerus fracture-dislocation in a young patient.","The hardest case I managed was a proximal humerus fracture-dislocation in a young patient."],"why":"To manage a case es llevar un caso y en inglés no se usa to treat para todo el proceso."},
+    {"t":"mc","q":"Para hablar de una debilidad sin hundirte, la estructura correcta es ___","opts":["decir que no tienes ninguna","nombrar una real y decir qué estás haciendo para corregirla","nombrar una virtud disfrazada de defecto"],"a":1,"why":"El entrevistador busca autocrítica con plan de mejora y detecta enseguida la virtud disfrazada."},
+    {"t":"fix","q":"In the last year I did like fifty arthroscopies, more or less, I don't remember well.","a":["Over the past year I've done around fifty shoulder arthroscopies.","In the past year I've done around fifty shoulder arthroscopies."],"why":"Una cifra aproximada dicha con seguridad convence más que la duda repetida al final."},
+    {"t":"listen","q":"Could you tell me what a typical week looks like for the fellows in your unit?","a":["Could you tell me what a typical week looks like for the fellows in your unit?"],"why":"Es una de las dos preguntas que debes llevar preparadas para el final de la entrevista."},
+    {"t":"tr","q":"¿Cuántos casos de codo hace el servicio al año?","a":["How many elbow cases does the department do per year?","How many elbow cases does your unit do each year?"],"why":"Preguntar por el volumen anual demuestra que piensas en tu formación y no solo en el prestigio."},
+    {"t":"mc","q":"Ante \"Do you have any questions for us?\", la peor respuesta es ___","opts":["No, I think everything is clear, thank you.","Could you tell me how the fellows' research time is organized?","What would you expect from me in the first three months?"],"a":0,"why":"No tener preguntas se lee como falta de interés y desaprovecha el único momento en que preguntas tú."}
+  ],
+  "vocab": [
+    ["to apply for", "solicitar / postular a"],
+    ["strengths and weaknesses", "fortalezas y debilidades"],
+    ["caseload", "volumen de casos"],
+    ["to manage a case", "llevar un caso"],
+    ["hands-on", "práctico, con las manos"],
+    ["letter of recommendation", "carta de recomendación"]
+  ],
+  "mission": "Grábate contestando en inglés, sin leer y en menos de dos minutos, a \"Tell me about a difficult case\". Escúchate y cuenta cuántas veces dices more or less o I don't know: esas son las que tienes que sustituir por cifras."
+},
+{
+  "d": 46,
+  "w": 8,
+  "title": "Phrasal verbs de todos los días",
+  "rule": {
+    "h": "Siete phrasal verbs cubren la mitad de tus conversaciones de hospital: follow up, rule out, come across, sort out, run into, look into, work out",
+    "body": "El hispanohablante los evita y usa el verbo latino: dice investigate en vez de look into y discard en vez de rule out. Se entiende, pero suena a traducción. Apréndelos con la preposición pegada y con una frase de tu hospital para cada uno.",
+    "pairs": [
+      ["We discarded a fracture with the CT", "We ruled out a fracture with the CT"],
+      ["I will make the follow up of this patient in three months", "I'll follow up with this patient in three months"],
+      ["The repair resulted well at one year", "The repair worked out well at one year"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"\"The MRI ___ a full-thickness tear\" (descartó)","opts":["ruled out","discarded","took out"],"a":0,"why":"Descartar un diagnóstico es rule out y discard se usa para tirar cosas a la basura."},
+    {"t":"tr","q":"Descartamos una lesión del nervio axilar antes de programar la cirugía.","a":["We ruled out an axillary nerve injury before scheduling surgery.","We ruled out an axillary nerve injury before we scheduled surgery."],"why":"Rule out es el verbo fijo del razonamiento diagnóstico en inglés clínico."},
+    {"t":"fix","q":"I need to make the follow up of that patient next week.","a":["I need to follow up with that patient next week.","I need to follow up on that patient next week."],"why":"Follow up ya es verbo y no necesita make delante como el hacer seguimiento español."},
+    {"t":"listen","q":"I ran into an old classmate from Quito at the congress in Chicago.","a":["I ran into an old classmate from Quito at the congress in Chicago."],"why":"Run into es el encuentro casual y no tiene nada que ver con atropellar."},
+    {"t":"mc","q":"\"I ___ an interesting paper on latissimus transfer yesterday\" (me encontré por casualidad)","opts":["came across","found out","ran over"],"a":0,"why":"Come across es toparse con algo sin buscarlo y find out es enterarse de una información."},
+    {"t":"tr","q":"La secretaria va a resolver el problema con el quirófano del jueves.","a":["The secretary is going to sort out the problem with Thursday's OR.","The secretary will sort out the problem with the operating room on Thursday."],"why":"Sort out es resolver un lío práctico y es mucho más frecuente que solve en el día a día."},
+    {"t":"fix","q":"The residents are investigating about the cause of the infection.","a":["The residents are looking into the cause of the infection.","The residents are investigating the cause of the infection."],"why":"Investigate nunca lleva about y en conversación se prefiere look into."},
+    {"t":"listen","q":"The repair didn't work out, so we converted it into a tendon transfer.","a":["The repair didn't work out, so we converted it into a tendon transfer."],"why":"Work out significa salir bien y es el verbo que usarás al contar un resultado que falló."},
+    {"t":"mc","q":"\"Let's ___ the numbers before we submit the abstract\" (calcular)","opts":["work out","work off","work up"],"a":0,"why":"Work out también significa calcular y work up es el estudio diagnóstico de un paciente."},
+    {"t":"tr","q":"Me topé con tu jefe en el pasillo y quedamos en hablar la semana que viene.","a":["I ran into your boss in the hallway and we agreed to talk next week.","I ran into your boss in the hallway and we said we'd talk next week."],"why":"Run into lleva implícito que no estaba planeado, que es justo lo que dice topar en español."}
+  ],
+  "vocab": [
+    ["to rule out", "descartar"],
+    ["to come across", "encontrarse por casualidad"],
+    ["to sort out", "resolver, arreglar"],
+    ["to run into", "toparse con"],
+    ["to look into", "investigar a fondo"],
+    ["to work out", "salir bien / calcular"]
+  ],
+  "mission": "Escribe hoy en tu libreta una frase real de tu servicio con cada uno de los siete phrasal verbs, con nombre de paciente o de caso dentro. Después dilas en voz alta seguidas, sin mirar."
+},
+{
+  "d": 47,
+  "w": 8,
+  "title": "Idioms, humor y cuándo callárselos",
+  "rule": {
+    "h": "Cuatro idioms te abren puertas en el pasillo y todos te cierran una discusión científica",
+    "body": "Touch base, ballpark figure, on the same page y break the ice son el pegamento del inglés profesional informal. Ojo con las preposiciones: es \"on the same page\", no \"in\", y \"off the top of my head\", no \"of my hat\". En una discusión de paper o ante un público internacional, bájalos: media sala no es nativa y el idiom se pierde.",
+    "pairs": [
+      ["We are in the same page about the protocol", "We're on the same page about the protocol"],
+      ["Give me a number more or less", "Can you give me a ballpark figure?"],
+      ["Let's take contact next week", "Let's touch base next week"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"\"Let's ___ next month to see how the patient is doing\" (retomar el contacto)","opts":["touch base","touch the base","take contact"],"a":0,"why":"Touch base va sin artículo y es la forma normal de acordar un contacto futuro sin fijar fecha."},
+    {"t":"tr","q":"¿Me puedes dar una cifra aproximada del coste del implante?","a":["Can you give me a ballpark figure for the cost of the implant?","Could you give me a ballpark figure for the cost of the implant?"],"why":"Ballpark figure pide una estimación sin comprometer a nadie con el número exacto."},
+    {"t":"fix","q":"I think we are in the same page about the rehab protocol.","a":["I think we're on the same page about the rehab protocol.","I think we are on the same page about the rehab protocol."],"why":"El idiom lleva on y el in es calco directo del estar en la misma página español."},
+    {"t":"listen","q":"I told a bad joke to break the ice and nobody laughed, but the talk went fine.","a":["I told a bad joke to break the ice and nobody laughed, but the talk went fine."],"why":"Break the ice es romper el hielo y aquí aparece en su contexto más frecuente, el inicio de una charla."},
+    {"t":"mc","q":"En la discusión formal de un paper, los idioms ___","opts":["quedan bien porque suenan nativos","es mejor evitarlos porque parte del público no es nativo","son obligatorios para sonar natural"],"a":1,"why":"En un auditorio internacional el idiom se pierde y la frase literal se entiende siempre."},
+    {"t":"tr","q":"Rompí el hielo preguntándole por su servicio antes de hablar del caso.","a":["I broke the ice by asking about his department before we talked about the case.","I broke the ice by asking him about his department before talking about the case."],"why":"El medio con el que haces algo va con by más gerundio, no con un gerundio suelto."},
+    {"t":"fix","q":"Off the top of my hat, I would say around thirty patients a year.","a":["Off the top of my head, I'd say around thirty patients a year.","Off the top of my head, I would say around thirty patients a year."],"why":"El idiom es off the top of my head y con hat no significa nada en inglés."},
+    {"t":"listen","q":"Let's touch base after Thursday's meeting and see where we stand.","a":["Let's touch base after Thursday's meeting and see where we stand."],"why":"See where we stand es cerrar sin comprometerse a una decisión todavía."},
+    {"t":"mc","q":"\"It's not rocket science\" significa ___","opts":["es extremadamente complicado","no es tan difícil como parece","es cosa de ingenieros"],"a":1,"why":"El idiom quita hierro a algo que el otro cree más difícil de lo que es."},
+    {"t":"tr","q":"Para ser sincero, esa pregunta del público me pilló totalmente desprevenido.","a":["To be honest, that question from the audience caught me completely off guard.","To be honest, that question from the audience took me completely by surprise."],"why":"Caught me off guard es la expresión fija para el que te pillan sin preparar la respuesta."}
+  ],
+  "vocab": [
+    ["to touch base", "retomar el contacto"],
+    ["ballpark figure", "cifra aproximada"],
+    ["to break the ice", "romper el hielo"],
+    ["off the top of my head", "así de memoria"],
+    ["to be on the same page", "estar de acuerdo"],
+    ["to catch someone off guard", "pillar desprevenido"]
+  ],
+  "mission": "Elige dos de los idioms de hoy y úsalos hoy mismo por escrito en un mensaje real en inglés, uno en un email de seguimiento y otro en un chat con alguien del congreso. Comprueba después si el otro los usa de vuelta."
+},
+{
+  "d": 48,
+  "w": 8,
+  "title": "Revisión: conversación informal y cierre del curso",
+  "rule": {
+    "h": "El pasillo es más difícil que el atril: frases largas, phrasal verbs, idioms y cero tiempo para pensar",
+    "body": "Hoy se mezcla todo lo de la semana en frases largas y de situación real, del tipo que aparece cuando alguien te para después de tu charla. Recuerda lo básico que todavía falla: se conoce a alguien con meet, se lleva un año en Brasil con present perfect y el hospital se llama algo con \"what's it called\". Y al despedirte, deja abierta la puerta: keep in touch.",
+    "pairs": [
+      ["It was very nice to know you", "It was great to meet you"],
+      ["I am in Brazil since one year", "I've been in Brazil for a year"],
+      ["How is called your hospital?", "What's your hospital called?"]
+    ]
+  },
+  "ex": [
+    {"t":"listen","q":"So what brought you to Porto Alegre, and how long are you planning to stay?","a":["So what brought you to Porto Alegre, and how long are you planning to stay?"],"why":"Es la pregunta doble típica del pasillo y hay que oír las dos partes para no contestar solo la primera."},
+    {"t":"tr","q":"Llevo casi un año aquí y todavía me sorprende lo temprano que empieza el ambulatorio.","a":["I've been here for almost a year and it still surprises me how early the clinic starts.","I have been here for almost a year and I'm still surprised at how early the clinic starts."],"why":"La duración que sigue en curso va con present perfect y for, nunca con presente más since one year."},
+    {"t":"fix","q":"It was very nice to know you, I write you when I arrive to Quito.","a":["It was great to meet you, I'll email you when I get to Quito.","It was great to meet you, I'll write to you when I get to Quito."],"why":"Conocer a alguien por primera vez es meet y llegar a un sitio es get to o arrive in."},
+    {"t":"mc","q":"En una charla de pasillo, a \"How's it going?\" se contesta con ___","opts":["Fine, thank you, and you?","Pretty good, busy week. You?","I am going well, thank you."],"a":1,"why":"El registro informal pide una respuesta corta con algo de contenido y la pregunta devuelta en una sola palabra."},
+    {"t":"listen","q":"I'll follow up with an email so we can sort out the dates for the observership.","a":["I'll follow up with an email so we can sort out the dates for the observership.","I will follow up with an email so we can sort out the dates for the observership."],"why":"Junta los dos phrasal verbs de la semana en la frase con la que se cierra un contacto de congreso."},
+    {"t":"tr","q":"Nos tomamos un café después de la reunión de los jueves y acabamos hablando de fútbol.","a":["We grabbed a coffee after Thursday's meeting and ended up talking about soccer.","We had a coffee after Thursday's meeting and ended up talking about soccer."],"why":"End up más gerundio es acabar haciendo algo sin haberlo planeado."},
+    {"t":"fix","q":"I am in Brazil since one year for make the fellowship of shoulder and elbow.","a":["I've been in Brazil for a year doing a shoulder and elbow fellowship.","I have been in Brazil for a year doing a shoulder and elbow fellowship."],"why":"Aquí se juntan tus tres errores clásicos, el presente por present perfect, el since por for y el for más infinitivo."},
+    {"t":"mc","q":"Te preguntan cuántas prótesis invertidas hacéis al año y no recuerdas la cifra exacta; empiezas con ___","opts":["Off the top of my head, around forty a year.","I don't know exactly the number, sorry.","More or less I think that are forty."],"a":0,"why":"El idiom te deja dar una cifra aproximada sin quedar como alguien que no conoce su propio servicio."},
+    {"t":"tr","q":"Si vienes a Ecuador el año que viene, avísame y te enseño el hospital.","a":["If you come to Ecuador next year, let me know and I'll show you around the hospital.","If you come to Ecuador next year, just let me know and I'll show you around the hospital."],"why":"Show someone around es enseñarle un sitio a alguien, mientras show alone sería enseñar un objeto."},
+    {"t":"listen","q":"It's been great meeting you, let's keep in touch and maybe we can work on something together.","a":["It's been great meeting you, let's keep in touch and maybe we can work on something together."],"why":"Es la despedida completa de congreso, con agradecimiento, contacto futuro y propuesta abierta."}
+  ],
+  "vocab": [
+    ["to end up doing", "acabar haciendo"],
+    ["to keep in touch", "seguir en contacto"],
+    ["to grab a coffee", "tomarse un café"],
+    ["to show someone around", "enseñarle el sitio a alguien"],
+    ["small talk", "charla informal"],
+    ["What brought you here?", "¿Qué te trajo aquí?"]
+  ],
+  "mission": "Busca hoy a alguien del hospital que hable inglés y mantén cinco minutos de conversación sin tema clínico: de dónde eres, cuánto llevas aquí, qué haces el fin de semana. Cierra con keep in touch y comprueba que no has usado ni una sola vez since one year."
+}
+]
+}

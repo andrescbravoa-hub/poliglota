@@ -1,0 +1,217 @@
+{
+"course": "en",
+"w": 1,
+"title": "Sound and rhythm",
+"days": [
+{
+  "d": 1,
+  "w": 1,
+  "title": "Las dos íes: ship y sheep",
+  "rule": {
+    "h": "El inglés tiene dos íes y el español solo una: /ɪ/ corta y floja frente a /iː/ larga y tensa",
+    "body": "Si dices \"sleep\" cuando quieres decir \"slip\", el oído inglés oye otra palabra. La /ɪ/ de \"hip\" es corta y casi tira a \"e\"; la /iː/ de \"heal\" se estira sonriendo. En clínica cambia el sentido: live/leave, fill/feel, hip/heap.",
+    "pairs": [
+      ["live y leave pronunciadas igual", "live /lɪv/ frente a leave /liːv/"],
+      ["fill y feel pronunciadas igual", "fill /fɪl/ frente a feel /fiːl/"],
+      ["this con i larga", "this /ðɪs/ con la i corta y floja"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"¿Cuál de estas palabras lleva la i LARGA /iː/?","opts":["hip","heal","stiff"],"a":1,"why":"\"Heal\" se estira y las otras dos llevan la i corta."},
+    {"t":"mc","q":"El paciente no puede \"lift\" el brazo: ¿qué i lleva \"lift\"?","opts":["la corta /ɪ/","la larga /iː/","la de \"light\""],"a":0,"why":"\"Lift\" lleva i corta y floja, igual que \"stiff\"."},
+    {"t":"listen","q":"She cannot lift her arm above shoulder level.","a":["She cannot lift her arm above shoulder level.","She can not lift her arm above shoulder level."],"why":"\"Lift\" y \"shoulder\" son las dos palabras que se estiran en esta frase."},
+    {"t":"tr","q":"El paciente siente rigidez en el hombro por la mañana.","a":["The patient feels stiffness in the shoulder in the morning.","The patient has shoulder stiffness in the morning."],"why":"\"Stiffness\" lleva la i corta y \"feels\" la larga, en la misma frase."},
+    {"t":"fix","q":"The patient still can't slip on his right shoulder.","a":["The patient still can't sleep on his right shoulder."],"why":"\"Slip\" es resbalar y \"sleep\" es dormir, que es lo que querías decir."},
+    {"t":"listen","q":"He feels a deep pain when he reaches behind his back.","a":["He feels a deep pain when he reaches behind his back."],"why":"\"Feels\", \"deep\" y \"reaches\" llevan las tres la i larga."},
+    {"t":"mc","q":"¿Cuál de estos pares NO opone /ɪ/ y /iː/?","opts":["fill / feel","live / leave","hand / hard"],"a":2,"why":"\"Hand\" y \"hard\" oponen vocales abiertas, no las dos íes."},
+    {"t":"tr","q":"Duerme mal desde hace tres meses por el dolor.","a":["He has been sleeping badly for three months because of the pain.","He hasn't been sleeping well for three months because of the pain."],"why":"\"Sleeping\" con i larga y \"three\" también, dos veces en la misma frase."},
+    {"t":"fix","q":"The physio said he must fill the stretch, not the pain.","a":["The physio said he must feel the stretch, not the pain."],"why":"\"Fill\" es llenar y aquí necesitas \"feel\", que es sentir."},
+    {"t":"listen","q":"Keep your elbow at your side and squeeze the shoulder blades.","a":["Keep your elbow at your side and squeeze the shoulder blades."],"why":"Orden de fisioterapia que vas a repetir mil veces en la consulta."}
+  ],
+  "vocab": [
+    ["stiffness", "rigidez"],
+    ["to lift", "levantar"],
+    ["to reach", "alcanzar / llegar a"],
+    ["sling", "cabestrillo"],
+    ["shoulder blade", "escápula"],
+    ["to squeeze", "apretar / juntar"]
+  ],
+  "mission": "Graba en el móvil estos tres pares leídos en voz alta y luego escúchate: ship/sheep, live/leave, fill/feel. Si no oyes diferencia entre los dos de cada par, todavía estás produciendo una sola i."
+},
+{
+  "d": 2,
+  "w": 1,
+  "title": "Tres aes: cat, cut y cart",
+  "rule": {
+    "h": "Donde el español tiene una sola \"a\", el inglés tiene /æ/, /ʌ/ y /ɑː/",
+    "body": "\"Cap\" (/æ/, boca muy abierta y sonrisa), \"cup\" (/ʌ/, boca relajada y corta) y \"cart\" (/ɑː/, larga y atrás). Palabras que usas a diario dependen de esto: cuff, cast, muscle, trauma. Con una sola \"a\" española quedan las tres iguales.",
+    "pairs": [
+      ["cap y cup pronunciadas igual", "cap /kæp/ frente a cup /kʌp/"],
+      ["ankle con la a española", "ankle /ˈæŋkl/ con la a abierta de cat"],
+      ["cuff dicho como \"caf\"", "cuff /kʌf/, que rima con rough"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"¿Qué palabra lleva la /æ/ de \"cat\"?","opts":["cuff","cast","cut"],"a":1,"why":"\"Cast\" abre la boca como \"cat\" y las otras dos llevan la vocal relajada."},
+    {"t":"mc","q":"\"Rotator cuff\" rima con...","opts":["rough","roof","cough"],"a":0,"why":"\"Cuff\" y \"rough\" comparten la misma vocal corta y relajada."},
+    {"t":"listen","q":"The rotator cuff tear was massive and retracted.","a":["The rotator cuff tear was massive and retracted."],"why":"Frase de quirófano con tres vocales distintas seguidas en cuff, tear y massive."},
+    {"t":"tr","q":"El paciente lleva tres semanas con el yeso.","a":["The patient has had a cast for three weeks.","The patient has been in a cast for three weeks."],"why":"\"Cast\" es el yeso y en inglés se usa con present perfect por la duración."},
+    {"t":"fix","q":"He has a partial tear of the rotator cough.","a":["He has a partial tear of the rotator cuff."],"why":"\"Cough\" es tos y el manguito es \"cuff\"."},
+    {"t":"listen","q":"The muscle belly looks atrophic on the MRI.","a":["The muscle belly looks atrophic on the MRI."],"why":"\"Muscle\" lleva la vocal relajada de \"cup\" y no la a española."},
+    {"t":"mc","q":"¿Cuál NO lleva la vocal de \"cut\" /ʌ/?","opts":["cuff","muscle","cast"],"a":2,"why":"\"Cast\" lleva la vocal abierta y las otras dos la relajada."},
+    {"t":"tr","q":"Pedimos un TAC porque sospechábamos una fractura de la glena.","a":["We ordered a CT scan because we suspected a glenoid fracture.","We ordered a CT because we suspected a fracture of the glenoid."],"why":"\"Ordered a CT scan\" es como se pide una prueba en inglés clínico."},
+    {"t":"fix","q":"The patient can't move the arm because of the mussel spasm.","a":["The patient can't move the arm because of the muscle spasm."],"why":"\"Mussel\" es un mejillón y el músculo es \"muscle\"."},
+    {"t":"listen","q":"He had a hard fall onto an outstretched hand last winter.","a":["He had a hard fall onto an outstretched hand last winter."],"why":"\"Fall onto an outstretched hand\" es el mecanismo que más vas a escribir."}
+  ],
+  "vocab": [
+    ["rotator cuff", "manguito rotador"],
+    ["cast", "yeso"],
+    ["tear", "rotura / desgarro"],
+    ["muscle belly", "vientre muscular"],
+    ["outstretched hand", "mano extendida"],
+    ["to order a scan", "pedir una prueba de imagen"]
+  ],
+  "mission": "Busca en YouTube un vídeo de artroscopia de hombro en inglés y repite en voz alta, justo detrás del narrador, cada vez que diga \"cuff\". Diez repeticiones y paras."
+},
+{
+  "d": 3,
+  "w": 1,
+  "title": "th, h, v: los sonidos que no tienes",
+  "rule": {
+    "h": "th (sorda y sonora), h aspirada y v labiodental: tres sonidos ausentes en español",
+    "body": "\"Think\" lleva la lengua entre los dientes sin voz; \"they\" igual pero con voz. La h de \"humerus\" se aspira de verdad, no es muda. Y \"very\" se hace con labio inferior y dientes, no juntando los labios como en \"berry\".",
+    "pairs": [
+      ["think pronunciado \"sink\"", "think /θɪŋk/ con la lengua entre los dientes"],
+      ["they pronunciado \"dey\"", "they /ðeɪ/ con th sonora"],
+      ["very pronunciado \"berry\"", "very /ˈveri/ con labio y dientes"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"¿Cuál lleva la th SORDA /θ/?","opts":["they","therapy","the"],"a":1,"why":"\"Therapy\" lleva th sorda y las otras dos la sonora."},
+    {"t":"mc","q":"\"Both\" termina en...","opts":["/θ/","/ð/","/t/"],"a":0,"why":"Al final de palabra \"both\" lleva th sorda, sin vibración."},
+    {"t":"listen","q":"I think both shoulders are affected, but the right one is worse.","a":["I think both shoulders are affected, but the right one is worse."],"why":"Tres th seguidas en think, both y the para entrenar la lengua."},
+    {"t":"tr","q":"Creo que la rehabilitación va a llevar tres meses.","a":["I think the therapy will take three months.","I think therapy is going to take three months."],"why":"\"Think\", \"therapy\" y \"three\" llevan las tres la th sorda."},
+    {"t":"fix","q":"Tank you for the referral, doctor.","a":["Thank you for the referral, doctor."],"why":"Sin la th queda \"tank\", que es un tanque."},
+    {"t":"listen","q":"There is thickening of the coracoacromial ligament.","a":["There is thickening of the coracoacromial ligament."],"why":"\"There\" lleva th sonora y \"thickening\" th sorda en la misma frase."},
+    {"t":"mc","q":"¿Qué palabra empieza con h aspirada de verdad?","opts":["hour","humerus","honest"],"a":1,"why":"En \"hour\" y \"honest\" la h es muda y en \"humerus\" se aspira."},
+    {"t":"tr","q":"Este paciente vive con el brazo en cabestrillo desde la cirugía.","a":["This patient has been living with his arm in a sling since surgery.","This patient has been living with the arm in a sling since the surgery."],"why":"\"This\" lleva th sonora y arranca la frase, que es donde más se pierde."},
+    {"t":"fix","q":"We used a very tick suture for the repair.","a":["We used a very thick suture for the repair."],"why":"\"Tick\" es una garrapata y el hilo grueso es \"thick\"."},
+    {"t":"listen","q":"The three of us scrubbed for that revision arthroplasty.","a":["The three of us scrubbed for that revision arthroplasty."],"why":"\"Scrub\" es lavarse para entrar a quirófano y aquí aparece con dos th."}
+  ],
+  "vocab": [
+    ["thickening", "engrosamiento"],
+    ["thumb", "pulgar"],
+    ["to breathe", "respirar"],
+    ["smooth", "liso / suave"],
+    ["referral", "derivación / interconsulta"],
+    ["to scrub", "lavarse para quirófano"]
+  ],
+  "mission": "Lee en voz alta el título y el primer párrafo del abstract de un paper de manguito rotador, exagerando cada th. Grábate y comprueba que no se te ha convertido ninguna en s o en d."
+},
+{
+  "d": 4,
+  "w": 1,
+  "title": "Dónde cae el acento",
+  "rule": {
+    "h": "El acento tónico se mueve respecto al español, y ponerlo mal es lo que más impide que te entiendan",
+    "body": "Las palabras que compartes con el español casi nunca llevan el acento en el mismo sitio. HUmerus, arTHROScopy, radiOGraphy, ANesthesia en británico frente a anesTHEsia en americano. Aprende la palabra con su acento, no solo su ortografía.",
+    "pairs": [
+      ["humérus a la española", "HU-me-rus"],
+      ["artroscópy", "ar-THROS-co-py"],
+      ["ligamént", "LI-ga-ment"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"¿Dónde cae el acento en \"humerus\"?","opts":["HU-me-rus","hu-ME-rus","hu-me-RUS"],"a":0,"why":"En inglés la sílaba fuerte es la primera, al revés que en español."},
+    {"t":"mc","q":"¿Y en \"arthroscopy\"?","opts":["AR-thros-co-py","ar-THROS-co-py","ar-thros-co-PY"],"a":1,"why":"Las palabras en -scopy llevan el acento en la sílaba anterior a -copy."},
+    {"t":"mc","q":"¿Y en \"radiography\"?","opts":["RA-di-o-gra-phy","ra-di-O-gra-phy","ra-di-OG-ra-phy"],"a":2,"why":"Las palabras en -graphy acentúan la sílaba que va justo antes."},
+    {"t":"listen","q":"The arthroscopy showed a SLAP lesion type two.","a":["The arthroscopy showed a SLAP lesion type two."],"why":"Frase de informe operatorio con el acento en la segunda sílaba de arthroscopy."},
+    {"t":"tr","q":"La radiografía muestra una fractura de clavícula.","a":["The X-ray shows a clavicle fracture.","The radiograph shows a fracture of the clavicle."],"why":"En inglés hablado se dice \"X-ray\" mucho más que \"radiograph\"."},
+    {"t":"fix","q":"We decided to do an arthroscopyc repair of the cuff.","a":["We decided to do an arthroscopic repair of the cuff."],"why":"El adjetivo es \"arthroscopic\", con el acento desplazado a la o."},
+    {"t":"listen","q":"Physical therapy starts two weeks after surgery.","a":["Physical therapy starts two weeks after surgery."],"why":"\"Physical therapy\" es el término americano para la rehabilitación."},
+    {"t":"tr","q":"El paciente tiene una lesión del nervio axilar.","a":["The patient has an axillary nerve injury.","The patient has an injury of the axillary nerve."],"why":"En inglés clínico \"injury\" es la lesión traumática y \"lesion\" la imagen o el hallazgo."},
+    {"t":"mc","q":"¿Dónde cae el acento en \"anesthesia\" en inglés americano?","opts":["a-NES-the-sia","an-es-THE-sia","AN-es-the-sia"],"a":1,"why":"La sílaba fuerte es \"the\", que además lleva th sorda."},
+    {"t":"fix","q":"The patient signed the consent before the anestesia.","a":["The patient signed the consent before the anesthesia.","The patient signed the consent before anesthesia."],"why":"En inglés se escribe con th, aunque en español no la lleve."}
+  ],
+  "vocab": [
+    ["humerus", "húmero"],
+    ["clavicle", "clavícula"],
+    ["arthroscopy", "artroscopia"],
+    ["anesthesia", "anestesia"],
+    ["consent form", "consentimiento informado"],
+    ["injury", "lesión traumática"]
+  ],
+  "mission": "Coge diez palabras de tu especialidad en inglés, búscalas en un diccionario con audio y anota la sílaba tónica en mayúsculas en tu libreta. Luego dilas todas seguidas en voz alta dos veces."
+},
+{
+  "d": 5,
+  "w": 1,
+  "title": "Ritmo: lo importante se estira, el resto se aplasta",
+  "rule": {
+    "h": "El inglés no da el mismo tiempo a cada sílaba: comprime todo lo que no es información",
+    "body": "Nombres, verbos y adjetivos se estiran; to, of, for, a, the y can se reducen a una vocal neutra /ə/. Decir cada sílaba con el mismo peso, como en español, es lo que más te marca acento. Practica marcando solo dos o tres palabras fuertes por frase.",
+    "pairs": [
+      ["I want TO GO TO the operating room, todo marcado", "I wanna go t'the operating ROOM"],
+      ["FOR THREE MONTHS con for fuerte", "f'r three MONTHS"],
+      ["a LOT OF PAtients con of fuerte", "a LOT'v PAtients"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"En \"I've been waiting for a scan for three months\", ¿qué palabras se estiran?","opts":["waiting, scan, three, months","for, a, been","I've, for, a"],"a":0,"why":"Se estira lo que lleva información y el resto se aplasta."},
+    {"t":"listen","q":"I've been waiting for an MRI for about three months.","a":["I've been waiting for an MRI for about three months.","I have been waiting for an MRI for about three months."],"why":"Los dos \"for\" se reducen tanto que casi desaparecen al oírlos."},
+    {"t":"tr","q":"Tengo que hablar con el anestesista antes de la cirugía.","a":["I have to talk to the anesthesiologist before surgery.","I need to talk to the anesthesiologist before the surgery."],"why":"\"Have to\" suena \"hafta\" y \"to the\" se come casi entera."},
+    {"t":"fix","q":"Can you tell me how many time you have this pain?","a":["Can you tell me how long you have had this pain?","Can you tell me how long you've had this pain?"],"why":"La duración se pregunta con \"how long\" y present perfect, nunca con \"how many time\"."},
+    {"t":"listen","q":"Let me know if the pain wakes you up at night.","a":["Let me know if the pain wakes you up at night."],"why":"El dolor nocturno es la pregunta clave del manguito y esta es la fórmula fija."},
+    {"t":"mc","q":"¿Cómo suena \"can\" en la frase afirmativa \"I can lift my arm\"?","opts":["/kæn/ fuerte","/kən/ reducido","/keɪn/"],"a":1,"why":"En afirmativa \"can\" se reduce y solo se marca fuerte en \"can't\"."},
+    {"t":"tr","q":"¿Puede levantar el brazo por encima de la cabeza?","a":["Can you lift your arm above your head?","Can you raise your arm above your head?"],"why":"Orden de exploración física que dirás en cada consulta de hombro."},
+    {"t":"fix","q":"The patient come to the clinic for a second opinion.","a":["The patient came to the clinic for a second opinion.","The patient comes to the clinic for a second opinion."],"why":"La tercera persona y el pasado son justo lo que se pierde cuando el ritmo va rápido."},
+    {"t":"listen","q":"I'd like to add one more point about the rehab protocol.","a":["I'd like to add one more point about the rehab protocol.","I would like to add one more point about the rehab protocol."],"why":"Frase de reunión para pedir turno de palabra sin interrumpir."},
+    {"t":"mc","q":"En \"a lot of patients\", ¿cómo suena \"of\"?","opts":["/ɒv/ marcado","/əv/ casi solo una v","como la \"of\" leída a la española"],"a":1,"why":"\"Of\" se reduce hasta quedar casi solo la consonante final."}
+  ],
+  "vocab": [
+    ["to wake up", "despertar(se)"],
+    ["overhead", "por encima de la cabeza"],
+    ["rehab protocol", "protocolo de rehabilitación"],
+    ["second opinion", "segunda opinión"],
+    ["night pain", "dolor nocturno"],
+    ["follow-up", "seguimiento"]
+  ],
+  "mission": "Coge una frase larga de un abstract y léela marcando solo tres palabras fuertes, aplastando el resto. Repite bajando el tiempo total: si tardas lo mismo que leyéndola sílaba a sílaba, todavía no estás reduciendo."
+},
+{
+  "d": 6,
+  "w": 1,
+  "title": "Revisión: por qué lo lees y no lo oyes",
+  "rule": {
+    "h": "El inglés hablado une las palabras, y por eso entiendes el paper pero no la pregunta del congreso",
+    "body": "\"What do you think\" sale como \"whaddaya think\" y \"did you\" como \"didja\". No es descuido: es la norma. Hoy las frases son largas y de situación real, así que léelas primero en voz alta y luego responde.",
+    "pairs": [
+      ["What do you think? palabra por palabra", "whaddaya think?"],
+      ["Did you see the MRI? separado", "didja see the MRI?"],
+      ["a lot of it separado", "a lodda vit"]
+    ]
+  },
+  "ex": [
+    {"t":"listen","q":"What do you think about a reverse arthroplasty in a patient this young?","a":["What do you think about a reverse arthroplasty in a patient this young?"],"why":"Pregunta típica de congreso dicha a velocidad real."},
+    {"t":"mc","q":"\"Did you get the CT?\" dicho rápido suena...","opts":["di-dyou get","didja get","did-you-get"],"a":1,"why":"La d final y la y inicial se funden en un solo sonido."},
+    {"t":"tr","q":"Creo que deberíamos esperar tres meses más antes de decidir si operamos.","a":["I think we should wait three more months before deciding whether to operate.","I think we should wait another three months before we decide whether to operate."],"why":"\"Whether to operate\" es la forma limpia de plantear la duda quirúrgica."},
+    {"t":"fix","q":"How much time do you have this shoulder pain, sir?","a":["How long have you had this shoulder pain, sir?"],"why":"La duración va con \"how long\" y present perfect, no con \"how much time\"."},
+    {"t":"listen","q":"The rotator cuff tear was massive, so we did a superior capsular reconstruction.","a":["The rotator cuff tear was massive, so we did a superior capsular reconstruction."],"why":"Frase de descripción operatoria con vocales largas y cortas mezcladas."},
+    {"t":"mc","q":"¿Dónde cae el acento en \"arthroplasty\"?","opts":["AR-thro-plas-ty","ar-THRO-plas-ty","ar-thro-PLAS-ty"],"a":0,"why":"A diferencia de arthroscopy, aquí la sílaba fuerte es la primera."},
+    {"t":"tr","q":"El dolor lo despierta por la noche y no puede dormir sobre ese lado.","a":["The pain wakes him up at night and he can't sleep on that side.","The pain wakes him up at night and he cannot sleep on that side."],"why":"Junta la i larga de sleep con la reducción de \"and he\"."},
+    {"t":"listen","q":"Both of them had a fall onto an outstretched hand last winter.","a":["Both of them had a fall onto an outstretched hand last winter."],"why":"\"Both of them\" se pega hasta sonar como una sola palabra."},
+    {"t":"fix","q":"I think the therapy is going to take tree months, more or less.","a":["I think the therapy is going to take three months, more or less."],"why":"Sin th, \"three\" se convierte en \"tree\", que es un árbol."},
+    {"t":"tr","q":"¿Le importa si le examino también el otro hombro?","a":["Do you mind if I examine the other shoulder as well?","Do you mind if I also examine the other shoulder?"],"why":"\"Do you mind if\" es la fórmula cortés para pedir permiso en la exploración."}
+  ],
+  "vocab": [
+    ["reverse arthroplasty", "prótesis invertida"],
+    ["to operate on", "operar a"],
+    ["as well", "también"],
+    ["Do you mind if...?", "¿Le importa si...?"],
+    ["massive tear", "rotura masiva"],
+    ["side", "lado"]
+  ],
+  "mission": "Pon un vídeo de una charla de hombro en inglés sin subtítulos durante tres minutos y anota las palabras que se te pegan. Vuelve a verlo con subtítulos y comprueba cuáles eran uniones de palabras y no vocabulario nuevo."
+}
+]
+}

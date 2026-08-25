@@ -1,0 +1,217 @@
+{
+"course": "pt",
+"w": 5,
+"title": "Português clínico I — consulta e exame físico",
+"days": [
+{
+  "d": 25,
+  "w": 5,
+  "title": "Abrir a consulta: o senhor, a senhora",
+  "rule": {
+    "h": "Al paciente se le habla de \"o senhor / a senhora\"; al residente, de \"tu\"",
+    "body": "En Porto Alegre el paciente es siempre \"o senhor\" o \"a senhora\", con el verbo en tercera persona: \"o senhor sente dor onde?\". Al residente y al colega les hablas de \"tu\", con la forma gaúcha \"tu vai\", \"tu viu\". Y la consulta se abre preguntando y callando: \"o que trouxe o senhor aqui hoje?\".",
+    "pairs": [
+      ["O que lhe passa, senhor?", "O que o senhor está sentindo?"],
+      ["Sente-se aqui e conte-me tudo desde o começo.", "Senta aqui e me conta tudo desde o começo."],
+      ["A dor tem seis meses.", "A dor começou há seis meses."]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Bom dia, me chamo Andrés, sou do Grupo de Ombro. ___ aqui hoje?","opts":["O que lhe passa","O que trouxe o senhor","Que tem o senhor"],"a":1,"why":"\"O que trouxe o senhor aqui\" es la fórmula fija con la que un brasileño abre la consulta."},
+    {"t":"fix","q":"O que lhe passa no ombro, senhor?","a":["O que o senhor está sentindo no ombro?","O que o senhor sente no ombro?"],"why":"\"Lhe passa\" es calco de \"qué le pasa\" y en Brasil se pregunta qué está sintiendo."},
+    {"t":"tr","q":"¿Desde cuándo tiene ese dolor en el hombro?","a":["Desde quando o senhor está com essa dor no ombro?","Desde quando o senhor tem essa dor no ombro?"],"why":"\"Estar com dor\" es más brasileño que \"ter dor\" para algo que sigue hasta hoy."},
+    {"t":"listen","q":"O que trouxe a senhora aqui hoje? Me conta desde o começo, sem pressa.","a":["O que trouxe a senhora aqui hoje? Me conta desde o começo, sem pressa."],"why":"La pregunta abierta más \"me conta\" evita que la anamnesis se convierta en interrogatorio."},
+    {"t":"mc","q":"— A senhora já fez fisioterapia? — ___, fiz uns dois meses no posto.","opts":["Já fiz","Fiz já","Tenho feito"],"a":0,"why":"El pretérito perfeito simples cubre lo que en español dirías con \"he hecho\"."},
+    {"t":"fix","q":"Conte-me o senhor como foi que começou a dor.","a":["Me conta como foi que começou a dor.","O senhor pode me contar como começou a dor?"],"why":"La enclisis \"conte-me\" es de Portugal y el pronombre brasileño va delante del verbo."},
+    {"t":"tr","q":"¿Qué le empeora el dolor: mover el brazo o dormir de ese lado?","a":["O que piora a dor: mexer o braço ou dormir desse lado?","O que piora a dor, mexer o braço ou deitar desse lado?"],"why":"\"Piorar\" funciona sin pronombre y \"mexer o braço\" es lo que dice el paciente."},
+    {"t":"listen","q":"A senhora trouxe os exames? Preciso da ressonância e da radiografia de hoje.","a":["A senhora trouxe os exames? Preciso da ressonância e da radiografia de hoje."],"why":"\"Trouxe os exames\" se pregunta antes de examinar y se escribe con x, nunca con qu."},
+    {"t":"mc","q":"Antes de examinar, ___ me dizer que remédio a senhora está tomando?","opts":["a senhora pode","pode a senhora","tu podes"],"a":0,"why":"Con el paciente el sujeto va delante del verbo y el trato nunca baja a \"tu\"."},
+    {"t":"tr","q":"Cuénteme qué pasó, no tenga prisa.","a":["Me conta o que aconteceu, sem pressa.","O senhor me conta o que aconteceu, sem pressa."],"why":"El imperativo con paciente se suaviza usando el presente \"me conta\" en vez de la orden seca."}
+  ],
+  "vocab": [
+    ["a queixa principal", "el motivo de consulta"],
+    ["o que trouxe o senhor aqui", "qué le trae por aquí"],
+    ["piorar", "empeorar"],
+    ["melhorar", "mejorar"],
+    ["há dois meses", "desde hace dos meses"],
+    ["o posto de saúde", "el centro de salud"]
+  ],
+  "mission": "Abre hoy tus tres primeras consultas con la misma frase, \"Bom dia, me chamo Andrés. O que trouxe o senhor aqui hoje?\", y no digas nada más hasta que el paciente termine de contar."
+},
+{
+  "d": 26,
+  "w": 5,
+  "title": "Descrever a dor: tipo, ritmo e escala",
+  "rule": {
+    "h": "En portugués no \"me duele\": duele el hombro, y el dolor irradia PARA",
+    "body": "\"Dói o ombro\", \"sinto uma fisgada\", nunca \"me dói\". La irradiación pide \"para\": \"irradia para o cotovelo\". Para medir, la fórmula fija es \"numa escala de zero a dez, quanto dói agora?\", y el dolor nocturno se pregunta siempre aparte porque es lo que decide la cirugía.",
+    "pairs": [
+      ["Me dói o ombro à noite.", "O ombro dói à noite."],
+      ["A dor irradia ao cotovelo.", "A dor irradia para o cotovelo."],
+      ["A dor é como uma queimadura.", "A dor é em queimação."]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"A dor irradia ___ o cotovelo ou fica parada no ombro?","opts":["a","para","por"],"a":1,"why":"\"Irradiar\" rige \"para\" en portugués y la \"a\" del español no existe aquí."},
+    {"t":"fix","q":"Me dói muito o ombro quando eu durmo desse lado.","a":["Dói muito o ombro quando durmo desse lado.","Sinto muita dor no ombro quando durmo desse lado."],"why":"El verbo \"doer\" en portugués no arrastra el pronombre \"me\" del español."},
+    {"t":"tr","q":"¿El dolor es como un ardor, como un pinchazo o es un dolor sordo?","a":["A dor é em queimação, em fisgada ou é uma dor surda?","A dor é queimação, pontada ou é uma dor surda?"],"why":"Cada tipo de dolor tiene su palabra fija y traducirla del español deja al paciente perdido."},
+    {"t":"listen","q":"Numa escala de zero a dez, quanto dói agora e quanto doía ontem à noite?","a":["Numa escala de zero a dez, quanto dói agora e quanto doía ontem à noite?"],"why":"La escala se abre siempre con \"numa escala de zero a dez\" y se pide un número, no un adjetivo."},
+    {"t":"mc","q":"O senhor ___ de noite por causa da dor?","opts":["acorda","se acorda","desperta-se"],"a":0,"why":"\"Acordar\" no es reflexivo en portugués, al revés del \"despertarse\" español."},
+    {"t":"fix","q":"A dor me molesta mais de noite que de dia.","a":["A dor incomoda mais de noite do que de dia.","A dor me incomoda mais à noite do que de dia."],"why":"\"Molestar\" en portugués suena a agresión y lo que estorba \"incomoda\"."},
+    {"t":"tr","q":"El dolor me despierta cuando me acuesto sobre ese lado.","a":["A dor me acorda quando deito desse lado.","A dor me acorda quando eu deito em cima desse lado."],"why":"\"Deitar desse lado\" es la fórmula con la que el paciente describe el dolor nocturno."},
+    {"t":"listen","q":"Ele sente uma fisgada quando estica o braço para pegar algo na prateleira.","a":["Ele sente uma fisgada quando estica o braço para pegar algo na prateleira."],"why":"\"Fisgada\" es el pinchazo brusco y el paciente la usa sola, sin ningún adjetivo."},
+    {"t":"mc","q":"Essa dor é ___ o dia inteiro ou vai e volta?","opts":["contínua","seguida","de contínuo"],"a":0,"why":"\"Contínua\" es la palabra que el paciente entiende para el dolor que no para."},
+    {"t":"tr","q":"Duele más cuando levanto el brazo por encima de la cabeza.","a":["Dói mais quando levanto o braço acima da cabeça.","Dói mais quando eu levanto o braço acima da cabeça."],"why":"El sujeto se omite y \"acima da cabeça\" es el gesto que define el dolor del manguito."}
+  ],
+  "vocab": [
+    ["a fisgada", "el pinchazo"],
+    ["em queimação", "urente, como ardor"],
+    ["a dor surda", "el dolor sordo"],
+    ["latejante", "pulsátil"],
+    ["a dor noturna", "el dolor nocturno"],
+    ["o formigamento", "el hormigueo"]
+  ],
+  "mission": "En la próxima consulta describe el dolor del paciente en voz alta al residente con las cuatro casillas: tipo, irradiación, ritmo y nota de cero a diez. Si dices \"me dói\", repite la frase entera."
+},
+{
+  "d": 27,
+  "w": 5,
+  "title": "Anatomia do ombro e do cotovelo",
+  "rule": {
+    "h": "La anatomía cambia de forma: úmero sin h, ulna en vez de cúbito, supraespinhal con nh",
+    "body": "El español mete una h que el portugués no tiene (úmero) y cambia cúbito por ulna y omóplato por escápula. Los músculos del manguito acaban en -al: supraespinhal, infraespinhal, subescapular. El labrum se llama \"lábio glenoidal\" o simplemente \"lábio\", y el codo tiene epicôndilo con circunflejo.",
+    "pairs": [
+      ["a fratura do húmero proximal", "a fratura do úmero proximal"],
+      ["a fratura do cúbito e do rádio", "a fratura da ulna e do rádio"],
+      ["o tendão do supraespinoso", "o tendão do supraespinhal"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"A paciente caiu da escada e fraturou o ___ proximal.","opts":["húmero","úmero","osso do braço de cima"],"a":1,"why":"En portugués \"úmero\" va sin h y esa h de más es tu falta de ortografía más frecuente."},
+    {"t":"fix","q":"A fratura do cúbito consolidou bem, mas o húmero ainda dói.","a":["A fratura da ulna consolidou bem, mas o úmero ainda dói."],"why":"\"Cúbito\" no existe en portugués y \"úmero\" pierde la h del español."},
+    {"t":"tr","q":"La rotura afecta al supraespinoso y a la parte alta del subescapular.","a":["A rotura pega o supraespinhal e a parte alta do subescapular.","A ruptura acomete o supraespinhal e a parte alta do subescapular."],"why":"\"Pegar\" es el verbo del quirófano y \"acometer\" el del laudo escrito."},
+    {"t":"listen","q":"O lábio glenoidal está descolado da glenoide desde a borda anterior até embaixo.","a":["O lábio glenoidal está descolado da glenoide desde a borda anterior até embaixo."],"why":"\"Lábio\" y \"glenoide\" son las dos palabras que más se repiten en una artroscopia de inestabilidad."},
+    {"t":"mc","q":"A cabeça longa do bíceps estava luxada para fora do ___.","opts":["sulco","surco","corredor"],"a":0,"why":"El \"surco\" español es \"sulco\" y aquí nombra el corredor bicipital."},
+    {"t":"fix","q":"O nervo cubital passa atrás do epicóndilo medial e incomoda o paciente.","a":["O nervo ulnar passa atrás do epicôndilo medial e incomoda o paciente."],"why":"En portugués el nervio es \"ulnar\" y el epicôndilo lleva circunflejo, no tilde aguda."},
+    {"t":"tr","q":"La fractura de olécranon se fijó con banda de tensión.","a":["A fratura do olécrano foi fixada com banda de tensão.","A fratura de olécrano foi fixada com banda de tensão."],"why":"En portugués es \"olécrano\", sin la n final que le pone el español."},
+    {"t":"listen","q":"A ressonância mostra rotura completa do supraespinhal com retração até a glenoide.","a":["A ressonância mostra rotura completa do supraespinhal com retração até a glenoide.","A ressonância mostra ruptura completa do supraespinhal com retração até a glenoide."],"why":"Es la frase literal de un laudo de hombro y conviene reconocerla de oído sin leerla."},
+    {"t":"mc","q":"O manguito rotador é formado por supraespinhal, infraespinhal, ___ e redondo menor.","opts":["subescapular","subescapularis","escápula"],"a":0,"why":"El músculo se llama \"subescapular\", sin la terminación latina que se usa en inglés."},
+    {"t":"tr","q":"El cabestrillo mantiene el codo pegado al cuerpo durante seis semanas.","a":["A tipoia mantém o cotovelo junto ao corpo por seis semanas.","A tipoia deixa o cotovelo encostado no corpo por seis semanas."],"why":"\"Tipoia\" y \"cotovelo\" no se parecen en nada al español y hay que tenerlas automáticas."}
+  ],
+  "vocab": [
+    ["o úmero", "el húmero"],
+    ["a ulna", "el cúbito"],
+    ["o supraespinhal", "el supraespinoso"],
+    ["o lábio glenoidal", "el labrum"],
+    ["o epicôndilo", "el epicóndilo"],
+    ["o olécrano", "el olécranon"]
+  ],
+  "mission": "Coge el modelo de hombro del servicio y nombra en voz alta diez estructuras en portugués delante del residente, empezando por úmero, glenoide y lábio. Que él te corrija la pronunciación de supraespinhal."
+},
+{
+  "d": 28,
+  "w": 5,
+  "title": "Ordens do exame: levanta, gira, empurra",
+  "rule": {
+    "h": "Las órdenes del examen van en presente y se suavizan con \"pra mim\"",
+    "body": "Con el paciente: \"levante o braço\", \"gire para fora\", \"empurre contra a minha mão\". En el ambulatorio gaúcho se suaviza con presente y con \"pra mim\": \"levanta o braço pra mim\". Y \"avíseme si duele\" es \"me avisa se doer\", con futuro do subjuntivo, nunca \"se dói\".",
+    "pairs": [
+      ["Me avise se dói.", "Me avisa se doer."],
+      ["Relaxe-se o braço, não me ajude.", "Relaxa o braço, não me ajuda."],
+      ["Empurre contra minha mão.", "Empurre contra a minha mão."]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"___ o braço pra mim até onde o senhor conseguir.","opts":["Levanta","Levantar","Se levanta"],"a":0,"why":"En el ambulatorio la orden va en presente y \"pra mim\" la convierte en pedido."},
+    {"t":"fix","q":"Me avise se dói quando eu giro o braço para fora.","a":["Me avisa se doer quando eu girar o braço para fora.","Me avise se doer quando eu girar o braço para fora."],"why":"Tras \"se\" y \"quando\" de condición real el portugués usa futuro do subjuntivo."},
+    {"t":"tr","q":"Empuje contra mi mano y no me deje bajarle el brazo.","a":["Empurre contra a minha mão e não deixe eu baixar o braço.","Empurra contra a minha mão e não deixa eu baixar o braço."],"why":"El posesivo lleva artículo en \"a minha mão\" y el objeto no se duplica como en español."},
+    {"t":"listen","q":"Relaxa o braço, deixa ele solto e não me ajuda a levantar.","a":["Relaxa o braço, deixa ele solto e não me ajuda a levantar."],"why":"\"Deixa solto\" y \"não me ajuda\" son las dos órdenes que ningún paciente cumple a la primera."},
+    {"t":"mc","q":"Agora ___ a mão para fora, como se estivesse mostrando a palma.","opts":["gire","gire-se","dá volta"],"a":0,"why":"\"Gire-se\" pediría que girase el cuerpo entero y aquí solo se mueve la mano."},
+    {"t":"fix","q":"Senta-se aqui na maca e tire a camisa, por favor.","a":["Senta aqui na maca e tira a camisa, por favor.","Sente-se aqui na maca e tire a camisa, por favor."],"why":"El imperativo brasileño es \"senta\" sin pronombre y \"senta-se\" mezcla las dos formas."},
+    {"t":"tr","q":"Dobla el codo noventa grados y pégalo al cuerpo.","a":["Dobra o cotovelo noventa graus e encosta no corpo.","Dobre o cotovelo a noventa graus e encoste no corpo."],"why":"\"Encostar\" es apoyar una cosa contra otra y suena mucho mejor que \"colar\"."},
+    {"t":"listen","q":"Fica de pé, de costas para mim, e levanta os dois braços ao mesmo tempo.","a":["Fica de pé, de costas para mim, e levanta os dois braços ao mesmo tempo."],"why":"\"De costas para mim\" es la orden con la que empieza el examen de la escápula."},
+    {"t":"mc","q":"___ fundo e relaxa o ombro enquanto eu movo o braço.","opts":["Respira","Respire-se","Sopra"],"a":0,"why":"\"Respira fundo\" es un bloque fijo y \"soprar\" sería soplar hacia fuera."},
+    {"t":"tr","q":"Avíseme si le duele cuando le empujo el brazo hacia atrás.","a":["Me avisa se doer quando eu empurrar o braço para trás.","Me avise se doer quando eu empurrar o braço para trás."],"why":"Los dos verbos de la subordinada van en futuro do subjuntivo, doer y empurrar."}
+  ],
+  "vocab": [
+    ["a maca", "la camilla"],
+    ["empurrar", "empujar"],
+    ["encostar", "apoyar, pegar contra"],
+    ["de costas", "de espaldas"],
+    ["solto", "suelto, relajado"],
+    ["me avisa se doer", "avíseme si le duele"]
+  ],
+  "mission": "Haz un examen de hombro entero dando las órdenes solo en portugués, sin gestos y sin español: levanta, gira, empurra, relaxa, me avisa se doer. Apunta las dos órdenes que te salieron mal."
+},
+{
+  "d": 29,
+  "w": 5,
+  "title": "Manobras: Jobe, Neer, apreensão",
+  "rule": {
+    "h": "Las maniobras se \"fazem\" y \"dão positivo\", y al paciente se le \"examina\", no se le \"explora\"",
+    "body": "\"Fiz o teste de Jobe e deu positivo\", \"tem apreensão a noventa graus\". \"Prova\" y \"explorar\" son calcos del español: aquí es \"teste\" o \"manobra\" y \"exame físico\". Y antes de cada maniobra dolorosa se avisa: \"vou fazer um teste que pode doer um pouco\".",
+    "pairs": [
+      ["O teste de Jobe resultou positivo.", "O teste de Jobe deu positivo."],
+      ["Fiz a prova de apreensão do ombro esquerdo.", "Fiz o teste de apreensão do ombro esquerdo."],
+      ["Vou explorar o ombro do senhor agora.", "Vou examinar o ombro do senhor agora."]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"O teste de Jobe ___ positivo dos dois lados.","opts":["deu","resultou","saiu como"],"a":0,"why":"En portugués clínico la maniobra \"dá positivo\" y \"resultar\" es calco del español."},
+    {"t":"fix","q":"Fiz a prova de Neer e o paciente se quixou de dor na frente do ombro.","a":["Fiz o teste de Neer e o paciente se queixou de dor na frente do ombro.","Fiz a manobra de Neer e o paciente se queixou de dor na frente do ombro."],"why":"\"Prova\" es calco de \"prueba\" y \"queixou\" se escribe con qu y con ei."},
+    {"t":"tr","q":"El test de aprensión fue positivo a noventa grados de abducción.","a":["O teste de apreensão foi positivo a noventa graus de abdução.","O teste de apreensão deu positivo a noventa graus de abdução."],"why":"\"Apreensão\" acaba en nasal y \"abdução\" pierde la c del español."},
+    {"t":"listen","q":"Vou fazer um teste que pode doer um pouco, mas é rápido, tá bom?","a":["Vou fazer um teste que pode doer um pouco, mas é rápido, tá bom?"],"why":"Avisar antes evita que el paciente contraiga todo el hombro y falsee la maniobra."},
+    {"t":"mc","q":"No teste de ___ o senhor empurra a palma para cima com o cotovelo esticado.","opts":["Speed","Cozen","gaveta"],"a":0,"why":"El Speed evalúa la porción larga del bíceps con el codo extendido y la palma arriba."},
+    {"t":"fix","q":"O teste de Cozen é para explorar a epicondilite do cotovelo.","a":["O teste de Cozen é para avaliar a epicondilite do cotovelo.","O teste de Cozen serve para avaliar a epicondilite do cotovelo."],"why":"\"Explorar\" es el falso amigo de \"exploración física\" y aquí se dice \"avaliar\"."},
+    {"t":"tr","q":"En el cajón anterior el hombro se desplaza más de la mitad de la cabeza.","a":["Na gaveta anterior o ombro desloca mais da metade da cabeça.","Na gaveta anterior o ombro se desloca mais da metade da cabeça."],"why":"El cajón de la exploración es la \"gaveta\" y el verbo brasileño es \"deslocar\"."},
+    {"t":"listen","q":"No teste de Hawkins ele roda o ombro para dentro a noventa graus de flexão.","a":["No teste de Hawkins ele roda o ombro para dentro a noventa graus de flexão."],"why":"Hawkins se describe siempre con \"rodar para dentro\", que es la rotación interna."},
+    {"t":"mc","q":"O sinal do sulco avalia a ___ inferior do ombro.","opts":["frouxidão","folga","soltura"],"a":0,"why":"\"Frouxidão\" es el término clínico brasileño para la laxitud articular."},
+    {"t":"tr","q":"Le expliqué al residente que el Jobe y el Neer dieron positivo, pero la aprensión no.","a":["Expliquei para o residente que o Jobe e o Neer deram positivo, mas a apreensão não.","Falei para o residente que o Jobe e o Neer deram positivo, mas a apreensão não."],"why":"Los nombres de las maniobras llevan artículo y el verbo concuerda en plural con \"deram\"."}
+  ],
+  "vocab": [
+    ["o teste", "la prueba, el test"],
+    ["dar positivo", "salir positivo"],
+    ["a apreensão", "la aprensión"],
+    ["a gaveta", "el cajón"],
+    ["a frouxidão", "la laxitud"],
+    ["avaliar", "valorar"]
+  ],
+  "mission": "En la próxima consulta de inestabilidad, avisa al paciente con \"vou fazer um teste que pode doer um pouco\" y luego dictale al residente el resultado en portugués: qué maniobra, en qué grados y si deu positivo."
+},
+{
+  "d": 30,
+  "w": 5,
+  "title": "Revisão: explicar o diagnóstico para a família",
+  "rule": {
+    "h": "Todo junto y en frases largas: trato de \"o senhor\", palabras simples y cero jerga",
+    "body": "La familia no entiende \"rotura transfixiante do supraespinhal\", pero sí entiende \"um tendão do ombro que se soltou do osso\". Hoy las frases son largas, con dos o tres ideas encadenadas, como en la consulta de verdad. Entra todo lo de la semana: trato formal, dolor, anatomía, órdenes y maniobras.",
+    "pairs": [
+      ["O senhor tem uma rotura, mas eu lhe explico depois com calma.", "O senhor tem uma rotura, mas eu explico para o senhor depois com calma."],
+      ["A cirurgia dura duas horas e ainda eu não sei se vai precisar de prótese.", "A cirurgia dura duas horas e ainda não sei se vai precisar de prótese."],
+      ["Não se preocupe a senhora, isso não é câncer, é uma artrosis do ombro.", "Fica tranquila, dona Maria, isso não é câncer, é uma artrose do ombro."]
+    ]
+  },
+  "ex": [
+    {"t":"fix","q":"Eu vou explicar para a senhora o que eu vi na ressonância: o tendão do supraespinoso está roto e a dor irradia ao cotovelo.","a":["Vou explicar para a senhora o que vi na ressonância: o tendão do supraespinhal está rompido e a dor irradia para o cotovelo."],"why":"Tres cosas de la semana en una frase: sujeto repetido, nombre del músculo e irradiación con \"para\"."},
+    {"t":"tr","q":"Es como una cuerda que se soltó del hueso: la cirugía la vuelve a coser en su sitio con unas anclas.","a":["É como uma corda que se soltou do osso: a cirurgia costura ela de volta no lugar com umas âncoras.","É como uma corda que se soltou do osso e a cirurgia prende ela de novo no lugar com âncoras."],"why":"La imagen de la cuerda y el hueso hace entender la rotura sin una sola palabra técnica."},
+    {"t":"listen","q":"A cirurgia é por vídeo, por três furinhos, e o senhor vai para casa no mesmo dia.","a":["A cirurgia é por vídeo, por três furinhos, e o senhor vai para casa no mesmo dia."],"why":"\"Por vídeo\" y \"furinhos\" es como el paciente brasileño entiende de verdad una artroscopia."},
+    {"t":"mc","q":"___ que o senhor vai ficar de tipoia por seis semanas e só depois começa a fisioterapia.","opts":["Preciso lhe avisar","Preciso avisar o senhor","Preciso avisar-lhe"],"a":1,"why":"El brasileño evita el \"lhe\" y repite \"o senhor\" como complemento."},
+    {"t":"fix","q":"A senhora não se preocupe, ainda eu não sei se vai precisar de prótese, mas nada é urgente.","a":["A senhora não precisa se preocupar, ainda não sei se vai precisar de prótese, mas nada é urgente.","Fica tranquila, ainda não sei se vai precisar de prótese, mas nada é urgente."],"why":"\"Ainda não\" va junto delante del verbo y el imperativo negativo se suaviza con el paciente."},
+    {"t":"tr","q":"Lo más importante no es la cirugía, es la rehabilitación: si no hace fisioterapia, el hombro se queda duro.","a":["O mais importante não é a cirurgia, é a fisioterapia: se o senhor não fizer fisioterapia, o ombro fica duro.","O mais importante não é a cirurgia, é a reabilitação: se o senhor não fizer fisioterapia, o ombro trava."],"why":"Tras \"se\" de condición futura entra el futuro do subjuntivo \"fizer\"."},
+    {"t":"listen","q":"O senhor não vai poder dirigir nem levantar peso com esse braço durante seis semanas.","a":["O senhor não vai poder dirigir nem levantar peso com esse braço durante seis semanas."],"why":"Es la restricción que la familia siempre pregunta y hay que soltarla de corrido."},
+    {"t":"mc","q":"— Doutor, isso é câncer? — ___, é um desgaste da articulação, que a gente chama de artrose.","opts":["Não, fica tranquila","Não, se preocupe não","Não, fique tranquila a senhora"],"a":0,"why":"La consulta gaúcha tranquiliza primero y explica después, con el imperativo en presente."},
+    {"t":"fix","q":"Eu já expliquei para o filho dela, mas ela não entendeu nada, e o tempo não tinha para repetir tudo.","a":["Já expliquei para o filho dela, mas ela não entendeu nada e não tinha tempo para repetir tudo."],"why":"El complemento adelantado es orden española pura y el sujeto repetido sobra."},
+    {"t":"tr","q":"Antes de irse, ¿me explica con sus palabras lo que entendió de la operación?","a":["Antes de ir embora, o senhor me explica com as suas palavras o que entendeu da cirurgia?","Antes de ir embora, me explica com as suas palavras o que o senhor entendeu da cirurgia?"],"why":"Pedirle que repita lo entendido cierra la consulta y descubre lo que no quedó claro."}
+  ],
+  "vocab": [
+    ["o desgaste", "el desgaste"],
+    ["a artrose", "la artrosis"],
+    ["a âncora", "el ancla, el implante"],
+    ["ficar duro", "quedarse rígido"],
+    ["os furinhos", "los portales de artroscopia"],
+    ["dirigir", "conducir"]
+  ],
+  "mission": "Explica hoy un diagnóstico al paciente y a su acompañante en menos de dos minutos, sin una sola palabra técnica, y cierra con \"me explica com as suas palavras o que o senhor entendeu\". Anota qué parte no habían entendido."
+}
+]
+}

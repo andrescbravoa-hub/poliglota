@@ -1,0 +1,217 @@
+{
+"course": "pt",
+"w": 1,
+"title": "Ordem das palavras e o sujeito oculto",
+"days": [
+{
+  "d": 1,
+  "w": 1,
+  "title": "Solta o \"eu\"",
+  "rule": {
+    "h": "El sujeto ya está dentro del verbo: repetir \"eu\" te delata como hispanohablante",
+    "body": "El brasileño omite el sujeto salvo cuando contrasta o enfatiza. Regla práctica: si ya se sabe quién habla, quita el \"eu\". Solo lo dejas cuando te opones a otro: \"eu acho que sim, mas ele acha que não\".",
+    "pairs": [
+      ["Eu acho que eu preciso pedir uma ressonância.", "Acho que preciso pedir uma ressonância."],
+      ["Eu vou operar e depois eu vou almoçar.", "Vou operar e depois almoço."],
+      ["Eu sou o Andrés, eu sou fellow de ombro.", "Sou o Andrés, fellow de ombro."]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Sou fellow de ombro e ___ na Santa Casa desde fevereiro.","opts":["eu trabalho","trabalho","trabalho eu"],"a":1,"why":"Ya dijiste quién eres, así que el sujeto se sobreentiende y el \"eu\" sobra."},
+    {"t":"fix","q":"Eu acho que eu vou pedir uma ressonância para essa paciente.","a":["Acho que vou pedir uma ressonância para essa paciente.","Eu acho que vou pedir uma ressonância para essa paciente."],"why":"Un solo sujeto por idea: el segundo \"eu\" es calco del español."},
+    {"t":"tr","q":"Creo que necesito hablar con el residente antes de la cirugía.","a":["Acho que preciso falar com o residente antes da cirurgia.","Acho que tenho que falar com o residente antes da cirurgia."],"why":"\"Acho que preciso\" sin sujeto es la forma natural en la que hablaría un brasileño."},
+    {"t":"mc","q":"— Quem opera amanhã, tu ou o chefe? — ___, ele assiste.","opts":["Opero","Eu opero","Opero eu"],"a":1,"why":"Aquí el \"eu\" sí va porque estás contrastándote con el jefe."},
+    {"t":"fix","q":"Eu tô com pressa porque eu tenho ambulatório às oito.","a":["Tô com pressa porque tenho ambulatório às oito.","Estou com pressa porque tenho ambulatório às oito."],"why":"Dos verbos en primera persona no necesitan dos sujetos."},
+    {"t":"listen","q":"Hoje atendo no ambulatório de manhã e opero à tarde.","a":["Hoje atendo no ambulatório de manhã e opero à tarde."],"why":"Frase completa sin un solo sujeto explícito, que es lo normal en portugués."},
+    {"t":"tr","q":"Trabajo por la mañana en la consulta y opero por la tarde.","a":["Trabalho de manhã no ambulatório e opero à tarde.","De manhã trabalho no ambulatório e à tarde opero."],"why":"\"Ambulatório\" es la consulta externa y no lleva sujeto delante."},
+    {"t":"mc","q":"¿Cuál es la versión brasileña natural?","opts":["Eu sei que eu errei o lado da tipoia.","Sei que errei o lado da tipoia.","Eu sei que errei eu o lado da tipoia."],"a":1,"why":"Sin sujeto suena natural y con dos \"eu\" suena traducido del español."},
+    {"t":"fix","q":"Eu não sei se eu consigo terminar a cirurgia antes do meio-dia.","a":["Não sei se consigo terminar a cirurgia antes do meio-dia.","Eu não sei se consigo terminar a cirurgia antes do meio-dia."],"why":"En la subordinada el sujeto ya viene arrastrado de la principal."},
+    {"t":"listen","q":"Depois da consulta passo no café e volto para o centro cirúrgico.","a":["Depois da consulta passo no café e volto para o centro cirúrgico."],"why":"Tres verbos seguidos y ningún sujeto, que es el ritmo brasileño."}
+  ],
+  "vocab": [
+    ["o ambulatório", "la consulta externa"],
+    ["o plantão", "la guardia"],
+    ["a reunião de casos", "la sesión clínica"],
+    ["o manguito rotador", "el manguito rotador"],
+    ["a tipoia", "el cabestrillo"],
+    ["o chefe do serviço", "el jefe de servicio"]
+  ],
+  "mission": "Hoy en el ambulatorio, preséntale un paciente al residente en tres frases seguidas sin decir \"eu\" ni una vez. Si se te escapa, corta y repite la frase entera."
+},
+{
+  "d": 2,
+  "w": 1,
+  "title": "Muito, sempre, já, ainda: pegados al verbo",
+  "rule": {
+    "h": "El adverbio se pega al verbo, no se va al final como en español",
+    "body": "muito, sempre, nunca, já, ainda y também viven justo antes o justo después del verbo. En español los mueves libremente; en portugués desplazarlos suena a extranjero. Ojo con \"gosto muito de\" y con \"ainda não\", que son bloques fijos.",
+    "pairs": [
+      ["gosto de jogar muito videogame", "gosto muito de jogar videogame"],
+      ["ainda eu não me acostumo com o frio", "ainda não me acostumei com o frio"],
+      ["nunca eu tinha visto uma luxação assim", "eu nunca tinha visto uma luxação assim"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"___ videogame depois do plantão para desligar a cabeça.","opts":["Gosto de jogar muito","Gosto muito de jogar","Muito gosto de jogar"],"a":1,"why":"\"Muito\" modifica a \"gosto\", así que va pegado a ese verbo y no al infinitivo."},
+    {"t":"fix","q":"Eu gosto de tomar muito chimarrão de tarde.","a":["Gosto muito de tomar chimarrão de tarde.","Eu gosto muito de tomar chimarrão de tarde."],"why":"Puesto ahí, \"muito\" dice que tomas mucha cantidad y no que te gusta mucho."},
+    {"t":"tr","q":"Todavía no me acostumbré al invierno de Porto Alegre.","a":["Ainda não me acostumei com o inverno de Porto Alegre.","Ainda não me acostumei com o inverno daqui."],"why":"\"Ainda não\" es un bloque que abre la frase y va justo delante del verbo."},
+    {"t":"mc","q":"___ operei essa fratura três vezes esse mês.","opts":["Já eu","Eu já","Já já"],"a":1,"why":"El adverbio se mete entre el sujeto y el verbo, nunca delante del sujeto."},
+    {"t":"listen","q":"Eu nunca tinha visto uma lesão de Bankart tão grande.","a":["Eu nunca tinha visto uma lesão de Bankart tão grande.","Nunca tinha visto uma lesão de Bankart tão grande."],"why":"\"Nunca\" va entre el sujeto y el verbo compuesto."},
+    {"t":"fix","q":"Eu vou também para o congresso de ombro em setembro.","a":["Eu também vou para o congresso de ombro em setembro.","Também vou para o congresso de ombro em setembro."],"why":"\"Também\" se coloca delante del verbo cuando se refiere al sujeto."},
+    {"t":"tr","q":"Ya le expliqué el diagnóstico a la paciente y a la hija.","a":["Já expliquei o diagnóstico para a paciente e para a filha.","Já expliquei o diagnóstico à paciente e à filha."],"why":"\"Já\" abre la frase pegado al verbo, igual que el \"ya\" español pero sin moverse."},
+    {"t":"mc","q":"— A dor melhorou depois da infiltração? — Não, ___ dói igual.","opts":["já","ainda","também"],"a":1,"why":"\"Ainda\" es \"todavía\" y \"já\" es \"ya\", que es la confusión más cara del hispanohablante."},
+    {"t":"fix","q":"Sempre eu chego cedo no ambulatório da manhã.","a":["Eu sempre chego cedo no ambulatório da manhã.","Sempre chego cedo no ambulatório da manhã."],"why":"Con sujeto explícito, \"sempre\" va detrás de él y delante del verbo."},
+    {"t":"listen","q":"Ela ainda não consegue levantar o braço acima da cabeça.","a":["Ela ainda não consegue levantar o braço acima da cabeça."],"why":"Orden fijo: sujeto, \"ainda\", \"não\" y luego el verbo."}
+  ],
+  "vocab": [
+    ["ainda", "todavía"],
+    ["já", "ya"],
+    ["também", "también"],
+    ["cedo", "temprano"],
+    ["o chimarrão", "el mate gaúcho"],
+    ["de vez em quando", "de vez en cuando"]
+  ],
+  "mission": "En el café del hospital dile a alguien tres cosas seguidas usando \"já\", \"ainda não\" y \"gosto muito de\", con el adverbio pegado al verbo. Ejemplo de arranque: \"já almocei, mas ainda não vi o exame do leito 12\"."
+},
+{
+  "d": 3,
+  "w": 1,
+  "title": "Negar como brasileño",
+  "rule": {
+    "h": "\"Não\" siempre delante del verbo, y la doble negación es obligatoria",
+    "body": "Con nada, ninguém o nenhum detrás del verbo hay que repetir \"não\": \"não vi ninguém\". Si el negativo abre la frase, el \"não\" desaparece: \"ninguém me avisou\". Y el complemento va detrás del verbo: \"mas não tenho tempo\", nunca \"mas o tempo não tenho\".",
+    "pairs": [
+      ["mas o tempo não tenho", "mas não tenho tempo"],
+      ["vi ninguém na sala de cirurgia", "não vi ninguém na sala de cirurgia"],
+      ["nada eu entendi da discussão", "não entendi nada da discussão"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Eu queria ir ao congresso, ___.","opts":["mas o tempo não tenho","mas não tenho tempo","mas não tempo tenho"],"a":1,"why":"El objeto va después del verbo y adelantarlo es calco directo del español."},
+    {"t":"fix","q":"Na sala de cirurgia eu vi ninguém do plantão.","a":["Na sala de cirurgia eu não vi ninguém do plantão.","Na sala de cirurgia não vi ninguém do plantão."],"why":"Si \"ninguém\" va detrás del verbo, el \"não\" es obligatorio."},
+    {"t":"tr","q":"No entendí nada de la discusión del jueves.","a":["Não entendi nada da discussão de quinta.","Não entendi nada da discussão de quinta-feira."],"why":"\"Não entendi nada\" mantiene la doble negación que en español se evita."},
+    {"t":"mc","q":"O paciente ___ tomou o anti-inflamatório que eu prescrevi.","opts":["nunca","não nunca","nunca não"],"a":0,"why":"\"Nunca\" delante del verbo ya niega solo y no admite otro \"não\"."},
+    {"t":"listen","q":"Ninguém avisou que a cirurgia foi cancelada.","a":["Ninguém avisou que a cirurgia foi cancelada."],"why":"Cuando el negativo abre la frase, no se añade \"não\"."},
+    {"t":"fix","q":"A secretária ligou para ninguém do ambulatório.","a":["A secretária não ligou para ninguém do ambulatório."],"why":"El negativo va después del verbo, así que hay que anteponer \"não\"."},
+    {"t":"tr","q":"Nadie me avisó de que el paciente ya había llegado.","a":["Ninguém me avisou que o paciente já tinha chegado.","Ninguém me avisou que o paciente já havia chegado."],"why":"\"Avisar\" en portugués no lleva \"de\" delante de la subordinada."},
+    {"t":"mc","q":"— Tu já almoçou? — ___.","opts":["Não, ainda não","Não, já não","Ainda não já"],"a":0,"why":"La respuesta corta natural a \"já\" es \"ainda não\"."},
+    {"t":"fix","q":"Nada eu entendi do que o anestesista falou.","a":["Não entendi nada do que o anestesista falou.","Eu não entendi nada do que o anestesista falou."],"why":"Adelantar \"nada\" es orden español; en portugués va detrás del verbo con \"não\"."},
+    {"t":"listen","q":"Não tem nada de errado com a prótese, o problema é o deltoide.","a":["Não tem nada de errado com a prótese, o problema é o deltoide."],"why":"\"Não tem nada\" es la fórmula fija para decir que no pasa nada."}
+  ],
+  "vocab": [
+    ["ninguém", "nadie"],
+    ["nada", "nada"],
+    ["nenhum", "ningún"],
+    ["o arco cirúrgico", "el arco en C"],
+    ["a secretária", "la secretaria"],
+    ["cancelar", "cancelar"]
+  ],
+  "mission": "Hoy responde tres preguntas en negativo completo en el hospital: \"não vi ninguém\", \"não tenho nada\", \"ainda não\". Si te oyes decir \"nada eu vi\", corrígete en voz alta ahí mismo."
+},
+{
+  "d": 4,
+  "w": 1,
+  "title": "Pronombres delante: me chamo, se queixa",
+  "rule": {
+    "h": "En Brasil el pronombre átono va delante del verbo, incluso empezando la frase",
+    "body": "\"Me chamo Andrés\", \"se queixa de dor\", \"te mando o laudo\". La enclisis (\"chamo-me\") es portuguesa de Portugal y en la Santa Casa suena a libro. Con dos verbos, lo normal es meterlo delante del segundo: \"vou te mandar\".",
+    "pairs": [
+      ["chamo-me Andrés", "me chamo Andrés"],
+      ["o paciente queixou-se de dor no ombro", "o paciente se queixou de dor no ombro"],
+      ["vou mandar-te o laudo", "vou te mandar o laudo"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Bom dia, ___ Andrés, sou o fellow do Grupo de Ombro.","opts":["chamo-me","me chamo","eu chamo"],"a":1,"why":"En Brasil el pronombre abre la frase delante del verbo sin ningún problema."},
+    {"t":"fix","q":"O paciente queixou-se de dor na face lateral do ombro.","a":["O paciente se queixou de dor na face lateral do ombro."],"why":"La próclise es la forma brasileña y la enclisis suena de Portugal."},
+    {"t":"tr","q":"Te mando el informe por WhatsApp después de la cirugía.","a":["Te mando o laudo pelo WhatsApp depois da cirurgia.","Te mando o laudo por WhatsApp depois da cirurgia."],"why":"\"Laudo\" es el informe y el pronombre va antes del verbo."},
+    {"t":"mc","q":"___ que ela vai precisar de fisioterapia por três meses.","opts":["Expliquei-lhe","Expliquei para ela","Lhe expliquei-lhe"],"a":1,"why":"El brasileño hablado prefiere \"para ela\" antes que el pronombre \"lhe\"."},
+    {"t":"listen","q":"Vou te mandar o vídeo da artroscopia hoje à noite.","a":["Vou te mandar o vídeo da artroscopia hoje à noite."],"why":"Con perífrasis, el pronombre se cuela entre el auxiliar y el infinitivo."},
+    {"t":"fix","q":"Ele machucou-se jogando futebol no domingo.","a":["Ele se machucou jogando futebol no domingo."],"why":"El reflexivo también va delante del verbo en el habla brasileña."},
+    {"t":"tr","q":"Me acuerdo del paciente que operamos la semana pasada.","a":["Me lembro do paciente que a gente operou na semana passada.","Eu me lembro do paciente que operamos na semana passada."],"why":"\"Lembrar-se de\" mantiene el pronombre delante y la preposición \"de\"."},
+    {"t":"mc","q":"Ela ___ de dor no cotovelo há dois meses.","opts":["queixa-se","se queixa","está queixando"],"a":1,"why":"Misma regla también en presente: el pronombre precede al verbo."},
+    {"t":"fix","q":"Eu vou mandar-te as radiografias antes da reunião.","a":["Eu vou te mandar as radiografias antes da reunião.","Vou te mandar as radiografias antes da reunião."],"why":"Con dos verbos el pronombre se coloca delante del infinitivo."},
+    {"t":"listen","q":"A gente se encontra na sala de cirurgia às sete e meia.","a":["A gente se encontra na sala de cirurgia às sete e meia."],"why":"\"A gente\" lleva verbo en tercera persona y el pronombre delante."}
+  ],
+  "vocab": [
+    ["se queixar de", "quejarse de"],
+    ["o laudo", "el informe radiológico"],
+    ["se lembrar de", "acordarse de"],
+    ["a gente", "nosotros (habla real)"],
+    ["se machucar", "hacerse daño"],
+    ["o prontuário", "la historia clínica"]
+  ],
+  "mission": "Preséntate hoy a un paciente nuevo con \"Bom dia, me chamo Andrés, sou o fellow do Grupo de Ombro\" y sigue con \"o senhor se queixa de dor onde?\". Fíjate en no decir ni una vez \"chamo-me\"."
+},
+{
+  "d": 5,
+  "w": 1,
+  "title": "Coisas para fazer, não \"que fazer\"",
+  "rule": {
+    "h": "El español \"que + infinitivo\" se dice con \"para\" o con \"a\"",
+    "body": "\"Tenho muita coisa para fazer\", \"não tenho nada a dizer\". Con cantidad y tarea concreta usa \"para\"; en registro formal o fijo, \"a\". Y después de preposición siempre va infinitivo puro: \"antes de operar\", \"depois de examinar\".",
+    "pairs": [
+      ["tenho muitas coisas que fazer hoje", "tenho muitas coisas para fazer hoje"],
+      ["não tenho nada que dizer sobre esse caso", "não tenho nada a dizer sobre esse caso"],
+      ["depois de eu examinar o paciente, eu escrevo", "depois de examinar o paciente, escrevo"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Tenho muita coisa ___ hoje: ambulatório, cirurgia e a reunião.","opts":["que fazer","para fazer","de fazer"],"a":1,"why":"El \"que\" del español se convierte en \"para\" delante del infinitivo."},
+    {"t":"fix","q":"Não tenho nada que dizer sobre esse caso.","a":["Não tenho nada a dizer sobre esse caso.","Não tenho nada para dizer sobre esse caso."],"why":"Con \"nada\" la fórmula fija es \"nada a dizer\"."},
+    {"t":"tr","q":"Antes de operar siempre reviso la resonancia otra vez.","a":["Antes de operar sempre reviso a ressonância de novo.","Antes de operar, sempre reviso a ressonância mais uma vez."],"why":"Tras preposición va infinitivo sin sujeto ni conjunción."},
+    {"t":"mc","q":"Depois de ___ o paciente, escrevo a evolução no prontuário.","opts":["examinar","que eu examine","examinando"],"a":0,"why":"\"Depois de\" pide infinitivo, no subjuntivo ni gerundio."},
+    {"t":"listen","q":"Ainda tenho três laudos para escrever antes de ir embora.","a":["Ainda tenho três laudos para escrever antes de ir embora."],"why":"\"Para escrever\" es la traducción exacta de \"que escribir\"."},
+    {"t":"fix","q":"Tem alguma coisa que perguntar antes da cirurgia?","a":["Tem alguma coisa para perguntar antes da cirurgia?","Tem alguma coisa a perguntar antes da cirurgia?"],"why":"Mismo cambio de \"que\" a \"para\" también en pregunta."},
+    {"t":"tr","q":"Es difícil de explicar sin el modelo del hombro.","a":["É difícil de explicar sem o modelo do ombro."],"why":"\"Difícil de\" conserva la preposición \"de\" delante del infinitivo."},
+    {"t":"mc","q":"A gente precisa de mais tempo ___ o caso na reunião.","opts":["para discutir","que discutir","de discutir"],"a":0,"why":"La finalidad se marca siempre con \"para\" más infinitivo."},
+    {"t":"fix","q":"Eu saí do centro cirúrgico sem ter nada que comer.","a":["Eu saí do centro cirúrgico sem ter nada para comer.","Saí do centro cirúrgico sem ter nada para comer."],"why":"\"Nada para comer\" es lo que dice un brasileño con hambre."},
+    {"t":"listen","q":"Não tenho nada para acrescentar, o colega já explicou tudo.","a":["Não tenho nada para acrescentar, o colega já explicou tudo.","Não tenho nada a acrescentar, o colega já explicou tudo."],"why":"En la reunión de casos esta frase te salva cuando no quieres comentar."}
+  ],
+  "vocab": [
+    ["para fazer", "que hacer"],
+    ["a evolução", "la nota de evolución"],
+    ["ir embora", "irse"],
+    ["acrescentar", "añadir"],
+    ["o modelo anatômico", "el modelo anatómico"],
+    ["a quinta-feira", "el jueves"]
+  ],
+  "mission": "Antes de salir del hospital, dile en voz alta a alguien \"ainda tenho X coisas para fazer\" con el número real. Y mándale al residente un WhatsApp con una frase que use \"para\" más infinitivo."
+},
+{
+  "d": 6,
+  "w": 1,
+  "title": "Revisão: frases largas de verdad",
+  "rule": {
+    "h": "Todo junto: sin \"eu\" de más, adverbio pegado al verbo, negación completa y pronombre delante",
+    "body": "En frases largas es donde vuelve la interferencia del español, porque la cabeza va rápido. Hoy las frases son de reunión de casos, no de libro. Léelas en voz alta antes de responder para oír el ritmo.",
+    "pairs": [
+      ["eu acho que eu não vou conseguir, ainda eu tenho dois pacientes que operar", "acho que não vou conseguir, ainda tenho dois pacientes para operar"],
+      ["nada eu entendi, mas o tempo não tinha para perguntar", "não entendi nada, mas não tinha tempo para perguntar"],
+      ["vou mandar-te o laudo, mas ainda eu não terminei", "vou te mandar o laudo, mas ainda não terminei"]
+    ]
+  },
+  "ex": [
+    {"t":"fix","q":"Eu acho que eu não vou conseguir terminar a cirurgia antes das duas, porque eu ainda tenho dois pacientes que operar.","a":["Acho que não vou conseguir terminar a cirurgia antes das duas, porque ainda tenho dois pacientes para operar."],"why":"Tres errores en una sola frase: sujeto repetido, adverbio suelto y \"que fazer\"."},
+    {"t":"tr","q":"Todavía no me acostumbré a la rutina: por la mañana consulta, por la tarde quirófano y los jueves la sesión de casos.","a":["Ainda não me acostumei com a rotina: de manhã ambulatório, à tarde centro cirúrgico e nas quintas a reunião de casos.","Ainda não me acostumei com a rotina: de manhã ambulatório, à tarde centro cirúrgico e nas quintas-feiras a reunião de casos."],"why":"\"Acostumar-se\" pide \"com\" y \"ainda não\" abre la frase pegado al verbo."},
+    {"t":"mc","q":"___ na sala às sete, então a cirurgia começou atrasada.","opts":["Não tinha ninguém","Tinha ninguém","Ninguém não tinha"],"a":0,"why":"Con el negativo detrás del verbo, el \"não\" delante es obligatorio."},
+    {"t":"listen","q":"A paciente se queixa de dor há seis meses e ainda não fez nenhuma fisioterapia.","a":["A paciente se queixa de dor há seis meses e ainda não fez nenhuma fisioterapia."],"why":"\"Há seis meses\" es \"desde hace seis meses\" y no lleva preposición."},
+    {"t":"fix","q":"Nada eu entendi do que ele falou, mas o tempo não tinha para perguntar.","a":["Não entendi nada do que ele falou, mas não tinha tempo para perguntar."],"why":"Los dos complementos adelantados son orden español puro."},
+    {"t":"tr","q":"Le expliqué a la familia que nunca había visto una lesión así, pero que todavía tenemos mucho que hacer.","a":["Expliquei para a família que eu nunca tinha visto uma lesão assim, mas que ainda temos muita coisa para fazer.","Expliquei para a família que nunca tinha visto uma lesão assim, mas que ainda temos muita coisa para fazer."],"why":"\"Nunca\" entre sujeto y verbo, y \"muita coisa para fazer\" en lugar de \"que hacer\"."},
+    {"t":"mc","q":"¿Cuál frase suena brasileña de verdad?","opts":["Eu me chamo Andrés e eu trabalho na Santa Casa.","Me chamo Andrés e trabalho na Santa Casa.","Chamo-me Andrés e trabalho na Santa Casa."],"a":1,"why":"Pronombre delante, un solo sujeto y ninguna enclisis."},
+    {"t":"listen","q":"Depois do plantão ainda passei no ambulatório para ver dois pós-operatórios.","a":["Depois do plantão ainda passei no ambulatório para ver dois pós-operatórios."],"why":"\"Ainda\" delante del verbo y \"para ver\" marcando la finalidad."},
+    {"t":"fix","q":"Vou mandar-te o laudo, mas ainda eu não terminei de escrever ele.","a":["Vou te mandar o laudo, mas ainda não terminei de escrever.","Vou te mandar o laudo, mas ainda não terminei de escrevê-lo."],"why":"Pronombre delante, \"ainda não\" junto y nada de \"escrever ele\"."},
+    {"t":"tr","q":"Nadie me dijo nada, así que todavía no sé si opero mañana.","a":["Ninguém me falou nada, então ainda não sei se opero amanhã.","Ninguém me disse nada, então ainda não sei se vou operar amanhã."],"why":"Con \"ninguém\" al principio no se pone \"não\", pero sí más adelante en \"ainda não\"."}
+  ],
+  "vocab": [
+    ["a rotina", "la rutina"],
+    ["a fisioterapia", "la rehabilitación"],
+    ["o pós-operatório", "el postoperatorio"],
+    ["atrasado", "retrasado"],
+    ["então", "entonces"],
+    ["assim", "así"]
+  ],
+  "mission": "Graba 60 segundos en el móvil contando el caso de hoy: quién es, qué tiene y qué vas a hacer. Escúchate y cuenta cuántos \"eu\" sobran y cuántas veces mandaste el adverbio al final."
+}
+]
+}

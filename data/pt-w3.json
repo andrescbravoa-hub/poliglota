@@ -1,0 +1,217 @@
+{
+"course": "pt",
+"w": 3,
+"title": "Ortografia e falsos amigos",
+"days": [
+{
+  "d": 13,
+  "w": 3,
+  "title": "ç, ss, s, x e ch",
+  "rule": {
+    "h": "El español te empuja siempre a la letra equivocada: ç, ss, s, x y ch tienen reglas propias",
+    "body": "La s entre vocales suena /z/, así que para el sonido fuerte hay que doblarla: passou, discussão, disse. La ç solo aparece delante de a, o y u (descrição, luxação, coração) y jamás delante de e o i, por eso \"façer\" es imposible y se escribe fazer. El sonido /sh/ se reparte entre x (queixa, luxação, deixar) y ch (machucar, chegar, chamar), y eso se memoriza palabra por palabra.",
+    "pairs": [
+      ["façer o bloqueio antes da cirurgia", "fazer o bloqueio antes da cirurgia"],
+      ["o paciente se quixou de dor no ombro", "o paciente se queixou de dor no ombro"],
+      ["a discusão do caso durou uma hora", "a discussão do caso durou uma hora"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"O paciente ___ de dor na face lateral do ombro há seis meses.","opts":["se quixou","se queixou","se queichou"],"a":1,"why":"Ese sonido se escribe con x porque la palabra viene de queixa, y nunca con qui ni con ch."},
+    {"t":"fix","q":"Preciso façer o bloqueio interescalênico antes de começar a cirurgia.","a":["Preciso fazer o bloqueio interescalênico antes de começar a cirurgia.","Tenho que fazer o bloqueio interescalênico antes de começar a cirurgia."],"why":"La ç solo existe delante de a, o y u, así que ese verbo va con z."},
+    {"t":"tr","q":"El residente se quejó de que la guardia estuvo muy pesada.","a":["O residente se queixou de que o plantão foi muito pesado.","O residente reclamou que o plantão foi muito pesado."],"why":"\"Queixar-se\" lleva x y arrastra la preposición de igual que el español."},
+    {"t":"mc","q":"A ___ do caso na reunião de quinta durou quase uma hora.","opts":["discusão","discussão","discução"],"a":1,"why":"El -sión español pasa a -ssão cuando la s suena fuerte entre vocales."},
+    {"t":"listen","q":"O professor pediu para eu fazer a descrição cirúrgica antes de sair.","a":["O professor pediu para eu fazer a descrição cirúrgica antes de sair."],"why":"\"Descrição\" lleva ç delante de a mientras que descrever va con s."},
+    {"t":"fix","q":"A enfermeira dise que o paciente pasou mal a noite toda.","a":["A enfermeira disse que o paciente passou mal a noite toda."],"why":"Con una sola s esas palabras sonarían con /z/, así que hay que doblarla."},
+    {"t":"tr","q":"La chica de la recepción dijo que el paciente ya bajó a quirófano.","a":["A guria da recepção disse que o paciente já desceu para o centro cirúrgico.","A menina da recepção disse que o paciente já desceu para o centro cirúrgico."],"why":"\"Recepção\" lleva ç delante de ã y \"disse\" dobla la s del sonido fuerte."},
+    {"t":"mc","q":"O guri ___ o braço na porta do elevador do centro cirúrgico.","opts":["machucou","maxucou","masucou"],"a":0,"why":"El sonido /sh/ se escribe ch en machucar y x en queixar, y cada palabra se aprende suelta."},
+    {"t":"fix","q":"Ele se quixou de dor no cotovelo e não conseguia fazer força nenhuma.","a":["Ele se queixou de dor no cotovelo e não conseguia fazer força nenhuma."],"why":"El \"quejó\" español se escribe con x en portugués y no con qui."},
+    {"t":"listen","q":"A residente passou a manhã inteira escrevendo as descrições cirúrgicas.","a":["A residente passou a manhã inteira escrevendo as descrições cirúrgicas."],"why":"Aquí se juntan la doble s de passou y la ç de descrições, las dos trampas del día."}
+  ],
+  "vocab": [
+    ["fazer", "hacer"],
+    ["se queixar", "quejarse"],
+    ["a descrição cirúrgica", "el parte quirúrgico"],
+    ["passar", "pasar"],
+    ["machucar", "lastimarse"],
+    ["a discussão", "la discusión"]
+  ],
+  "mission": "Escribe hoy a mano tres frases de evolução y subraya cada ç, cada ss y cada x antes de pasarlas al prontuário. Pídele al residente que te marque las que fallaste."
+},
+{
+  "d": 14,
+  "w": 3,
+  "title": "A letra H: haver, houve, houvesse",
+  "rule": {
+    "h": "La h es muda pero obligatoria, y houvesse sale de houve, nunca de una u sola",
+    "body": "Todo el verbo haver conserva la h y el diptongo ou: houve, houvesse, houver. \"Huvesse\" no existe en ningún registro del portugués, ni hablado ni escrito. Y ojo con há, que es verbo y lleva h con acento: se dice \"tem dor há seis meses\", nunca \"a seis meses\".",
+    "pairs": [
+      ["se huvesse mais tempo, eu revisaria a ressonância", "se houvesse mais tempo, eu revisaria a ressonância"],
+      ["ela tem dor no ombro a seis meses", "ela tem dor no ombro há seis meses"],
+      ["ouve uma complicação no pós-operatório", "houve uma complicação no pós-operatório"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"___ dois anos que trabalho no ambulatório de ombro da Santa Casa.","opts":["A","Há","Ha"],"a":1,"why":"Aquí es el verbo haver, que lleva h y acento, y no la preposición a."},
+    {"t":"fix","q":"Se huvesse vaga no centro cirúrgico, eu operaria esse guri hoje mesmo.","a":["Se houvesse vaga no centro cirúrgico, eu operaria esse guri hoje mesmo.","Se houvesse vaga no centro cirúrgico, operaria esse guri hoje mesmo."],"why":"El imperfecto de subjuntivo sale de houve, así que mantiene la h y el ou."},
+    {"t":"tr","q":"Hubo una complicación en el postoperatorio del paciente del jueves.","a":["Houve uma complicação no pós-operatório do paciente de quinta.","Houve uma complicação no pós-operatório do paciente da quinta-feira."],"why":"\"Houve\" es el pretérito de haver y hereda la h muda del infinitivo."},
+    {"t":"listen","q":"Hoje à tarde tem três cirurgias e ainda não sei a hora da primeira.","a":["Hoje à tarde tem três cirurgias e ainda não sei a hora da primeira."],"why":"\"Hoje\" y \"hora\" llevan h muda que no se pronuncia pero sí se escribe."},
+    {"t":"mc","q":"O que ___ com o paciente do leito 12 durante o plantão da noite?","opts":["ouve","houve","huve"],"a":1,"why":"Suenan igual, pero \"houve\" es de haver y \"ouve\" es de ouvir."},
+    {"t":"fix","q":"Ontem não ouve tempo de discutir o caso na reunião do serviço.","a":["Ontem não houve tempo de discutir o caso na reunião do serviço.","Ontem não houve tempo para discutir o caso na reunião do serviço."],"why":"El verbo aquí es haver, no ouvir, y por eso empieza con h."},
+    {"t":"tr","q":"Si hay algún problema durante la guardia, me llamas al móvil.","a":["Se houver algum problema durante o plantão, me liga no celular.","Se houver algum problema durante o plantão, tu me liga no celular."],"why":"El futuro de subjuntivo de haver también conserva la h y el ou."},
+    {"t":"mc","q":"Escolhe a frase escrita corretamente:","opts":["Ele tem dor no ombro a três semanas.","Ele tem dor no ombro há três semanas.","Ele tem dor no ombro ha três semanas."],"a":1,"why":"El tiempo transcurrido se marca con el verbo haver, con h y con acento."},
+    {"t":"fix","q":"O paciente deu entrada a dois dias e ainda não tem previsão de alta.","a":["O paciente deu entrada há dois dias e ainda não tem previsão de alta."],"why":"Para decir cuánto tiempo pasó se usa \"há\" y nunca la preposición a."},
+    {"t":"listen","q":"Se houvesse um residente a mais no plantão, eu conseguiria dormir um pouco.","a":["Se houvesse um residente a mais no plantão, eu conseguiria dormir um pouco."],"why":"Esta es la palabra exacta que tú escribes sin h, y aquí la oyes en contexto."}
+  ],
+  "vocab": [
+    ["haver", "haber"],
+    ["houve", "hubo"],
+    ["houvesse", "hubiera"],
+    ["ouvir", "oír"],
+    ["hoje", "hoy"],
+    ["o horário", "el horario"]
+  ],
+  "mission": "Pregúntale hoy a la enfermera del plantão \"o que houve com o paciente do leito 12?\" y anota la respuesta. Después manda al grupo del servicio un mensaje que use \"se houvesse\" escrito con h."
+},
+{
+  "d": 15,
+  "w": 3,
+  "title": "Acentos e nasais: ão, am, õe, ê, ô",
+  "rule": {
+    "h": "El acento no es adorno: separa el pasado del futuro y cambia el significado",
+    "body": "-aram es pasado y -arão es futuro, y lo único que los distingue por escrito es el til. Los sustantivos españoles en -ción pasan a -ção y los en -sión a -são, siempre con til. Y el circunflejo marca plural: tem es uno solo, têm son varios.",
+    "pairs": [
+      ["os residentes apresentarão o caso ontem", "os residentes apresentaram o caso ontem"],
+      ["eu tambén vou na reunião de quinta", "eu também vou na reunião de quinta"],
+      ["ele teve uma luxación do ombro", "ele teve uma luxação do ombro"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Ontem os residentes ___ dois casos na reunião do serviço.","opts":["apresentaram","apresentarão","apresentaráo"],"a":0,"why":"El pasado lleva -am átono y el futuro -ão tónico, y el til es la única marca."},
+    {"t":"fix","q":"Na reunião de quinta eu tambén apresentei um caso de fratura do úmero.","a":["Na reunião de quinta também apresentei um caso de fratura do úmero.","Também apresentei um caso de fratura do úmero na reunião de quinta."],"why":"Esa palabra termina en -m nasal y nunca en la -n del español."},
+    {"t":"tr","q":"Los pacientes van a llevar el brazo en cabestrillo cuatro semanas.","a":["Os pacientes vão ficar de tipoia por quatro semanas.","Os pacientes vão usar tipoia por quatro semanas."],"why":"\"Vão\" lleva til porque la nasal -ão es la marca de la tercera del plural."},
+    {"t":"mc","q":"Ele ___ que voltar ao ambulatório em duas semanas para tirar o gesso.","opts":["tem","têm","tém"],"a":0,"why":"El circunflejo se reserva para el plural, así que un sujeto solo va sin acento."},
+    {"t":"listen","q":"Os pacientes que operamos na quinta têm retorno no ambulatório em dez dias.","a":["Os pacientes que operamos na quinta têm retorno no ambulatório em dez dias."],"why":"Aquí el sujeto es plural y por eso el verbo lleva circunflejo."},
+    {"t":"fix","q":"O guri teve uma luxación do ombro jogando futebol no domingo.","a":["O guri teve uma luxação do ombro jogando futebol no domingo."],"why":"El sufijo español -ción se convierte en -ção, con ç y con til."},
+    {"t":"mc","q":"A ___ de casos de quinta atrasou porque o chefe estava operando.","opts":["reunion","reunião","reuniao"],"a":1,"why":"Sin el til esa palabra simplemente no existe en portugués."},
+    {"t":"tr","q":"Ayer no pude operar porque no había ninguna sala libre.","a":["Ontem não pude operar porque não tinha nenhuma sala livre.","Ontem eu não pude operar porque não havia nenhuma sala livre."],"why":"\"Pude\" sin acento es primera persona y \"pôde\" con circunflejo es tercera."},
+    {"t":"fix","q":"Amanhã de manhã os residentes apresentaram os casos novos.","a":["Amanhã de manhã os residentes apresentarão os casos novos.","Amanhã de manhã os residentes vão apresentar os casos novos."],"why":"Con \"amanhã\" solo cabe el futuro en -ão, porque -am es exclusivo del pasado."},
+    {"t":"listen","q":"A avaliação do ombro direito mostrou uma lesão parcial do supraespinhal.","a":["A avaliação do ombro direito mostrou uma lesão parcial do supraespinhal."],"why":"\"Avaliação\" y \"lesão\" acaban en nasal y siempre llevan til, aunque tú lo comas."}
+  ],
+  "vocab": [
+    ["a reunião", "la reunión"],
+    ["a lesão", "la lesión"],
+    ["também", "también"],
+    ["têm", "tienen"],
+    ["pôde", "pudo (él o ella)"],
+    ["a avaliação", "la valoración"]
+  ],
+  "mission": "Manda hoy tres mensajes de WhatsApp al residente con todos los acentos puestos, sin dejar ni un til fuera. Antes de enviar cada uno, revisa las palabras terminadas en -ão y en -ção."
+},
+{
+  "d": 16,
+  "w": 3,
+  "title": "Falsos amigos do dia a dia",
+  "rule": {
+    "h": "Hay palabras que se leen igual que en español y significan otra cosa completamente",
+    "body": "Borracha es la goma de borrar, esquisito es raro, apelido es el apodo y el apellido es sobrenome. Embaraçada es avergonzada, y la embarazada es grávida. Largo es ancho, así que una cirugía que dura mucho es longa o comprida, nunca larga.",
+    "pairs": [
+      ["a cirurgia de ontem foi muito larga", "a cirurgia de ontem foi muito longa"],
+      ["a paciente está embaraçada de três meses", "a paciente está grávida de três meses"],
+      ["meu apellido é Bravo", "meu sobrenome é Bravo"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Meu ___ é Bravo, mas no serviço todo mundo me chama de Andrés.","opts":["apelido","sobrenome","apellido"],"a":1,"why":"\"Sobrenome\" es el apellido y \"apelido\" sería el apodo del hospital."},
+    {"t":"fix","q":"A paciente do leito 8 está embaraçada de três meses, então evitamos a radiografia.","a":["A paciente do leito 8 está grávida de três meses, então evitamos a radiografia."],"why":"\"Embaraçada\" quiere decir avergonzada, y eso delante de la familia queda fatal."},
+    {"t":"tr","q":"Voy a llamar a la secretaria para adelantar la consulta del viernes.","a":["Vou ligar para a secretária para adiantar a consulta de sexta.","Vou ligar para a secretária e adiantar a consulta de sexta-feira."],"why":"\"Ligar para\" es llamar por teléfono, y también sirve para encender un aparato."},
+    {"t":"mc","q":"O guri achou o gosto do chimarrão ___ no começo, mas agora toma todo dia.","opts":["esquisito","exquisito","gostosíssimo"],"a":0,"why":"\"Esquisito\" significa raro y no tiene nada que ver con exquisito."},
+    {"t":"listen","q":"A cirurgia de ontem foi muito longa, terminamos quase às nove da noite.","a":["A cirurgia de ontem foi muito longa, terminamos quase às nove da noite."],"why":"Lo que dura mucho es \"longo\", porque en portugués largo significa ancho."},
+    {"t":"fix","q":"A fila do ambulatório estava muito larga hoje de manhã.","a":["A fila do ambulatório estava muito comprida hoje de manhã.","A fila do ambulatório estava muito longa hoje de manhã."],"why":"Dicho así estarías diciendo que la fila era ancha en lugar de larga."},
+    {"t":"tr","q":"Pásame la goma de borrar, me equivoqué al escribir la receta.","a":["Me passa a borracha, errei na receita.","Me passa a borracha, eu errei ao escrever a receita."],"why":"\"Borracha\" es la goma de borrar, mientras que el borracho es o bêbado."},
+    {"t":"mc","q":"No almoço peguei um bife com arroz e uma ___ de alface e tomate.","opts":["salgada","salada","ensalada"],"a":1,"why":"\"Salada\" es la ensalada y lo que tiene mucha sal es \"salgado\"."},
+    {"t":"fix","q":"Vou ligar para a secretária depois de um rato, agora estou operando.","a":["Vou ligar para a secretária daqui a pouco, agora estou operando.","Vou ligar para a secretária daqui a pouco, agora tô operando."],"why":"\"Rato\" en portugués es el ratón, y un rato de tiempo es \"daqui a pouco\"."},
+    {"t":"listen","q":"Fiquei meio embaraçado quando o chefe perguntou o nome do ligamento.","a":["Fiquei meio embaraçado quando o chefe perguntou o nome do ligamento."],"why":"Aquí sí encaja \"embaraçado\", porque quiere decir avergonzado."}
+  ],
+  "vocab": [
+    ["a borracha", "la goma de borrar"],
+    ["esquisito", "raro"],
+    ["o sobrenome", "el apellido"],
+    ["grávida", "embarazada"],
+    ["ligar para", "llamar por teléfono a"],
+    ["comprido", "largo (de longitud)"]
+  ],
+  "mission": "En el café del hospital cuenta algo usando \"esquisito\", \"ligar\" y \"sobrenome\" con su sentido brasileño. Si alguien te mira raro, pregunta qué palabra sonó mal y anótala en el celular."
+},
+{
+  "d": 17,
+  "w": 3,
+  "title": "Falsos amigos do hospital",
+  "rule": {
+    "h": "Los falsos amigos clínicos son los que te salen caro delante del paciente",
+    "body": "Gesso es yeso, tipoia es cabestrillo, maca es camilla y curativo es la cura o el apósito. Quarto es la habitación, tela es la pantalla del arco o de la torre, escritório es el despacho y prontuário la historia clínica. Y constipado en Brasil es estreñido, así que un catarro se dice resfriado.",
+    "pairs": [
+      ["coloquei um yeso no antebraço do guri", "coloquei um gesso no antebraço do guri"],
+      ["o paciente está no cuarto 302", "o paciente está no quarto 302"],
+      ["trouxeram o paciente na camilla", "trouxeram o paciente na maca"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Depois da redução, coloquei um ___ braquiopalmar no guri da emergência.","opts":["yeso","gesso","engesso"],"a":1,"why":"El yeso español se dice \"gesso\", con g y con doble s."},
+    {"t":"fix","q":"Coloquei um yeso braquiopalmar e pedi radiografia de controle.","a":["Coloquei um gesso braquiopalmar e pedi radiografia de controle."],"why":"Esa palabra tal cual no existe en portugués y es tu error escrito de siempre."},
+    {"t":"tr","q":"El paciente está en la habitación 302 y el alta ya está firmada.","a":["O paciente está no quarto 302 e a alta já está assinada.","O paciente está no quarto 302 e já está de alta."],"why":"La habitación del hospital es \"o quarto\" y el alta es femenina, \"a alta\"."},
+    {"t":"mc","q":"Trouxeram o paciente da emergência na ___ porque ele não conseguia andar.","opts":["maca","camilla","cadeira de rodas"],"a":0,"why":"La camilla se llama \"maca\" y camilla no significa nada en portugués."},
+    {"t":"listen","q":"A enfermeira trocou o curativo e anotou tudo no prontuário do paciente.","a":["A enfermeira trocou o curativo e anotou tudo no prontuário do paciente."],"why":"\"Curativo\" es el apósito o la cura y \"prontuário\" es la historia clínica."},
+    {"t":"fix","q":"Coloca a ressonância na pantalla grande para todo mundo ver na reunião.","a":["Coloca a ressonância na tela grande para todo mundo ver na reunião.","Bota a ressonância na tela grande para todo mundo ver na reunião."],"why":"La pantalla es \"a tela\", mientras que la tela de coser es \"o tecido\"."},
+    {"t":"tr","q":"Mañana estoy de guardia y por la tarde tengo consulta externa.","a":["Amanhã estou de plantão e à tarde tenho ambulatório.","Amanhã tô de plantão e de tarde tenho ambulatório."],"why":"\"Plantão\" es la guardia y \"ambulatório\" la consulta externa, nunca la ambulancia."},
+    {"t":"mc","q":"O paciente diz que está ___ há três dias e por isso prefere adiar a cirurgia.","opts":["constipado","resfriado","embaraçado"],"a":1,"why":"En Brasil constipado es estreñido, así que un catarro se dice de otra forma."},
+    {"t":"fix","q":"O guri saiu do centro cirúrgico com o braço na cabestrillo.","a":["O guri saiu do centro cirúrgico com o braço na tipoia."],"why":"El cabestrillo se llama \"tipoia\" y es la palabra que más repites en el ambulatorio."},
+    {"t":"listen","q":"Amanhã de manhã dou alta para o paciente do quarto 210 com a tipoia.","a":["Amanhã de manhã dou alta para o paciente do quarto 210 com a tipoia."],"why":"\"Dar alta para\" es la fórmula brasileña y aquí van juntos quarto y tipoia."}
+  ],
+  "vocab": [
+    ["o prontuário", "la historia clínica"],
+    ["a maca", "la camilla"],
+    ["o curativo", "la cura o el apósito"],
+    ["o gesso", "el yeso"],
+    ["a tela", "la pantalla"],
+    ["resfriado", "acatarrado"]
+  ],
+  "mission": "En la próxima passagem de plantão di en voz alta dónde está cada paciente usando quarto, maca, gesso, tipoia y curativo. Ni una sola palabra en español, aunque tengas que parar y buscarla."
+},
+{
+  "d": 18,
+  "w": 3,
+  "title": "Revisão: ditado difícil",
+  "rule": {
+    "h": "Todo junto y en frases largas: ç, ss, x, la h de haver, los acentos y los falsos amigos",
+    "body": "Hoy el dictado es de verdad: frases de passagem de plantão, con dos o tres trampas cada una. Escríbelas primero de oído y solo después compara letra por letra. Las palabras que fallas siempre son las mismas: fazer, queixou, houvesse, também, gesso.",
+    "pairs": [
+      ["se huvesse maca livre, o paciente ya estaria no cuarto", "se houvesse maca livre, o paciente já estaria no quarto"],
+      ["ele quixou de dor a duas semanas", "ele se queixou de dor há duas semanas"],
+      ["tambén vou façer a descrição depois", "também vou fazer a descrição depois"]
+    ]
+  },
+  "ex": [
+    {"t":"listen","q":"Houve uma complicação no pós-operatório, então a alta ficou para quinta-feira.","a":["Houve uma complicação no pós-operatório, então a alta ficou para quinta-feira."],"why":"\"Houve\" con h muda y \"complicação\" con ç y til, dos trampas en una frase sola."},
+    {"t":"fix","q":"Se huvesse mais uma maca livre, o paciente ya estaria no cuarto às oito.","a":["Se houvesse mais uma maca livre, o paciente já estaria no quarto às oito."],"why":"Tres interferencias del español seguidas: la h que falta, el \"ya\" y el \"cuarto\"."},
+    {"t":"tr","q":"En la sesión del jueves también presenté un caso de luxación recidivante.","a":["Na reunião de quinta também apresentei um caso de luxação recidivante.","Na reunião de quinta-feira também apresentei um caso de luxação recidivante."],"why":"\"Também\" acaba en -m y el -ción español se convierte en -ção con ç y til."},
+    {"t":"listen","q":"A enfermeira disse que trocou o curativo e que não houve sangramento nenhum.","a":["A enfermeira disse que trocou o curativo e que não houve sangramento nenhum."],"why":"\"Disse\" dobla la s y \"houve\" mantiene la h muda del verbo haver."},
+    {"t":"mc","q":"Ontem os residentes ___ o caso do guri que caiu da bicicleta.","opts":["apresentaram","apresentarão","apresentarán"],"a":0,"why":"Con \"ontem\" solo cabe el pasado en -am, porque -ão sería futuro."},
+    {"t":"fix","q":"O paciente se quixou de dor a duas semanas, mas não procurou ninguém.","a":["O paciente se queixou de dor há duas semanas, mas não procurou ninguém."],"why":"El verbo va con x y el tiempo transcurrido pide \"há\" del verbo haver."},
+    {"t":"listen","q":"Preciso terminar as descrições cirúrgicas e ainda passar visita nos quartos.","a":["Preciso terminar as descrições cirúrgicas e ainda passar visita nos quartos."],"why":"\"Descrições\" lleva ç y til, y \"quartos\" son las habitaciones, no los cuartos de hora."},
+    {"t":"tr","q":"Si hubiera una habitación libre, le daría el alta hoy mismo.","a":["Se houvesse um quarto livre, eu daria alta hoje mesmo.","Se houvesse um quarto livre, daria alta para ele hoje mesmo."],"why":"\"Houvesse\" con h y con ou, y el alta se da sin preposición delante."},
+    {"t":"mc","q":"A paciente está ___ de três meses, então hoje nada de radiografia.","opts":["embaraçada","grávida","esquisita"],"a":1,"why":"Embaraçada sería avergonzada, y eso escrito en el prontuário es un problema."},
+    {"t":"fix","q":"Tambén preciso façer o curativo do guri que está com yeso no braço.","a":["Também preciso fazer o curativo do guri que está com gesso no braço."],"why":"Tus tres errores clásicos juntos: la -n final, la ç imposible y el yeso español."}
+  ],
+  "vocab": [
+    ["a queixa principal", "el motivo de consulta"],
+    ["o sangramento", "el sangrado"],
+    ["a alta hospitalar", "el alta hospitalaria"],
+    ["passar visita", "pasar planta"],
+    ["a luxação recidivante", "la luxación recidivante"],
+    ["o centro cirúrgico", "el quirófano"]
+  ],
+  "mission": "Pídele a un residente que te dicte en voz alta tres frases del prontuário de hoy y escríbelas sin mirar la pantalla. Después compara letra por letra y cuenta cuántos acentos se te comieron."
+}
+]
+}

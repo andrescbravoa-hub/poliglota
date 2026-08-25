@@ -1,0 +1,217 @@
+{
+"course": "en",
+"w": 3,
+"title": "Los errores del hispanohablante",
+"days": [
+{
+  "d": 13,
+  "w": 3,
+  "title": "Falsos amigos I: actually, eventually, assist",
+  "rule": {
+    "h": "Actually no es actualmente, eventually no es eventualmente y to assist no es asistir a un sitio",
+    "body": "Estas palabras existen en inglés, pero no significan lo que parece. \"Actually\" es \"en realidad\", \"eventually\" es \"al final, con el tiempo\", \"to assist\" es ayudar activamente y \"sensible\" es sensato. Son el tipo de error que un revisor detecta en la primera línea de tu abstract.",
+    "pairs": [
+      ["Actually I work in Porto Alegre (por \"actualmente\")", "Currently I work in Porto Alegre"],
+      ["Eventually we use a graft (por \"ocasionalmente\")", "Occasionally we use a graft"],
+      ["I assisted the shoulder course", "I attended the shoulder course"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Para decir \"actualmente hago el fellowship en Porto Alegre\": ___","opts":["Actually I am doing a fellowship in Porto Alegre","Currently I am doing a fellowship in Porto Alegre","Eventually I am doing a fellowship in Porto Alegre"],"a":1,"why":"\"Actualmente\" se dice \"currently\" o \"at the moment\", nunca \"actually\"."},
+    {"t":"mc","q":"En un paper, \"the graft eventually failed\" significa que el injerto...","opts":["falló eventualmente, alguna vez","acabó fallando con el tiempo","podría llegar a fallar"],"a":1,"why":"\"Eventually\" marca el desenlace final de un proceso, no la ocasionalidad."},
+    {"t":"mc","q":"\"I assisted him in the OR\" quiere decir que...","opts":["le ayudaste a operar","estuviste mirando la cirugía desde fuera","asististe a su clase"],"a":0,"why":"\"To assist\" es ayudar de forma activa y asistir a un acto es \"to attend\"."},
+    {"t":"fix","q":"Actually I am a shoulder and elbow fellow at the Santa Casa.","a":["Currently I am a shoulder and elbow fellow at the Santa Casa.","I am currently a shoulder and elbow fellow at the Santa Casa."],"why":"Con \"actually\" estás diciendo \"en realidad soy fellow\", como si lo corrigieras a alguien."},
+    {"t":"fix","q":"I assisted to the shoulder course in São Paulo last year.","a":["I attended the shoulder course in São Paulo last year."],"why":"Asistir a un curso es \"to attend\" y además nunca lleva preposición detrás."},
+    {"t":"fix","q":"He could not come to the appointment because he was constipated and had a fever.","a":["He could not come to the appointment because he had a cold and a fever.","He could not come to the appointment because he was sick and had a fever."],"why":"\"Constipated\" es estreñido y resfriado se dice \"to have a cold\"."},
+    {"t":"fix","q":"The scar is still very sensible to touch three months after surgery.","a":["The scar is still very sensitive to touch three months after surgery."],"why":"\"Sensible\" en inglés es sensato y sensible al tacto es \"sensitive\"."},
+    {"t":"fix","q":"I finished my career in 2016 and started my residency the following year.","a":["I finished medical school in 2016 and started my residency the following year."],"why":"\"Career\" es la trayectoria profesional entera y la carrera de medicina es \"medical school\"."},
+    {"t":"listen","q":"Actually, the current protocol is more conservative than the one we used before.","a":["Actually, the current protocol is more conservative than the one we used before."],"why":"Las dos trampas juntas: \"actually\" como \"en realidad\" y \"current\" como \"actual\"."},
+    {"t":"tr","q":"Ocasionalmente usamos un injerto de tendón cuando la rotura es irreparable.","a":["Occasionally we use a tendon graft when the tear is irreparable.","We occasionally use a tendon graft when the tear is irreparable."],"why":"Con \"eventually\" dirías que acabas usándolo al final, que no es lo que quieres decir."}
+  ],
+  "vocab": [
+    ["actually", "en realidad, de hecho"],
+    ["currently", "actualmente"],
+    ["eventually", "al final, con el tiempo"],
+    ["to attend", "asistir a (un curso, un congreso)"],
+    ["sensitive", "sensible (al tacto, al dolor)"],
+    ["constipated", "estreñido (no resfriado)"]
+  ],
+  "mission": "Abre el último texto que escribiste en inglés y busca actually, eventually, assist y sensible: por cada una decide si querías decir currently, finally, attend o sensitive, y corrígela hoy mismo."
+},
+{
+  "d": 14,
+  "w": 3,
+  "title": "Falsos amigos II: verbos que cambian de régimen",
+  "rule": {
+    "h": "Discuss y attend no llevan preposición, explain sí la lleva, y realize es darse cuenta",
+    "body": "El español y el inglés reparten las preposiciones al revés: \"discutir sobre\" pierde el \"about\" y \"explicarme\" gana un \"to me\" al final. Además, \"to realize\" es darse cuenta y \"to attend\" no sirve para atender pacientes. Son errores de médico culto, no de principiante, y aparecen justo cuando hablas rápido.",
+    "pairs": [
+      ["We discussed about the indication", "We discussed the indication"],
+      ["He explained me the technique", "He explained the technique to me"],
+      ["I cannot support this pain", "I cannot stand this pain"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"En la reunión del jueves: \"we ___ the indication for surgery\"","opts":["discussed about","discussed","discussed on"],"a":1,"why":"\"To discuss\" lleva objeto directo y el \"about\" es calco del español."},
+    {"t":"mc","q":"\"I didn't realize the study\" está mal porque \"to realize\" significa...","opts":["realizar, llevar a cabo","darse cuenta de","registrar un dato"],"a":1,"why":"Realizar un estudio es \"to carry out\" o \"to perform\", nunca \"to realize\"."},
+    {"t":"fix","q":"The attending explained me the whole technique during the case.","a":["The attending explained the whole technique to me during the case."],"why":"\"Explain\" no admite persona pegada al verbo y necesita \"to me\" detrás del objeto."},
+    {"t":"fix","q":"We discussed about the indication for a reverse arthroplasty on Thursday.","a":["We discussed the indication for a reverse arthroplasty on Thursday."],"why":"El verbo ya lleva dentro el \"sobre\" del español."},
+    {"t":"fix","q":"The reviewer commented me that the discussion was too long.","a":["The reviewer told me that the discussion was too long.","The reviewer commented that the discussion was too long."],"why":"\"To comment\" nunca lleva a la persona como objeto, así que o quitas el \"me\" o cambias a \"tell\"."},
+    {"t":"fix","q":"He suffers of chronic elbow pain since the radial head fracture.","a":["He suffers from chronic elbow pain after the radial head fracture.","He has had chronic elbow pain since the radial head fracture."],"why":"\"Suffer\" rige \"from\" y el \"de\" español no se traduce nunca por \"of\" aquí."},
+    {"t":"fix","q":"The patient says he cannot support the pain at night.","a":["The patient says he cannot stand the pain at night.","The patient says he cannot bear the pain at night."],"why":"\"To support\" es sostener o apoyar y soportar dolor es \"stand\" o \"bear\"."},
+    {"t":"tr","q":"No me di cuenta de que la lesión de Hill-Sachs era enganchante hasta la artroscopia.","a":["I did not realize that the Hill-Sachs lesion was engaging until the arthroscopy.","I didn't realize the Hill-Sachs lesion was engaging until arthroscopy."],"why":"\"Realize\" es justo el verbo que el hispanohablante evita por miedo al falso amigo."},
+    {"t":"listen","q":"I attended the congress in Chicago and realized how much English I still need.","a":["I attended the congress in Chicago and realized how much English I still need."],"why":"Los dos falsos amigos del día caben en una sola frase de conversación real."},
+    {"t":"tr","q":"Esta mañana atendí a quince pacientes en el ambulatorio.","a":["I saw fifteen patients in the clinic this morning.","This morning I saw fifteen patients in the clinic."],"why":"Atender a un paciente es \"to see\" y \"to attend\" solo sirve para acudir a un sitio."}
+  ],
+  "vocab": [
+    ["to discuss something", "discutir o comentar algo, sin about"],
+    ["to point out", "señalar, hacer notar"],
+    ["to suffer from", "padecer de"],
+    ["to realize", "darse cuenta de"],
+    ["to stand the pain", "soportar el dolor"],
+    ["to see a patient", "atender a un paciente"]
+  ],
+  "mission": "Antes de la reunión de casos del jueves, escribe y di en voz alta dos frases tuyas con we discussed the indication y the resident explained the case to us, sin about y con el to me al final."
+},
+{
+  "d": 15,
+  "w": 3,
+  "title": "Orden de adjetivos y cadenas de sustantivos",
+  "rule": {
+    "h": "En inglés el núcleo va al final y todo lo demás se apila delante en un orden fijo",
+    "body": "\"Una rotura completa y grande del supraespinoso\" se convierte en \"a large full-thickness supraspinatus tear\": tamaño, descripción, músculo, núcleo. Las cadenas de sustantivos se leen de derecha a izquierda y el modificador siempre va en singular: \"a five-year follow-up study\". Cada \"of\" que quitas hace la frase más inglesa.",
+    "pairs": [
+      ["a tear of the supraspinatus of full thickness", "a full-thickness supraspinatus tear"],
+      ["a protocol of rehabilitation of the shoulder", "a shoulder rehabilitation protocol"],
+      ["a patient of 62 years old", "a 62-year-old patient"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"El orden correcto en un informe de resonancia es: ___","opts":["a large full-thickness supraspinatus tear","a supraspinatus large full-thickness tear","a full-thickness large supraspinatus tear"],"a":0,"why":"El tamaño abre la cadena y el músculo se pega al sustantivo núcleo."},
+    {"t":"mc","q":"\"Un estudio con cinco años de seguimiento\" se dice: ___","opts":["a five-years follow-up study","a five-year follow-up study","a study of five years of follow-up"],"a":1,"why":"El sustantivo que hace de adjetivo va siempre en singular."},
+    {"t":"mc","q":"¿Cuál es la cadena correcta para \"cuestionario de dolor de hombro\"?","opts":["shoulder pain questionnaire","questionnaire of shoulder pain","pain shoulder questionnaire"],"a":0,"why":"El núcleo queda al final y los modificadores se leen de derecha a izquierda."},
+    {"t":"fix","q":"The three first cases were done with a single-row repair.","a":["The first three cases were done with a single-row repair."],"why":"En inglés el ordinal va delante del numeral, justo al revés que en español."},
+    {"t":"fix","q":"She is a 32 years old patient with recurrent anterior instability.","a":["She is a 32-year-old patient with recurrent anterior instability."],"why":"Delante del sustantivo la edad se compacta con guiones y en singular."},
+    {"t":"fix","q":"We have a Brazilian young resident rotating with us this month.","a":["We have a young Brazilian resident rotating with us this month."],"why":"La edad va antes que el origen en la cadena de adjetivos."},
+    {"t":"fix","q":"The MRI showed a supraspinatus full-thickness tear of two centimeters.","a":["The MRI showed a full-thickness supraspinatus tear of two centimeters."],"why":"El nombre del músculo es el modificador más cercano al núcleo y va el último."},
+    {"t":"tr","q":"Es una rotura masiva y retraída del manguito en un paciente de 70 años.","a":["It is a massive retracted rotator cuff tear in a 70-year-old patient.","This is a massive retracted rotator cuff tear in a 70-year-old patient."],"why":"Toda la descripción española de después del sustantivo se apila delante en inglés."},
+    {"t":"tr","q":"Presenté los resultados a dos años de la reparación artroscópica del manguito.","a":["I presented the two-year results of arthroscopic rotator cuff repair.","I presented the two-year results of the arthroscopic rotator cuff repair."],"why":"\"A dos años\" se convierte en un modificador delante, no en un complemento detrás."},
+    {"t":"listen","q":"The MRI shows a large full-thickness supraspinatus tear with mild fatty infiltration.","a":["The MRI shows a large full-thickness supraspinatus tear with mild fatty infiltration."],"why":"Seis palabras seguidas delante del núcleo es lo normal en un informe americano."}
+  ],
+  "vocab": [
+    ["full-thickness tear", "rotura completa"],
+    ["fatty infiltration", "infiltración grasa"],
+    ["a 62-year-old patient", "un paciente de 62 años"],
+    ["two-year follow-up", "seguimiento a dos años"],
+    ["single-row repair", "reparación en una hilera"],
+    ["outcome score", "escala de resultados"]
+  ],
+  "mission": "Coge tres informes de resonancia tuyos y reescribe el diagnóstico principal como una sola cadena inglesa del tipo a large full-thickness supraspinatus tear, sin ningún of de más."
+},
+{
+  "d": 16,
+  "w": 3,
+  "title": "Artículos: a, an, the y el artículo cero",
+  "rule": {
+    "h": "Lo general va sin artículo, y el inglés americano dice in the hospital donde el británico dice in hospital",
+    "body": "\"La cirugía es más segura que la rehabilitación\" en general es \"surgery is safer than physical therapy\", sin ningún \"the\". El artículo vuelve cuando hablas de una cirugía concreta: \"the surgery was postponed\". Y la profesión siempre lleva \"a\": \"I am an orthopedic surgeon\".",
+    "pairs": [
+      ["The surgery is safer than the physical therapy", "Surgery is safer than physical therapy"],
+      ["I am orthopedic surgeon", "I am an orthopedic surgeon"],
+      ["Patients with the diabetes heal worse", "Patients with diabetes heal worse"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Hablando en general: \"___ is not always the best option for a massive tear\"","opts":["The surgery","Surgery","A surgery"],"a":1,"why":"Los incontables en sentido general van sin artículo en inglés."},
+    {"t":"mc","q":"En inglés americano, el paciente ingresado lleva una semana \"___\"","opts":["in hospital","in the hospital","at hospital"],"a":1,"why":"El americano mantiene el artículo justo donde el británico lo quita."},
+    {"t":"mc","q":"Se escribe \"an MRI\" y no \"a MRI\" porque...","opts":["la M es una vocal escrita","se lee em-ar-ai y empieza por sonido vocálico","es una excepción sin lógica"],"a":1,"why":"El artículo depende del sonido inicial, no de la letra."},
+    {"t":"fix","q":"The physical therapy is essential after a rotator cuff repair.","a":["Physical therapy is essential after a rotator cuff repair."],"why":"Aquí hablas de la rehabilitación en general y el inglés la deja sin artículo."},
+    {"t":"fix","q":"I am orthopedic surgeon and I am doing a shoulder fellowship in Brazil.","a":["I am an orthopedic surgeon and I am doing a shoulder fellowship in Brazil."],"why":"La profesión en inglés siempre lleva artículo indefinido delante."},
+    {"t":"fix","q":"Patients with the diabetes have a higher rate of postoperative stiffness.","a":["Patients with diabetes have a higher rate of postoperative stiffness."],"why":"Las enfermedades como categoría van sin artículo."},
+    {"t":"fix","q":"He has an appointment with the doctor Silva next week.","a":["He has an appointment with Doctor Silva next week.","He has an appointment with Dr Silva next week."],"why":"Los títulos delante de un apellido no llevan artículo en inglés."},
+    {"t":"tr","q":"La ecografía es más barata que la resonancia, pero depende mucho del explorador.","a":["Ultrasound is cheaper than MRI, but it is very operator-dependent.","Ultrasound is cheaper than MRI, but it depends a lot on the operator."],"why":"Las dos pruebas se nombran en general y ninguna lleva artículo."},
+    {"t":"tr","q":"En general, los pacientes jóvenes toleran mejor la inmovilización.","a":["In general, young patients tolerate immobilization better.","Young patients generally tolerate immobilization better."],"why":"El plural genérico en inglés va desnudo, sin el \"los\" del español."},
+    {"t":"listen","q":"The patient has been in the hospital for a week waiting for surgery.","a":["The patient has been in the hospital for a week waiting for surgery."],"why":"Conviven en una frase el artículo obligatorio del americano y el cero de \"surgery\"."}
+  ],
+  "vocab": [
+    ["to be admitted", "ingresar en el hospital"],
+    ["an X-ray", "una radiografía"],
+    ["physical therapy", "rehabilitación"],
+    ["ultrasound", "ecografía"],
+    ["to be on call", "estar de guardia"],
+    ["operator-dependent", "dependiente del explorador"]
+  ],
+  "mission": "Lee en voz alta la introducción de un paper de hombro y marca cada the: por cada uno di en una palabra por qué está ahí, y si no sabes decirlo, táchalo y lee la frase sin él."
+},
+{
+  "d": 17,
+  "w": 3,
+  "title": "Preposiciones dependientes del verbo",
+  "rule": {
+    "h": "Depend on, consist of, result in, associated with, indicated for, operate on: no se deducen del español",
+    "body": "El español dice \"depende de\" y \"consiste en\", y el inglés hace exactamente lo contrario: \"depends on\", \"consists of\". Estas seis combinaciones aparecen en cada discusión de paper y en cada respuesta de congreso, así que se aprenden en bloque, verbo y preposición pegados. \"Operate\" además siempre lleva \"on\" delante del paciente.",
+    "pairs": [
+      ["It depends of the size of the tear", "It depends on the size of the tear"],
+      ["The protocol consists in three phases", "The protocol consists of three phases"],
+      ["It is associated to a higher infection rate", "It is associated with a higher infection rate"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"The final outcome depends ___ the quality of the tissue.","opts":["of","on","from"],"a":1,"why":"El \"de\" español se traduce por \"on\" en este verbo, sin excepciones."},
+    {"t":"mc","q":"Our rehabilitation protocol consists ___ three phases.","opts":["in","of","on"],"a":1,"why":"\"Consistir en\" invierte la preposición al pasar al inglés."},
+    {"t":"mc","q":"Reverse arthroplasty is indicated ___ pseudoparalysis with an irreparable tear.","opts":["to","for","about"],"a":1,"why":"La indicación se marca con \"for\" delante del cuadro que se trata."},
+    {"t":"fix","q":"Our results depend of the size of the tear and the degree of fatty infiltration.","a":["Our results depend on the size of the tear and the degree of fatty infiltration."],"why":"Es la interferencia más frecuente del español en la discusión de un paper."},
+    {"t":"fix","q":"The technique consists in a double-row repair with four anchors.","a":["The technique consists of a double-row repair with four anchors."],"why":"\"Consist of\" enumera las partes y \"consist in\" solo existe para definir la esencia de algo."},
+    {"t":"fix","q":"Smoking is associated to a higher rate of retear after cuff repair.","a":["Smoking is associated with a higher rate of retear after cuff repair."],"why":"\"Associated\" siempre pide \"with\" aunque el español diga \"asociado a\"."},
+    {"t":"fix","q":"I operated the patient on Tuesday and he did very well.","a":["I operated on the patient on Tuesday and he did very well."],"why":"En inglés se opera \"on\" alguien y el paciente nunca es objeto directo."},
+    {"t":"fix","q":"The delay in the referral resulted a stiff shoulder that needed manipulation.","a":["The delay in the referral resulted in a stiff shoulder that needed manipulation."],"why":"\"Result\" necesita \"in\" para introducir la consecuencia."},
+    {"t":"tr","q":"El tratamiento depende de la edad del paciente y de la calidad del manguito.","a":["Treatment depends on the patient's age and the quality of the cuff.","The treatment depends on the age of the patient and on the quality of the cuff."],"why":"Un solo \"on\" cubre los dos complementos, aunque el español repita el \"de\"."},
+    {"t":"listen","q":"The complication rate was associated with age, tear size and fatty infiltration.","a":["The complication rate was associated with age, tear size and fatty infiltration."],"why":"Frase de resultados que vas a leer y decir cientos de veces."}
+  ],
+  "vocab": [
+    ["to depend on", "depender de"],
+    ["to consist of", "constar de, consistir en"],
+    ["to result in", "dar lugar a"],
+    ["associated with", "asociado a"],
+    ["indicated for", "indicado para"],
+    ["to operate on", "operar a"]
+  ],
+  "mission": "Escribe cinco frases sobre el caso que operas mañana usando depend on, consist of, result in, associated with y operate on, y léelas en voz alta hasta que salgan sin pensar la preposición."
+},
+{
+  "d": 18,
+  "w": 3,
+  "title": "Revisión: incontables, colectivos y concordancia",
+  "rule": {
+    "h": "People va en plural; information, advice, evidence y research no tienen plural",
+    "body": "\"La gente\" es \"people\" y arrastra el verbo al plural: \"people are\". \"Informations\", \"evidences\" y \"an advice\" no existen: se dicen \"information\", \"evidence\" y \"a piece of advice\". Hoy las frases son largas, así que léelas enteras antes de tocar nada y comprueba la concordancia al final.",
+    "pairs": [
+      ["The people is very kind in Porto Alegre", "People are very kind in Porto Alegre"],
+      ["He gave me an advice about the fellowship", "He gave me a piece of advice about the fellowship"],
+      ["We collected many informations from the charts", "We collected a lot of information from the charts"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"___ in Brazil are used to waiting months for an MRI.","opts":["The people","People","The peoples"],"a":1,"why":"En sentido general \"people\" va sin artículo y siempre con verbo en plural."},
+    {"t":"mc","q":"En inglés americano, \"the staff\" concuerda con el verbo en...","opts":["singular: the staff is","plural: the staff are","cualquiera de los dos en un paper"],"a":0,"why":"El americano trata los colectivos como una unidad, al contrario que el británico."},
+    {"t":"mc","q":"\"Advice\", \"evidence\" y \"research\" son sustantivos...","opts":["contables, con plural en -s","incontables, sin plural","contables solo en plural"],"a":1,"why":"Son masas que se miden con \"a piece of\" o \"a lot of\", nunca con -s."},
+    {"t":"fix","q":"People who comes to our clinic usually wait more than six months for an MRI.","a":["People who come to our clinic usually wait more than six months for an MRI."],"why":"El relativo hereda el plural de \"people\" y arrastra el verbo con él."},
+    {"t":"fix","q":"My professor gave me an advice that changed the way I plan my cases.","a":["My professor gave me a piece of advice that changed the way I plan my cases.","My professor gave me some advice that changed the way I plan my cases."],"why":"\"Advice\" es incontable y necesita \"a piece of\" para contarse de uno en uno."},
+    {"t":"fix","q":"We reviewed the charts and collected many informations about the previous surgeries.","a":["We reviewed the charts and collected a lot of information about the previous surgeries.","We reviewed the charts and collected plenty of information about the previous surgeries."],"why":"\"Information\" nunca lleva -s y por eso tampoco admite \"many\"."},
+    {"t":"fix","q":"The evidences suggest that early mobilization does not increase the retear rate in small tears.","a":["The evidence suggests that early mobilization does not increase the retear rate in small tears."],"why":"Al volver \"evidence\" al singular incontable, el verbo se va detrás."},
+    {"t":"fix","q":"The most of our patients were manual workers over fifty years old.","a":["Most of our patients were manual workers over fifty years old."],"why":"\"The most\" solo sirve para el superlativo y la mayoría de algo es \"most of\"."},
+    {"t":"tr","q":"La mayoría de la gente cree que la prótesis invertida solo sirve para pacientes mayores, pero la evidencia dice otra cosa.","a":["Most people think that a reverse arthroplasty is only for elderly patients, but the evidence says otherwise.","Most people believe that reverse arthroplasty is only useful in elderly patients, but the evidence says otherwise."],"why":"Se juntan los tres problemas del día: most of, people en plural y evidence incontable."},
+    {"t":"listen","q":"People are surprised when I tell them the evidence on early motion is still limited.","a":["People are surprised when I tell them the evidence on early motion is still limited."],"why":"Dos concordancias contrarias en la misma frase, plural en people y singular en evidence."}
+  ],
+  "vocab": [
+    ["people", "la gente, con verbo en plural"],
+    ["advice", "consejo, incontable"],
+    ["information", "información, nunca informations"],
+    ["evidence", "evidencia, incontable"],
+    ["research", "investigación, incontable"],
+    ["staff", "el personal del servicio"]
+  ],
+  "mission": "Grábate un minuto explicando en inglés por qué indicas una prótesis invertida en un paciente de 75 años y cuenta cuántas veces te salen the people, informations o an advice."
+}
+]
+}

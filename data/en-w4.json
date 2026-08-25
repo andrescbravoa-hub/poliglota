@@ -1,0 +1,217 @@
+{
+"course": "en",
+"w": 4,
+"title": "Shoulder and elbow English",
+"days": [
+{
+  "d": 19,
+  "w": 4,
+  "title": "Anatomía de hombro y codo",
+  "rule": {
+    "h": "La anatomía en inglés no se traduce palabra por palabra: cúbito es ulna, omóplato es scapula y coracoides es coracoid process",
+    "body": "Las palabras que se parecen al español son justo las que fallan. \"Cubital\" solo sobrevive en \"cubital tunnel\"; el nervio es siempre \"ulnar nerve\". Y en el codo, la cúpula radial es \"the radial head\" y articula con el \"capitellum\".",
+    "pairs": [
+      ["the cubital nerve at the elbow", "the ulnar nerve at the elbow"],
+      ["the omoplate and the coracoides", "the scapula and the coracoid process"],
+      ["the radial cupula", "the radial head"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"El hueso que en español llamas cúbito se llama en inglés ___","opts":["cubitus","ulna","radius"],"a":1,"why":"En inglés el cúbito es \"ulna\" y \"cubital\" solo sobrevive en \"cubital tunnel\"."},
+    {"t":"mc","q":"The tendon of the ___ inserts on the lesser tuberosity.","opts":["supraspinatus","subscapularis","infraspinatus"],"a":1,"why":"El subescapular es el único del manguito que se inserta en el troquín."},
+    {"t":"fix","q":"The patient has a lesion of the cubital nerve at the elbow.","a":["The patient has an injury of the ulnar nerve at the elbow.","The patient has an ulnar nerve injury at the elbow."],"why":"El nervio es \"ulnar\" y el daño traumático es \"injury\", no \"lesion\"."},
+    {"t":"tr","q":"El labrum se inserta en el borde de la glena.","a":["The labrum attaches to the rim of the glenoid.","The labrum is attached to the glenoid rim."],"why":"El borde óseo de la glena es el \"rim\" y el labrum \"attaches to\" ese borde."},
+    {"t":"listen","q":"The long head of the biceps runs in the bicipital groove.","a":["The long head of the biceps runs in the bicipital groove."],"why":"La corredera bicipital es el \"bicipital groove\" y el trayecto se describe con \"runs\"."},
+    {"t":"mc","q":"\"Shoulder blade\" es la manera de decirle al paciente...","opts":["the clavicle","the scapula","the humerus"],"a":1,"why":"En consulta se dice \"shoulder blade\" y en el paper \"scapula\"."},
+    {"t":"fix","q":"The coracoides is the origin of the conjoint tendon.","a":["The coracoid process is the origin of the conjoint tendon.","The coracoid is the origin of the conjoint tendon."],"why":"En inglés no existe \"coracoides\" y el término correcto es \"coracoid process\"."},
+    {"t":"tr","q":"El nervio axilar pasa por debajo de la cápsula inferior.","a":["The axillary nerve runs below the inferior capsule.","The axillary nerve passes under the inferior capsule."],"why":"Para el trayecto de un nervio el inglés prefiere \"runs\" antes que \"passes\"."},
+    {"t":"listen","q":"The radial head articulates with the capitellum of the distal humerus.","a":["The radial head articulates with the capitellum of the distal humerus."],"why":"El cóndilo humeral que recibe la cúpula radial se llama \"capitellum\" en inglés americano."},
+    {"t":"mc","q":"The ___ acromion is type three in the Bigliani classification.","opts":["flat","curved","hooked"],"a":2,"why":"El tipo tres de Bigliani es el acromion en gancho, \"hooked\"."}
+  ],
+  "vocab": [
+    ["ulna", "cúbito"],
+    ["glenoid rim", "borde glenoideo"],
+    ["labrum", "labrum / rodete glenoideo"],
+    ["coracoid process", "apófisis coracoides"],
+    ["olecranon", "olécranon"],
+    ["capitellum", "cóndilo humeral (para la cúpula radial)"]
+  ],
+  "mission": "Coge la última resonancia de hombro que informaste y reescribe sus tres primeras líneas en inglés, nombrando cada estructura con el término americano. Comprueba que no has escrito ni cubital nerve ni omoplate."
+},
+{
+  "d": 20,
+  "w": 4,
+  "title": "Patología: tear, injury y lesion",
+  "rule": {
+    "h": "El tendón del manguito se \"tears\", no se \"ruptures\", y \"injury\" no es lo mismo que \"lesion\"",
+    "body": "\"Injury\" es el daño traumático que sufre el paciente; \"lesion\" es el hallazgo estructural que ves en la imagen o en la artroscopia. El grosor de la rotura se dice \"full-thickness\" o \"partial-thickness\", nunca \"total\" ni \"complete-thickness\".",
+    "pairs": [
+      ["a rupture of the supraspinatus", "a supraspinatus tear"],
+      ["a lesion of the ulnar nerve after the fall", "an ulnar nerve injury after the fall"],
+      ["a total tear of the cuff", "a full-thickness tear of the cuff"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Una rotura que atraviesa todo el espesor del tendón es a ___ tear.","opts":["complete-thickness","full-thickness","total-thickness"],"a":1,"why":"El inglés opone \"full-thickness\" a \"partial-thickness\" y no admite las otras dos formas."},
+    {"t":"fix","q":"The MRI showed a complete rupture of the supraspinatus tendon.","a":["The MRI showed a full-thickness tear of the supraspinatus tendon.","The MRI showed a complete tear of the supraspinatus tendon."],"why":"En hombro el tendón \"tears\" y \"rupture\" se reserva casi solo para el bíceps distal y el Aquiles."},
+    {"t":"tr","q":"Es una capsulitis adhesiva, lo que el paciente llama hombro congelado.","a":["It is adhesive capsulitis, what the patient calls a frozen shoulder.","This is adhesive capsulitis, which patients call frozen shoulder."],"why":"\"Frozen shoulder\" es el término de consulta y \"adhesive capsulitis\" el del paper."},
+    {"t":"mc","q":"The anteroinferior labral tear seen after a dislocation is called a ___ lesion.","opts":["Hill-Sachs","Bankart","SLAP"],"a":1,"why":"El Bankart es el labrum anteroinferior y el Hill-Sachs la impactación de la cabeza humeral."},
+    {"t":"listen","q":"He has recurrent anterior instability with a large engaging Hill-Sachs lesion.","a":["He has recurrent anterior instability with a large engaging Hill-Sachs lesion."],"why":"\"Engaging\" describe el Hill-Sachs que engancha en el borde glenoideo."},
+    {"t":"fix","q":"The patient suffers of a lateral epicondylitis since six months.","a":["The patient has had lateral epicondylitis for six months.","The patient has suffered from lateral epicondylitis for six months."],"why":"Es \"suffer from\" y la duración va con present perfect y \"for\"."},
+    {"t":"tr","q":"El paciente refiere hormigueo en el cuarto y quinto dedos por compresión en el túnel cubital.","a":["The patient reports tingling in the fourth and fifth fingers from compression at the cubital tunnel.","The patient complains of tingling in the ring and little fingers due to compression at the cubital tunnel."],"why":"El túnel cubital es la única excepción donde el inglés sí usa \"cubital\" en el codo."},
+    {"t":"listen","q":"Subacromial impingement is a clinical diagnosis, not a radiographic one.","a":["Subacromial impingement is a clinical diagnosis, not a radiographic one."],"why":"Frase de discusión que necesitas para defender un diagnóstico clínico en la reunión."},
+    {"t":"mc","q":"En un informe de resonancia, \"the lesion\" se refiere a...","opts":["el traumatismo que lo causó","el hallazgo estructural visible","el mecanismo lesional"],"a":1,"why":"\"Lesion\" nombra el hallazgo y el trauma que lo produjo es \"injury\"."},
+    {"t":"fix","q":"She has a frozen shoulder because of a diabetes.","a":["She has a frozen shoulder because of diabetes.","She has a frozen shoulder due to diabetes."],"why":"Las enfermedades incontables como \"diabetes\" van sin artículo en inglés."}
+  ],
+  "vocab": [
+    ["full-thickness tear", "rotura completa (de todo el espesor)"],
+    ["impingement", "pinzamiento subacromial"],
+    ["adhesive capsulitis", "capsulitis adhesiva / hombro congelado"],
+    ["instability", "inestabilidad"],
+    ["lateral epicondylitis", "epicondilitis lateral / codo de tenista"],
+    ["cubital tunnel syndrome", "síndrome del túnel cubital"]
+  ],
+  "mission": "Escribe en inglés, en cinco líneas, la historia del último paciente de inestabilidad que viste, usando injury para el episodio y lesion para lo que muestra la imagen. Léela en voz alta antes de guardarla."
+},
+{
+  "d": 21,
+  "w": 4,
+  "title": "Exploración física y maniobras",
+  "rule": {
+    "h": "Las maniobras se \"perform\", salen \"positive\" o \"negative\", y donde duele el paciente \"is tender to palpation\"",
+    "body": "Nunca se dice \"make a test\": se dice \"perform\" o \"do\". El resultado se escribe \"the test was positive for a supraspinatus tear\", con \"for\" y el diagnóstico, no con \"to\". Y \"pain in the palpation\" es un calco: en inglés es \"tender to palpation over\".",
+    "pairs": [
+      ["We made the Neer test", "We performed the Neer test"],
+      ["Jobe test was positive to impingement", "Jobe's test was positive for impingement"],
+      ["He has pain in the palpation of the epicondyle", "He is tender to palpation over the epicondyle"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"The ___ can test is the other name for the Jobe test.","opts":["full","empty","open"],"a":1,"why":"Jobe se hace con el pulgar hacia abajo, como si vaciaras una lata."},
+    {"t":"fix","q":"We made the Hawkins test and it was positive.","a":["We performed the Hawkins test and it was positive.","We did the Hawkins test and it was positive."],"why":"Las maniobras se \"perform\" o se \"do\", nunca se \"make\"."},
+    {"t":"tr","q":"El signo de Neer fue positivo y reprodujo el dolor del paciente.","a":["Neer's sign was positive and reproduced the patient's pain.","The Neer test was positive and reproduced the patient's pain."],"why":"\"To reproduce the pain\" es la fórmula fija del informe de exploración."},
+    {"t":"listen","q":"The apprehension test was positive at ninety degrees of abduction and external rotation.","a":["The apprehension test was positive at ninety degrees of abduction and external rotation."],"why":"La aprensión se busca en abducción y rotación externa máximas."},
+    {"t":"mc","q":"Cozen's test is used to assess the ___","opts":["ulnar nerve at the elbow","common extensor origin","rotator cuff"],"a":1,"why":"Cozen carga los extensores de muñeca y explora la epicondilitis lateral."},
+    {"t":"fix","q":"The patient have pain in the palpation of the lateral epicondyle.","a":["The patient is tender to palpation over the lateral epicondyle.","The patient has tenderness to palpation over the lateral epicondyle."],"why":"El inglés clínico dice \"tender to palpation over\" y no \"pain in the palpation\"."},
+    {"t":"tr","q":"El signo de Tinel en el túnel cubital provoca hormigueo hacia el meñique.","a":["Tinel's sign at the cubital tunnel produces tingling into the little finger.","Tapping over the cubital tunnel elicits tingling into the small finger."],"why":"El examen usa \"to elicit\" o \"to produce\" y el hormigueo es \"tingling\"."},
+    {"t":"listen","q":"Speed's test and O'Brien's test were both negative on the left side.","a":["Speed's test and O'Brien's test were both negative on the left side."],"why":"Dos epónimos seguidos dichos a velocidad normal para acostumbrar el oído."},
+    {"t":"mc","q":"\"Range of motion\" se abrevia en la historia americana como ___","opts":["RM","ROM","RoMo"],"a":1,"why":"ROM es la abreviatura estándar del arco de movilidad en la historia americana."},
+    {"t":"tr","q":"Levante el brazo lentamente y avíseme cuando empiece el dolor.","a":["Raise your arm slowly and tell me when the pain starts.","Lift your arm slowly and let me know when the pain begins."],"why":"Las órdenes de exploración van en imperativo simple y sin adornos."}
+  ],
+  "vocab": [
+    ["to perform a test", "realizar una maniobra"],
+    ["tender to palpation", "doloroso a la palpación"],
+    ["empty can test", "maniobra de Jobe"],
+    ["apprehension", "aprensión"],
+    ["range of motion", "arco de movilidad"],
+    ["to elicit", "provocar / desencadenar (un signo)"]
+  ],
+  "mission": "En la próxima consulta de hombro, di en voz baja en inglés cada maniobra que vayas haciendo y su resultado, con la estructura completa: the test was positive for. Hazlo con tres pacientes seguidos."
+},
+{
+  "d": 22,
+  "w": 4,
+  "title": "Imagen: X-rays, MRI y CT",
+  "rule": {
+    "h": "Las pruebas se \"order\" o se \"obtain\", los hallazgos van \"on MRI\" sin artículo y las proyecciones son \"views\"",
+    "body": "\"We asked an MRI\" no existe: es \"we ordered an MRI\". El hallazgo se introduce con \"on MRI\", \"on the axillary view\" o \"MRI showed\". Y el TAC es \"a CT scan\", con \"three-dimensional reconstruction\" cuando pides el 3D para medir pérdida ósea.",
+    "pairs": [
+      ["We asked an MRI of the shoulder", "We ordered an MRI of the shoulder"],
+      ["In the MRI we can see the tear", "On MRI the tear is clearly seen"],
+      ["a TAC with 3D reconstruction", "a CT scan with three-dimensional reconstruction"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"We ___ an MR arthrogram to rule out a labral tear.","opts":["asked","ordered","demanded"],"a":1,"why":"En inglés médico las pruebas se \"order\" o se \"obtain\"."},
+    {"t":"fix","q":"In the MRI we can see a Goutallier grade three of the infraspinatus.","a":["On MRI there is Goutallier grade three fatty infiltration of the infraspinatus.","MRI shows Goutallier grade three fatty infiltration of the infraspinatus."],"why":"El inglés dice \"on MRI\" sin artículo y nombra entera la infiltración grasa."},
+    {"t":"tr","q":"Pedimos un TAC con reconstrucción tridimensional para medir la pérdida ósea glenoidea.","a":["We ordered a CT scan with three-dimensional reconstruction to measure glenoid bone loss.","We obtained a CT with 3D reconstruction to quantify glenoid bone loss."],"why":"La pérdida ósea es \"bone loss\" como sustantivo fijo y nunca \"bone lost\"."},
+    {"t":"listen","q":"The tangent sign is positive, so the supraspinatus is severely atrophic.","a":["The tangent sign is positive, so the supraspinatus is severely atrophic."],"why":"El tangent sign positivo en el corte sagital indica atrofia del supraespinoso."},
+    {"t":"mc","q":"The true AP view of the shoulder is also called the ___ view.","opts":["Grashey","Stryker","Velpeau"],"a":0,"why":"La proyección de Grashey es la AP verdadera, tangencial a la glena."},
+    {"t":"tr","q":"La radiografía simple no muestra fractura, pero la resonancia confirmó la rotura.","a":["Plain radiographs show no fracture, but the MRI confirmed the tear.","The plain films are negative for fracture, but MRI confirmed the tear."],"why":"La radiografía simple es \"plain radiographs\" o \"plain films\" y suele ir en plural."},
+    {"t":"fix","q":"The RMN showed a partial rupture of the subscapularis.","a":["The MRI showed a partial-thickness tear of the subscapularis.","MRI showed a partial tear of the subscapularis."],"why":"La sigla inglesa es MRI y el tendón \"tears\" en lugar de \"ruptures\"."},
+    {"t":"listen","q":"An MR arthrogram is more sensitive than plain MRI for labral tears.","a":["An MR arthrogram is more sensitive than plain MRI for labral tears."],"why":"La artrorresonancia se llama \"MR arthrogram\" y no \"arthro-MRI\"."},
+    {"t":"mc","q":"Al paciente, en inglés americano, la radiografía se le pide como ___","opts":["an X-ray","a radiography","a plain film study"],"a":0,"why":"Al paciente se le habla de \"an X-ray\" y \"radiography\" es el nombre de la técnica."},
+    {"t":"tr","q":"En la proyección axilar se ve claramente la luxación posterior.","a":["The axillary view clearly shows the posterior dislocation.","On the axillary view the posterior dislocation is clearly seen."],"why":"Las proyecciones son \"views\" y suelen ser el sujeto de la frase en inglés."}
+  ],
+  "vocab": [
+    ["plain radiographs", "radiografía simple"],
+    ["MR arthrogram", "artrorresonancia"],
+    ["CT scan", "tomografía computarizada"],
+    ["fatty infiltration", "infiltración grasa"],
+    ["tangent sign", "signo de la tangente"],
+    ["bone loss", "pérdida ósea"]
+  ],
+  "mission": "Abre el PACS y dicta en voz alta en inglés el informe de tres estudios de hombro seguidos, empezando cada hallazgo con on MRI, on CT o on the axillary view. No leas en español primero."
+},
+{
+  "d": 23,
+  "w": 4,
+  "title": "Verbos de quirófano y descripción operatoria",
+  "rule": {
+    "h": "\"To operate\" exige \"on\" delante del paciente, y la descripción operatoria va en pasado simple con verbos concretos",
+    "body": "Se opera \"on the patient\", nunca \"the patient\" a secas. Los verbos que sostienen todo un informe son pocos: debride, repair, release, transfer, resect, place an anchor, suture, take down y convert to. Ninguno de ellos acepta \"make\" ni \"put\" como sustituto.",
+    "pairs": [
+      ["We operated the patient yesterday", "We operated on the patient yesterday"],
+      ["We put two anchors in the footprint", "We placed two anchors in the footprint"],
+      ["We converted the repair in a reverse arthroplasty", "We converted the repair to a reverse arthroplasty"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"We ___ the patient last Thursday for a cuff repair.","opts":["operated","operated on","made surgery to"],"a":1,"why":"\"Operate\" es intransitivo y exige \"on\" delante del paciente."},
+    {"t":"fix","q":"We operated the patient on Thursday and he went home the same day.","a":["We operated on the patient on Thursday and he went home the same day.","We took the patient to the OR on Thursday and he went home the same day."],"why":"El paciente nunca puede ser objeto directo del verbo \"operate\"."},
+    {"t":"tr","q":"Desbridamos los bordes del tendón y colocamos dos anclajes en la huella.","a":["We debrided the tendon edges and placed two anchors in the footprint.","We debrided the edges of the tendon and inserted two anchors at the footprint."],"why":"La huella de inserción del manguito es el \"footprint\" y los anclajes se \"place\" o se \"insert\"."},
+    {"t":"listen","q":"We released the coracohumeral ligament and the rotator interval before the repair.","a":["We released the coracohumeral ligament and the rotator interval before the repair."],"why":"\"To release\" es liberar una estructura y no tiene nada que ver con dar el alta."},
+    {"t":"mc","q":"If the cuff is irreparable, we can ___ the repair to a reverse arthroplasty.","opts":["convert","transform","change"],"a":0,"why":"El verbo fijo del quirófano es \"convert to\", con esa preposición."},
+    {"t":"tr","q":"Se resecó el extremo distal de la clavícula por artrosis acromioclavicular.","a":["The distal clavicle was resected for acromioclavicular arthritis.","We resected the distal clavicle because of acromioclavicular arthritis."],"why":"La descripción operatoria admite pasiva impersonal o \"we\" en pasado simple."},
+    {"t":"fix","q":"The tendon was sutured with a double row technique and the patient was send to recovery.","a":["The tendon was repaired with a double-row technique and the patient was sent to recovery.","The tendon was sutured with a double-row technique and the patient was sent to the recovery room."],"why":"El participio de \"send\" es \"sent\" y la técnica lleva guion cuando funciona como adjetivo."},
+    {"t":"listen","q":"The patient was positioned in the beach-chair position under an interscalene block.","a":["The patient was positioned in the beach-chair position under an interscalene block."],"why":"Silla de playa y bloqueo interescalénico son la rutina de tu quirófano de hombro."},
+    {"t":"mc","q":"A latissimus dorsi ___ is an option for an irreparable posterosuperior tear.","opts":["transfer","translation","transposition"],"a":0,"why":"En inglés la transferencia tendinosa es siempre \"tendon transfer\"."},
+    {"t":"tr","q":"Convertimos la artroscopia en cirugía abierta porque no controlábamos el sangrado.","a":["We converted the arthroscopy to an open procedure because we could not control the bleeding.","We converted to an open procedure because the bleeding was not controlled."],"why":"\"To convert to an open procedure\" es la fórmula estándar de la reconversión."}
+  ],
+  "vocab": [
+    ["to debride", "desbridar"],
+    ["to release", "liberar (una estructura)"],
+    ["suture anchor", "anclaje con sutura"],
+    ["footprint", "huella de inserción"],
+    ["tendon transfer", "transferencia tendinosa"],
+    ["to take down", "soltar / liberar (adherencias, un tendón)"]
+  ],
+  "mission": "Escribe en inglés la descripción operatoria completa de tu última artroscopia, sin mirar plantillas y usando al menos seis de los verbos del día. Después cuenta cuántas veces has escrito make o put donde no tocaba."
+},
+{
+  "d": 24,
+  "w": 4,
+  "title": "Revisión: el caso de hombro y codo de principio a fin",
+  "rule": {
+    "h": "Hoy juntas anatomía, patología, exploración, imagen y quirófano en las frases largas de la reunión de los jueves",
+    "body": "Las trampas del hispanohablante vuelven todas juntas: operate on, injury frente a lesion, tear frente a rupture y physical therapy en vez de physiotherapy. Añade las fórmulas de decisión que usa la literatura americana: we elected to, he failed conservative treatment, at six months of follow-up.",
+    "pairs": [
+      ["a lesion of the cuff operated by arthroscopy", "an arthroscopically repaired rotator cuff tear"],
+      ["He was sent to physiotherapy after the surgery", "He was referred to physical therapy after surgery"],
+      ["We are going to operate him next week", "We are going to operate on him next week"]
+    ]
+  },
+  "ex": [
+    {"t":"listen","q":"A sixty-two-year-old man presented with night pain and a positive empty can test on the right shoulder.","a":["A sixty-two-year-old man presented with night pain and a positive empty can test on the right shoulder."],"why":"Apertura clásica de presentación de caso con edad, síntoma y maniobra en una sola frase."},
+    {"t":"tr","q":"En la reunión del jueves presenté un varón de cincuenta años con una rotura masiva del manguito e infiltración grasa Goutallier tres.","a":["At Thursday's meeting I presented a fifty-year-old man with a massive rotator cuff tear and Goutallier grade three fatty infiltration.","In the Thursday meeting I presented a fifty-year-old male with a massive cuff tear and grade three fatty infiltration."],"why":"Las edades van con guiones y en singular como adjetivo compuesto, \"fifty-year-old\"."},
+    {"t":"fix","q":"We operated him by arthroscopy and after we sent him to the physiotherapy.","a":["We operated on him arthroscopically and then referred him to physical therapy.","We performed an arthroscopic repair and then referred him to physical therapy."],"why":"En inglés americano es \"physical therapy\" y al paciente se le \"refers\", no se le \"sends\"."},
+    {"t":"mc","q":"\"He sustained an injury\" frente a \"the MRI showed a lesion\": la diferencia es que ___","opts":["\"injury\" es el daño traumático y \"lesion\" el hallazgo estructural","son sinónimos intercambiables","\"lesion\" siempre implica mayor gravedad"],"a":0,"why":"\"Injury\" apunta al mecanismo y \"lesion\" al hallazgo que ves en la imagen."},
+    {"t":"listen","q":"Given the fatty infiltration and his age, we elected to convert to a reverse arthroplasty.","a":["Given the fatty infiltration and his age, we elected to convert to a reverse arthroplasty."],"why":"\"We elected to\" es el verbo de decisión quirúrgica en la literatura americana."},
+    {"t":"tr","q":"El paciente lleva ocho meses con dolor y no ha mejorado con fisioterapia ni con infiltraciones.","a":["The patient has had pain for eight months and has not improved with physical therapy or injections.","He has had shoulder pain for eight months and has failed physical therapy and injections."],"why":"\"To fail physical therapy\" es la fórmula americana para el fracaso del tratamiento conservador."},
+    {"t":"fix","q":"The rupture was total and we made a transfer of the latissimus dorsi.","a":["The tear was massive and we performed a latissimus dorsi transfer.","The tear was full-thickness and we performed a latissimus dorsi tendon transfer."],"why":"\"Total rupture\" y \"make a transfer\" son calcos que ningún cirujano americano diría."},
+    {"t":"listen","q":"At six months of follow-up he had regained active elevation above ninety degrees without pain.","a":["At six months of follow-up he had regained active elevation above ninety degrees without pain."],"why":"\"To regain active elevation\" es la manera limpia de contar la recuperación funcional."},
+    {"t":"mc","q":"En un informe operatorio, \"we took down the adhesions\" significa que ___","opts":["se liberaron las adherencias","se documentaron las adherencias","se dejaron intactas las adherencias"],"a":0,"why":"\"To take down\" es soltar o liberar tejido, un phrasal muy frecuente en quirófano."},
+    {"t":"tr","q":"Si el túnel cubital sigue sintomático a los tres meses, propondremos una transposición anterior del nervio cubital.","a":["If the cubital tunnel is still symptomatic at three months, we will propose an anterior transposition of the ulnar nerve.","If he remains symptomatic at three months, we will offer an anterior ulnar nerve transposition."],"why":"Junta el par cubital y ulnar con un condicional de tipo uno en una frase larga."}
+  ],
+  "vocab": [
+    ["physical therapy", "fisioterapia (término americano)"],
+    ["to refer a patient", "derivar a un paciente"],
+    ["to fail conservative treatment", "fracasar el tratamiento conservador"],
+    ["we elected to", "optamos por"],
+    ["follow-up", "seguimiento"],
+    ["irreparable tear", "rotura irreparable"]
+  ],
+  "mission": "Presenta en voz alta y en inglés, en dos minutos cronometrados, el caso que llevas a la reunión de este jueves: edad, mecanismo, exploración, imagen, decisión y seguimiento. Grábate y escucha si dices operate on y physical therapy sin pensarlo."
+}
+]
+}

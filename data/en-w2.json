@@ -1,0 +1,217 @@
+{
+"course": "en",
+"w": 2,
+"title": "Tenses on autopilot",
+"days": [
+{
+  "d": 7,
+  "w": 2,
+  "title": "Present perfect frente a past simple",
+  "rule": {
+    "h": "Lo fechado y cerrado va en past simple; lo que sigue conectado con hoy va en present perfect",
+    "body": "El español usa \"he operado ayer\" sin problema, pero el inglés no lo tolera: yesterday, last week, in 2023 y ago cierran el periodo y obligan a past simple. Reserva el present perfect para experiencia sin fecha (ever, never), balance de un periodo abierto (this year, this morning) y resultados que siguen vivos. Es el error que más te va a delatar en un congreso.",
+    "pairs": [
+      ["I have operated on him yesterday", "I operated on him yesterday"],
+      ["I am here since March", "I have been here since March"],
+      ["Did you ever see a floating shoulder?", "Have you ever seen a floating shoulder?"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"___ him last Thursday in the outpatient clinic.","opts":["I have operated on","I operated on","I have operate on"],"a":1,"why":"\"Last Thursday\" es un momento cerrado y cierra la puerta al present perfect."},
+    {"t":"mc","q":"I ___ in Porto Alegre since February and I am still here.","opts":["have been","was","am"],"a":0,"why":"\"Since\" abre un periodo que sigue vivo hoy y eso pide present perfect."},
+    {"t":"fix","q":"I have finished my residency in Ecuador in 2023.","a":["I finished my residency in Ecuador in 2023."],"why":"Una fecha cerrada obliga al past simple aunque el hecho te siga definiendo."},
+    {"t":"tr","q":"¿Alguna vez has hecho una prótesis invertida en un paciente joven?","a":["Have you ever done a reverse arthroplasty in a young patient?","Have you ever performed a reverse arthroplasty in a young patient?"],"why":"\"Alguna vez\" sin fecha es experiencia de vida y va en present perfect."},
+    {"t":"listen","q":"I have already seen three cuff tears in the clinic this morning.","a":["I have already seen three cuff tears in the clinic this morning.","I've already seen three cuff tears in the clinic this morning."],"why":"\"This morning\" todavía no ha terminado y por eso el periodo sigue abierto."},
+    {"t":"fix","q":"The patient has broken his clavicle two months ago.","a":["The patient broke his clavicle two months ago."],"why":"\"Ago\" siempre mide desde un punto ya cerrado del pasado."},
+    {"t":"tr","q":"Hemos operado a doce pacientes de manguito este año.","a":["We have operated on twelve rotator cuff patients this year.","We have done twelve rotator cuff repairs this year."],"why":"\"This year\" es un periodo que aún no se ha cerrado y admite el balance."},
+    {"t":"listen","q":"She had surgery in March and she has not slept well since then.","a":["She had surgery in March and she has not slept well since then.","She had surgery in March and she hasn't slept well since then."],"why":"La primera mitad es un hecho fechado y la segunda un efecto que continúa."},
+    {"t":"mc","q":"¿Cuál es la apertura correcta de una historia clínica?","opts":["The patient has presented to the ER on Monday night.","The patient presented to the ER on Monday night.","The patient is presented to the ER on Monday night."],"a":1,"why":"La historia clínica narra hechos fechados y va entera en past simple."},
+    {"t":"tr","q":"Nunca he visto una luxación posterior tan tardía.","a":["I have never seen such a late posterior dislocation.","I have never seen a posterior dislocation this late."],"why":"\"Nunca hasta hoy\" es un balance de experiencia y pide present perfect."}
+  ],
+  "vocab": [
+    ["outpatient clinic", "consulta externa / ambulatorio"],
+    ["ago", "hace (tanto tiempo)"],
+    ["already", "ya"],
+    ["yet", "todavía / ya (en preguntas y negativas)"],
+    ["ever", "alguna vez"],
+    ["case conference", "reunión de casos"]
+  ],
+  "mission": "Antes de la reunión de casos del jueves, cuéntate en voz baja en inglés los dos últimos pacientes que operaste: la historia fechada en past simple y el estado de hoy en present perfect. Si dudas, es que la frase lleva fecha."
+},
+{
+  "d": 8,
+  "w": 2,
+  "title": "Cuánto tiempo lleva: for, since y how long",
+  "rule": {
+    "h": "La duración se dice con how long + have been + -ing, con for para la cantidad y since para el punto de partida",
+    "body": "El inglés no tiene el verbo \"llevar\" ni un \"¿desde cuándo?\" literal, así que \"llevo tres meses operando hombro\" sale como \"I have been operating on shoulders for three months\". Con for va una cantidad de tiempo y con since un momento concreto del calendario. En la anamnesis lo vas a necesitar en cada paciente.",
+    "pairs": [
+      ["How much time do you have this pain?", "How long have you had this pain?"],
+      ["I am working here since January", "I have been working here since January"],
+      ["He has this pain since three months", "He has had this pain for three months"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"___ has your shoulder been hurting?","opts":["How much time","How long","How many time"],"a":1,"why":"El inglés mide la duración con \"how long\" y no con una traducción literal de cuánto tiempo."},
+    {"t":"mc","q":"I have been living in Porto Alegre ___ last February.","opts":["for","since","during"],"a":1,"why":"\"Since\" marca el punto de arranque mientras que \"for\" mediría la cantidad."},
+    {"t":"fix","q":"I am working in the shoulder group since March.","a":["I have been working in the shoulder group since March.","I've been working in the shoulder group since March."],"why":"El presente simple corta la acción en el ahora y pierde todo el recorrido previo."},
+    {"t":"tr","q":"¿Desde cuándo le despierta el dolor por la noche?","a":["How long has the pain been waking you up at night?","How long has the pain been waking you up during the night?"],"why":"El inglés pregunta por la duración completa y no por la fecha de inicio."},
+    {"t":"listen","q":"He has been doing physical therapy three times a week for two months.","a":["He has been doing physical therapy three times a week for two months.","He's been doing physical therapy three times a week for two months."],"why":"\"For\" mide aquí la duración total del tratamiento hasta hoy."},
+    {"t":"fix","q":"She has been having a frozen shoulder since one year.","a":["She has had a frozen shoulder for a year.","She has had a frozen shoulder for one year."],"why":"\"Have\" de posesión no admite continuo y una cantidad de tiempo pide for."},
+    {"t":"tr","q":"Llevo dos años operando hombro casi todos los martes.","a":["I have been operating on shoulders almost every Tuesday for two years.","I have been doing shoulder surgery almost every Tuesday for two years."],"why":"El verbo llevar del español se traduce con el propio present perfect continuous."},
+    {"t":"listen","q":"How long have you been waiting for the MRI report?","a":["How long have you been waiting for the MRI report?"],"why":"Pregunta de secretaría con la estructura completa de duración en cuatro palabras."},
+    {"t":"mc","q":"The resident ___ the same paper all week and still hasn't finished it.","opts":["read","has been reading","is reading"],"a":1,"why":"La acción sigue sin terminar y lo que interesa es el proceso, no el resultado."},
+    {"t":"tr","q":"Hace tres semanas que no duerme sobre el lado derecho.","a":["He hasn't slept on his right side for three weeks.","He has not been able to sleep on his right side for three weeks."],"why":"En negativo el inglés prefiere el perfecto simple a la forma continua."}
+  ],
+  "vocab": [
+    ["how long", "cuánto tiempo lleva"],
+    ["since", "desde (un punto concreto)"],
+    ["for", "durante (una cantidad de tiempo)"],
+    ["waiting list", "lista de espera"],
+    ["ongoing", "en curso / que sigue"],
+    ["to keep + -ing", "seguir haciendo algo"]
+  ],
+  "mission": "Antes de entrar al ambulatorio, di en voz alta en inglés las tres preguntas de duración que más usas: how long has it been hurting, since when has it been waking you up y how often does it happen. Repítelas hasta que salgan sin pensar."
+},
+{
+  "d": 9,
+  "w": 2,
+  "title": "Continuo o simple, y los verbos de estado",
+  "rule": {
+    "h": "El continuo es para lo que está en marcha o es temporal; los verbos de estado (know, agree, see, mean, look) van en simple",
+    "body": "\"I am thinking about the implant\" sí, pero \"I am knowing\" no existe. Con have depende del sentido: \"I have a difficult case\" es posesión y no admite -ing, mientras que \"I'm having a busy week\" sí. Y cuidado al revés: el presente simple describe rutinas y verdades, no lo que ocurre en este momento.",
+    "pairs": [
+      ["I am not understanding the question", "I don't understand the question"],
+      ["I am agreeing with the reviewer", "I agree with the reviewer"],
+      ["Every Thursday we are discussing the cases", "Every Thursday we discuss the cases"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"I ___ what you mean, but the MRI says otherwise.","opts":["am seeing","see","am understanding"],"a":1,"why":"\"See\" con el sentido de entender es un verbo de estado y no admite continuo."},
+    {"t":"mc","q":"Right now the resident ___ the shoulder in the OR.","opts":["prepares","is preparing","prepare"],"a":1,"why":"Lo que ocurre en este mismo momento pide continuo aunque el español use presente simple."},
+    {"t":"fix","q":"I am not agreeing with the anesthesiologist about the block.","a":["I don't agree with the anesthesiologist about the block.","I do not agree with the anesthesiologist about the block."],"why":"\"Agree\" expresa una opinión estable y en inglés no se pone en marcha."},
+    {"t":"tr","q":"Todos los jueves discutimos los casos difíciles con el jefe.","a":["Every Thursday we discuss the difficult cases with the chief.","Every Thursday we go over the difficult cases with the head of the department."],"why":"Una rutina semanal va en presente simple aunque suene menos vivo que el continuo."},
+    {"t":"listen","q":"I'm having a really busy week, so I'm operating on Saturday as well.","a":["I'm having a really busy week, so I'm operating on Saturday as well.","I am having a really busy week, so I am operating on Saturday as well."],"why":"\"Have\" admite continuo cuando significa vivir una experiencia y no poseer algo."},
+    {"t":"fix","q":"Sorry, I am not knowing that technique very well.","a":["Sorry, I don't know that technique very well.","Sorry, I do not know that technique very well."],"why":"\"Know\" describe un estado permanente y nunca lleva la terminación -ing."},
+    {"t":"tr","q":"Este mes estoy trabajando en el Medcenter los martes.","a":["This month I am working at Medcenter on Tuesdays.","I am working at Medcenter on Tuesdays this month."],"why":"Un arreglo temporal de este mes pide continuo y no presente simple."},
+    {"t":"listen","q":"The patient says the arm feels weak, but he is not losing strength.","a":["The patient says the arm feels weak, but he is not losing strength.","The patient says the arm feels weak, but he isn't losing strength."],"why":"\"Feel\" va en simple cuando describe una sensación estable del paciente."},
+    {"t":"mc","q":"\"The tendon looks thickened on ultrasound\" es correcto porque...","opts":["\"look\" con el sentido de parecer es un verbo de estado","\"look\" no se puede conjugar en tercera persona","es un error y debería ser \"is looking\""],"a":0,"why":"Con el sentido de parecer describe un estado y por eso va en simple."},
+    {"t":"tr","q":"Ahora mismo estoy leyendo el paper que nos mandó el jefe.","a":["Right now I am reading the paper the chief sent us.","I am reading the paper that the chief sent us right now."],"why":"El continuo marca la acción en curso justo en este instante."}
+  ],
+  "vocab": [
+    ["to look like", "parecerse a"],
+    ["to feel weak", "notar debilidad"],
+    ["on call", "de guardia"],
+    ["busy week", "semana cargada"],
+    ["to go over", "repasar / revisar"],
+    ["strength", "fuerza"]
+  ],
+  "mission": "Durante el próximo turno de quirófano, describe mentalmente en inglés diez cosas que el residente está haciendo ahora en continuo y diez que hace siempre en cada cirugía en simple. Fíjate en cuál de las dos te cuesta más."
+},
+{
+  "d": 10,
+  "w": 2,
+  "title": "Futuro: will, going to y present continuous",
+  "rule": {
+    "h": "Will para decisiones del momento y predicciones, going to para planes e indicios, present continuous para lo que ya está en la agenda",
+    "body": "\"I'll send you the op note\" es una decisión que tomas al hablar; \"I'm going to propose a reverse\" ya estaba decidido; \"I'm operating on him on Tuesday at seven\" está en el parte con hora. Después de when, if, before y as soon as el inglés no usa will nunca: usa presente.",
+    "pairs": [
+      ["I will operate him tomorrow at seven", "I'm operating on him tomorrow at seven"],
+      ["When I will finish the fellowship, I will go back", "When I finish the fellowship, I will go back"],
+      ["I think he will can lift the arm", "I think he will be able to lift the arm"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"___ at eight tomorrow; it's already on the OR schedule.","opts":["I will operate","I'm operating","I operate"],"a":1,"why":"Una cita cerrada con hora en la agenda se dice con present continuous."},
+    {"t":"mc","q":"Look at that X-ray: this fracture ___ displace.","opts":["will","is going to","would"],"a":1,"why":"Cuando el indicio ya está delante de los ojos el inglés usa going to."},
+    {"t":"fix","q":"When I will finish the fellowship, I will go back to Ecuador.","a":["When I finish the fellowship, I will go back to Ecuador.","When I finish the fellowship, I'll go back to Ecuador."],"why":"Después de \"when\" el futuro se expresa siempre con presente."},
+    {"t":"tr","q":"Te mando el informe operatorio esta tarde, no te preocupes.","a":["I'll send you the op note this afternoon, don't worry.","I will send you the operative report this afternoon, do not worry."],"why":"Un ofrecimiento decidido en el momento de hablar se hace con will."},
+    {"t":"listen","q":"We're going to start the rehab protocol as soon as the sling comes off.","a":["We're going to start the rehab protocol as soon as the sling comes off.","We are going to start the rehab protocol as soon as the sling comes off."],"why":"\"As soon as\" también rechaza el futuro y arrastra presente detrás."},
+    {"t":"fix","q":"I think he will can lift the arm above his head in six weeks.","a":["I think he will be able to lift the arm above his head in six weeks.","I think he'll be able to lift the arm above his head in six weeks."],"why":"Dos modales no pueden ir seguidos y \"can\" se sustituye por be able to."},
+    {"t":"tr","q":"El congreso es en octubre y voy a presentar dos pósteres.","a":["The conference is in October and I am going to present two posters.","The meeting is in October and I am presenting two posters."],"why":"El plan ya decidido va con going to y la cita fijada admite continuous."},
+    {"t":"listen","q":"I'm seeing him again in three months to check the range of motion.","a":["I'm seeing him again in three months to check the range of motion.","I am seeing him again in three months to check the range of motion."],"why":"Las citas de seguimiento se anuncian en present continuous, no con will."},
+    {"t":"mc","q":"¿Qué forma usarías para una predicción sin ninguna pista delante?","opts":["will","going to","present continuous"],"a":0,"why":"\"Will\" es la opinión o predicción pura, sin evidencia visible que la respalde."},
+    {"t":"tr","q":"Si el dolor no cede en dos semanas, pediremos una resonancia.","a":["If the pain doesn't improve in two weeks, we will order an MRI.","If the pain does not settle in two weeks, we'll order an MRI."],"why":"En la condicional real el si va en presente y solo la consecuencia lleva will."}
+  ],
+  "vocab": [
+    ["OR schedule", "parte / programación de quirófano"],
+    ["op note", "informe operatorio"],
+    ["to displace", "desplazarse (una fractura)"],
+    ["range of motion", "arco de movilidad"],
+    ["to be able to", "poder / ser capaz de"],
+    ["as soon as", "en cuanto"]
+  ],
+  "mission": "Escribe en inglés en tres líneas el plan de quirófano de mañana: una cita con hora en present continuous, una decisión ya tomada con going to y una predicción sobre el resultado con will. Léelo en voz alta antes de dormir."
+},
+{
+  "d": 11,
+  "w": 2,
+  "title": "Condicionales: de la regla fija al arrepentimiento",
+  "rule": {
+    "h": "Cero para lo que se cumple siempre, primera para lo probable, segunda para lo hipotético y tercera para lo que ya no tiene remedio",
+    "body": "If you cut the axillary nerve, the deltoid dies es una regla fija. If the pain persists, we will operate es lo probable. If he were younger, I would repair the cuff es hipotético. If we had fixed it earlier, he wouldn't have needed a prosthesis ya es pasado cerrado. La mixta une causa pasada con consecuencia de hoy, y es la que más usarás discutiendo casos.",
+    "pairs": [
+      ["If the pain will persist, we will operate", "If the pain persists, we will operate"],
+      ["If I would have known, I would have ordered a CT", "If I had known, I would have ordered a CT"],
+      ["If he was younger, I would repair the cuff", "If he were younger, I would repair the cuff"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"If the tear ___ small, we start with physical therapy.","opts":["will be","is","would be"],"a":1,"why":"Una regla que se cumple siempre lleva presente en las dos mitades de la frase."},
+    {"t":"mc","q":"If we ___ the fracture earlier, he wouldn't have this stiffness today.","opts":["had fixed","fixed","would fix"],"a":0,"why":"La causa imposible del pasado va en past perfect aunque la consecuencia sea de hoy."},
+    {"t":"fix","q":"If the pain will persist after three months, we will operate.","a":["If the pain persists after three months, we will operate.","If the pain persists after three months, we'll operate."],"why":"El inglés nunca pone will detrás de if en la condicional real."},
+    {"t":"tr","q":"Si yo fuera él, aceptaría la prótesis invertida.","a":["If I were him, I would accept the reverse arthroplasty.","If I were him, I'd accept the reverse arthroplasty."],"why":"La segunda condicional usa \"were\" en todas las personas en registro formal."},
+    {"t":"listen","q":"If I had seen the CT scan before, I would have chosen a different implant.","a":["If I had seen the CT scan before, I would have chosen a different implant."],"why":"Frase de discusión de casos para reconocer un error ya cerrado sin excusas."},
+    {"t":"fix","q":"If I would have known about the diabetes, I would have delayed the surgery.","a":["If I had known about the diabetes, I would have delayed the surgery.","Had I known about the diabetes, I would have delayed the surgery."],"why":"El would solo aparece en la consecuencia y nunca dentro de la parte del if."},
+    {"t":"tr","q":"Si no hubiera fumado, la artrodesis habría consolidado.","a":["If he hadn't smoked, the fusion would have healed.","If he had not smoked, the arthrodesis would have united."],"why":"Tercera condicional pura porque ni la causa ni el efecto se pueden cambiar ya."},
+    {"t":"listen","q":"If you don't wear the sling at night, the repair can fail in the first six weeks.","a":["If you don't wear the sling at night, the repair can fail in the first six weeks.","If you do not wear the sling at night, the repair can fail in the first six weeks."],"why":"Advertencia al paciente con condicional real y consecuencia probable."},
+    {"t":"mc","q":"\"If he had listened to the physical therapist, he would be back at work now\" es una condicional...","opts":["mixta","tercera pura","segunda"],"a":0,"why":"La causa está en el pasado pero la consecuencia se mide en el presente."},
+    {"t":"tr","q":"Si el residente hubiera pedido la proyección axilar, ahora sabríamos si está luxado.","a":["If the resident had ordered the axillary view, we would know now whether it is dislocated.","If the resident had ordered the axillary X-ray, we would know now if it is dislocated."],"why":"Mezcla pasado imposible con consecuencia presente y por eso la consecuencia va sin have."}
+  ],
+  "vocab": [
+    ["to heal", "consolidar / cicatrizar"],
+    ["unless", "a menos que"],
+    ["otherwise", "de lo contrario"],
+    ["to delay surgery", "posponer la cirugía"],
+    ["axillary view", "proyección axilar"],
+    ["to fail", "fallar (una reparación)"]
+  ],
+  "mission": "Para la reunión de casos del jueves prepara dos frases en inglés sobre un caso que salió mal: una en tercera condicional con lo que habrías hecho distinto y otra en segunda con lo que harías si volviera a entrar hoy. Dilas en voz alta antes de entrar a la sala."
+},
+{
+  "d": 12,
+  "w": 2,
+  "title": "Revisión: contar un caso completo con todos los tiempos",
+  "rule": {
+    "h": "Un caso real mezcla past simple para la historia, present perfect para el balance, continuous para la evolución y condicional para la discusión",
+    "body": "Hoy las frases son largas y llevan dos o tres tiempos cada una, como cuando presentas de verdad. El error no suele estar en el tiempo aislado, sino en la costura: el punto donde el relato pasa de lo cerrado a lo que sigue abierto. Lee cada frase entera en voz alta antes de responder y localiza dónde cambia el verbo.",
+    "pairs": [
+      ["He was operated three months ago and he improves slowly", "He was operated on three months ago and he has been improving slowly"],
+      ["Since he came back to work, he is having more pain", "Since he came back to work, he has been having more pain"],
+      ["If we would operate earlier, the result was better", "If we had operated earlier, the result would have been better"]
+    ]
+  },
+  "ex": [
+    {"t":"listen","q":"The patient fell off his motorbike in March and has been unable to work since then.","a":["The patient fell off his motorbike in March and has been unable to work since then."],"why":"El hecho fechado va en simple y el efecto que continúa hasta hoy en perfecto."},
+    {"t":"fix","q":"He was operated three months ago and since then he improves very slowly.","a":["He was operated on three months ago and since then he has been improving very slowly."],"why":"\"Operate\" exige la preposición on y la evolución abierta pide perfecto continuo."},
+    {"t":"tr","q":"Lleva seis meses en rehabilitación y todavía no ha recuperado la rotación externa completa.","a":["He has been in physical therapy for six months and he still hasn't regained full external rotation.","He has been doing physical therapy for six months and has not regained full external rotation yet."],"why":"La duración va con for y el balance de hoy con present perfect."},
+    {"t":"mc","q":"¿Cuál es la apertura correcta de una presentación de caso?","opts":["A sixty-two-year-old man presented to our clinic with six months of shoulder pain.","A sixty-two-year-old man has presented to our clinic with six months of shoulder pain.","A sixty-two-year-old man is presenting to our clinic since six months of shoulder pain."],"a":0,"why":"La historia del paciente se narra como una secuencia cerrada en past simple."},
+    {"t":"fix","q":"I am working with the shoulder group since one year and I have learned a lot.","a":["I have been working with the shoulder group for a year and I have learned a lot.","I've been working with the shoulder group for a year and I have learned a lot."],"why":"El español encadena presente con desde hace, pero el inglés necesita perfecto continuo con for."},
+    {"t":"listen","q":"If we had ordered a CT scan at the first visit, we would not be discussing a revision today.","a":["If we had ordered a CT scan at the first visit, we would not be discussing a revision today.","If we had ordered a CT scan at the first visit, we wouldn't be discussing a revision today."],"why":"Condicional mixta con la causa en el pasado y la consecuencia en la reunión de hoy."},
+    {"t":"tr","q":"El jueves que viene presento el caso y voy a proponer una reconstrucción capsular superior.","a":["Next Thursday I am presenting the case and I am going to propose a superior capsular reconstruction.","Next Thursday I'm presenting the case and I will propose a superior capsular reconstruction."],"why":"La cita de la agenda va en continuous y la intención ya decidida con going to."},
+    {"t":"mc","q":"Since he started the strengthening program, his pain ___ considerably.","opts":["improved","has improved","is improving"],"a":1,"why":"\"Since\" abre un periodo que llega hasta hoy y arrastra present perfect."},
+    {"t":"tr","q":"Si el paciente no dejara de fumar, no le ofrecería una artrodesis.","a":["If the patient didn't quit smoking, I wouldn't offer him an arthrodesis.","If the patient did not stop smoking, I would not offer him a fusion."],"why":"Hipótesis poco probable en presente y por eso pasado en el if con would en la consecuencia."},
+    {"t":"listen","q":"How long has he been having night pain, and has he ever had a similar episode before?","a":["How long has he been having night pain, and has he ever had a similar episode before?"],"why":"Dos preguntas de anamnesis encadenadas con las dos caras del perfecto."}
+  ],
+  "vocab": [
+    ["to regain", "recuperar (movilidad)"],
+    ["external rotation", "rotación externa"],
+    ["revision surgery", "cirugía de revisión"],
+    ["strengthening", "fortalecimiento"],
+    ["to quit smoking", "dejar de fumar"],
+    ["first visit", "primera consulta"]
+  ],
+  "mission": "Grábate contando en inglés un caso completo de dos minutos: historia en past simple, evolución en present perfect continuous y la duda quirúrgica en condicional. Escúchate y marca cada punto donde cambia el tiempo verbal."
+}
+]
+}

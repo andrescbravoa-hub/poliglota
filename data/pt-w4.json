@@ -1,0 +1,217 @@
+{
+"course": "pt",
+"w": 4,
+"title": "Regência: as preposições certas",
+"days": [
+{
+  "d": 19,
+  "w": 4,
+  "title": "Verbos com DE: preciso de, queixa-se de",
+  "rule": {
+    "h": "Estos verbos no sueltan el \"de\", y ese \"de\" se funde con el artículo: do, da, dos, das",
+    "body": "En español dices \"necesito una resonancia\" y \"reclamó la demora\"; en portugués van con de: preciso de uma ressonância, reclamou da demora. Gostar, precisar, lembrar-se, esquecer-se, queixar-se, reclamar y duvidar arrastran todos el mismo \"de\". Cuando detrás viene el artículo la contracción es obligatoria: nunca escribas \"de o\" ni \"de a\".",
+    "pairs": [
+      ["preciso uma ressonância do ombro direito", "preciso de uma ressonância do ombro direito"],
+      ["a paciente reclamou a demora do ambulatório", "a paciente reclamou da demora do ambulatório"],
+      ["gosto muito de o ambulatório de quinta", "gosto muito do ambulatório de quinta"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"A paciente ___ dor noturna no ombro direito há seis meses.","opts":["se queixa de","se queixa","queixa de"],"a":0,"why":"\"Queixar-se\" arrastra siempre el \"de\" delante del síntoma."},
+    {"t":"fix","q":"Preciso uma ressonância do ombro esquerdo antes de decidir a cirurgia.","a":["Preciso de uma ressonância do ombro esquerdo antes de decidir a cirurgia."],"why":"Delante de un sustantivo, \"precisar\" pide \"de\" aunque en español no lleve nada."},
+    {"t":"tr","q":"No me acuerdo del nombre del residente que operó ayer.","a":["Não me lembro do nome do residente que operou ontem.","Eu não me lembro do nome do residente que operou ontem."],"why":"\"Lembrar-se\" pide \"de\" y de + o se contrae en \"do\"."},
+    {"t":"mc","q":"O chefe ___ do atraso do centro cirúrgico na reunião de quinta.","opts":["reclamou","reclamou por","reclamou a"],"a":0,"why":"En portugués se reclama \"de\" algo y no \"por\" algo como en español."},
+    {"t":"fix","q":"Eu gosto muito de o ambulatório de ombro das segundas.","a":["Gosto muito do ambulatório de ombro das segundas.","Eu gosto muito do ambulatório de ombro das segundas."],"why":"\"De\" más artículo jamás se escriben separados en portugués."},
+    {"t":"listen","q":"Ele se queixa de formigamento na mão desde a cirurgia do cotovelo.","a":["Ele se queixa de formigamento na mão desde a cirurgia do cotovelo."],"why":"\"Queixar-se de\" es la fórmula con la que abres casi toda anamnesis."},
+    {"t":"tr","q":"El residente dudó del diagnóstico y pidió una tomografía.","a":["O residente duvidou do diagnóstico e pediu uma tomografia.","O residente duvidou do diagnóstico e pediu uma TC."],"why":"\"Duvidar\" mantiene el \"de\" y lo contrae con el artículo en \"do\"."},
+    {"t":"mc","q":"Não ___ de trazer as radiografias antigas na próxima consulta.","opts":["se esqueça","esqueça-se","te esqueça"],"a":0,"why":"El pronombre va delante del verbo y \"esquecer-se\" arrastra el \"de\"."},
+    {"t":"fix","q":"A mãe reclamou a demora da fila do ambulatório.","a":["A mãe reclamou da demora da fila do ambulatório."],"why":"En español se reclama algo, pero en portugués se reclama de algo."},
+    {"t":"listen","q":"Preciso do prontuário antigo para comparar com a ressonância de agora.","a":["Preciso do prontuário antigo para comparar com a ressonância de agora."],"why":"\"Precisar de\" más artículo se contrae siempre en \"do\"."}
+  ],
+  "vocab": [
+    ["precisar de", "necesitar"],
+    ["se queixar de", "quejarse de"],
+    ["reclamar de", "protestar por"],
+    ["duvidar de", "dudar de"],
+    ["se esquecer de", "olvidarse de"],
+    ["o formigamento", "el hormigueo"]
+  ],
+  "mission": "En el ambulatorio de hoy abre tres anamnesis con \"o senhor se queixa de quê?\" y cierra cada una con \"preciso de\" más el examen que vas a pedir. Cuenta cuántas veces se te escapó el \"de\"."
+},
+{
+  "d": 20,
+  "w": 4,
+  "title": "Verbos com COM: acostumar-se, preocupar-se",
+  "rule": {
+    "h": "\"Acostumar-se\" es COM, nunca \"ao\": es tu error más caro y lo cometes cada semana",
+    "body": "Acostumar-se com, preocupar-se com, contar com, sonhar com, não se importar com y concordar com. El español te empuja a \"acostumbrarse a\" y a \"preocuparse por\", y los dos calcos suenan fatal en la Santa Casa. Además \"com\" más pronombre da formas fijas que tienes que tener automáticas: comigo, contigo, com ele.",
+    "pairs": [
+      ["ainda não me acostumei ao frio de Porto Alegre", "ainda não me acostumei com o frio de Porto Alegre"],
+      ["a mãe se preocupa por a cirurgia do filho", "a mãe se preocupa com a cirurgia do filho"],
+      ["estou de acordo com o chefe sobre a prótese reversa", "concordo com o chefe sobre a prótese reversa"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Ainda não me acostumei ___ frio de Porto Alegre.","opts":["ao","com o","no"],"a":1,"why":"\"Acostumar-se\" rige \"com\" y el \"a\" del español es el error que más repites."},
+    {"t":"fix","q":"A mãe do guri está preocupada por a cirurgia de amanhã.","a":["A mãe do guri está preocupada com a cirurgia de amanhã."],"why":"\"Preocupar-se\" pide \"com\" y nunca \"por\" como en español."},
+    {"t":"tr","q":"Cuento contigo para presentar el caso el jueves.","a":["Conto contigo para apresentar o caso na quinta.","Conto com você para apresentar o caso na quinta-feira."],"why":"\"Contar com\" se pega al pronombre y da la forma fija \"contigo\"."},
+    {"t":"fix","q":"Eu ainda não me acostumo ao horário do centro cirúrgico daqui.","a":["Ainda não me acostumei com o horário do centro cirúrgico daqui.","Ainda não me acostumo com o horário do centro cirúrgico daqui."],"why":"La preposición correcta es \"com\" y ese \"eu\" delante sobra."},
+    {"t":"listen","q":"O residente não se importa com o horário, ele fica até terminar a cirurgia.","a":["O residente não se importa com o horário, ele fica até terminar a cirurgia."],"why":"\"Não se importar com\" es como se dice en Brasil que algo no te molesta."},
+    {"t":"mc","q":"___ o chefe: nesse caso a prótese reversa é a melhor opção.","opts":["Concordo com","Estou de acordo com","Concordo a"],"a":0,"why":"El brasileño dice \"concordo com\" donde el español dice \"estoy de acuerdo con\"."},
+    {"t":"tr","q":"Sueño con una tarde de quirófano sin retrasos.","a":["Sonho com uma tarde de centro cirúrgico sem atraso.","Sonho com uma tarde de cirurgia sem nenhum atraso."],"why":"Con sustantivo, \"sonhar\" pide \"com\" y no \"de\" ni \"em\"."},
+    {"t":"fix","q":"Eu me preocupo de a evolução do paciente do leito doze.","a":["Me preocupo com a evolução do paciente do leito doze.","Eu me preocupo com a evolução do paciente do leito doze."],"why":"\"Preocupar-se\" solo acepta \"com\", y \"de a\" ni siquiera existe en portugués."},
+    {"t":"listen","q":"Pode contar comigo no plantão de sábado, eu troco com o Lucas.","a":["Pode contar comigo no plantão de sábado, eu troco com o Lucas."],"why":"\"Contar com\" más \"eu\" da \"comigo\", una forma que debe salirte sin pensar."},
+    {"t":"tr","q":"Todavía no me acostumbré a la reunión de casos de los jueves.","a":["Ainda não me acostumei com a reunião de casos de quinta.","Ainda não me acostumei com a reunião de casos das quintas-feiras."],"why":"Ese \"a\" del español se convierte aquí en \"com\" sin ninguna excepción."}
+  ],
+  "vocab": [
+    ["se acostumar com", "acostumbrarse a"],
+    ["se preocupar com", "preocuparse por"],
+    ["contar com", "contar con"],
+    ["não se importar com", "no importarle a uno"],
+    ["concordar com", "estar de acuerdo con"],
+    ["o guri", "el chaval (gaúcho)"]
+  ],
+  "mission": "Hoy dile a alguien del servicio, en voz alta, \"ainda não me acostumei com\" más algo real de Porto Alegre. Si te oyes decir \"acostumei ao\", párate y repite la frase entera desde el principio."
+},
+{
+  "d": 21,
+  "w": 4,
+  "title": "Chegar em, ir para, sair de",
+  "rule": {
+    "h": "Se llega EM, se vuelve PARA, se entra EM y se sale DE: el \"a\" español casi nunca sirve",
+    "body": "En Brasil se dice \"cheguei no hospital\", no \"cheguei ao hospital\". \"Ir a\" es una ida corta y \"ir para\" es quedarse: vou ao banheiro, vou para casa. Los días de la semana también van con em: no domingo, na quinta.",
+    "pairs": [
+      ["cheguei ao hospital às sete da manhã", "cheguei no hospital às sete da manhã"],
+      ["entrei a sala de cirurgia depois do anestesista", "entrei na sala de cirurgia depois do anestesista"],
+      ["depois do plantão volto a casa de Uber", "depois do plantão volto para casa de Uber"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"___ hospital às sete para pegar o primeiro caso.","opts":["Cheguei ao","Cheguei no","Cheguei em"],"a":1,"why":"El brasileño usa \"chegar em\" y contrae em + o en \"no\"."},
+    {"t":"fix","q":"Ontem eu cheguei ao ambulatório atrasado por causa do trânsito.","a":["Ontem cheguei no ambulatório atrasado por causa do trânsito.","Ontem eu cheguei no ambulatório atrasado por causa do trânsito."],"why":"\"Chegar a\" es de gramática de libro, pero en Porto Alegre se llega \"em\"."},
+    {"t":"tr","q":"Entré al quirófano después del anestesista.","a":["Entrei na sala de cirurgia depois do anestesista.","Entrei no centro cirúrgico depois do anestesista."],"why":"\"Entrar\" rige \"em\", así que el \"a\" del español desaparece."},
+    {"t":"mc","q":"Depois do plantão vou ___ casa dormir umas seis horas.","opts":["a","para","na"],"a":1,"why":"\"Ir para\" dice que te quedas, mientras que \"ir a\" es una escapada corta."},
+    {"t":"listen","q":"Saí do centro cirúrgico às duas e voltei para o ambulatório.","a":["Saí do centro cirúrgico às duas e voltei para o ambulatório."],"why":"\"Sair de\" y \"voltar para\" son el par fijo de todo tu día en el hospital."},
+    {"t":"fix","q":"Amanhã vou ao Rio de Janeiro para o congresso e volto a domingo.","a":["Amanhã vou ao Rio de Janeiro para o congresso e volto no domingo."],"why":"Los días de la semana llevan \"em\" en portugués y dan \"no domingo\"."},
+    {"t":"tr","q":"El paciente volvió a la consulta con la resonancia lista.","a":["O paciente voltou para o ambulatório com a ressonância pronta.","O paciente voltou ao ambulatório com a ressonância pronta."],"why":"\"Voltar para\" es lo natural en el habla y \"voltar a\" queda para lo escrito."},
+    {"t":"mc","q":"A gente entra ___ sala às sete e meia, o anestesista já está lá.","opts":["na","a","para a"],"a":0,"why":"\"Entrar em\" más artículo da \"na\" y no admite el \"a\" del español."},
+    {"t":"fix","q":"Ele saiu de o hospital sem passar na fisioterapia.","a":["Ele saiu do hospital sem passar na fisioterapia."],"why":"\"De\" y el artículo se funden obligatoriamente en \"do\"."},
+    {"t":"listen","q":"Quando eu chego no hospital, passo primeiro na enfermaria e depois no ambulatório.","a":["Quando eu chego no hospital, passo primeiro na enfermaria e depois no ambulatório.","Quando chego no hospital, passo primeiro na enfermaria e depois no ambulatório."],"why":"Tres movimientos seguidos y los tres con \"em\" contraído en \"no\" y \"na\"."}
+  ],
+  "vocab": [
+    ["chegar em", "llegar a"],
+    ["ir para", "irse a (quedándose)"],
+    ["voltar para", "volver a"],
+    ["entrar em", "entrar a"],
+    ["sair de", "salir de"],
+    ["o trânsito", "el tráfico"]
+  ],
+  "mission": "Cuenta hoy tu mañana en cuatro frases habladas: a qué hora chegou no hospital, quando entrou na sala, quando saiu do centro cirúrgico e quando volta para casa. Ni un solo \"cheguei ao\"."
+},
+{
+  "d": 22,
+  "w": 4,
+  "title": "Regência clínica: submeter, evoluir, encaminhar",
+  "rule": {
+    "h": "Los verbos del prontuário tienen preposición fija: submeter A, evoluir PARA, optar POR, encaminhar PARA",
+    "body": "Son los que escribes cada día en la evolução y en el laudo, y ahí el calco del español canta muchísimo. Ojo con las contracciones obligatorias: por + o da \"pelo\", a + o da \"ao\". Y \"dar entrada\" siempre es em: deu entrada na emergência.",
+    "pairs": [
+      ["o quadro evoluiu a uma capsulite adesiva", "o quadro evoluiu para uma capsulite adesiva"],
+      ["optamos para o tratamento conservador", "optamos pelo tratamento conservador"],
+      ["o paciente não respondeu o tratamento com fisioterapia", "o paciente não respondeu ao tratamento com fisioterapia"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"O paciente foi submetido ___ artroscopia de ombro direito em março.","opts":["a uma","para uma","de uma"],"a":0,"why":"\"Submeter\" rige \"a\" y delante del indefinido queda \"a uma\"."},
+    {"t":"fix","q":"Optamos para o tratamento conservador por causa da idade dela.","a":["Optamos pelo tratamento conservador por causa da idade dela."],"why":"\"Optar\" rige \"por\", y por + o se contrae obligatoriamente en \"pelo\"."},
+    {"t":"tr","q":"El cuadro evolucionó a una capsulitis adhesiva en tres meses.","a":["O quadro evoluiu para uma capsulite adesiva em três meses.","O caso evoluiu para uma capsulite adesiva em três meses."],"why":"\"Evoluir\" marca el destino con \"para\" y nunca con el \"a\" del español."},
+    {"t":"mc","q":"A paciente não respondeu ___ tratamento com fisioterapia e infiltração.","opts":["ao","o","para o"],"a":0,"why":"\"Responder\" pide \"a\", y a + o se funden siempre en \"ao\"."},
+    {"t":"listen","q":"O paciente deu entrada na emergência ontem à noite com uma luxação anterior.","a":["O paciente deu entrada na emergência ontem à noite com uma luxação anterior."],"why":"\"Dar entrada em\" es la fórmula fija de urgencias y con artículo da \"na\"."},
+    {"t":"fix","q":"O guri foi submetido para uma redução fechada no plantão de sábado.","a":["O guri foi submetido a uma redução fechada no plantão de sábado."],"why":"\"Submeter\" no acepta \"para\" porque su preposición fija es \"a\"."},
+    {"t":"tr","q":"Derivé a la paciente a fisioterapia y le di cita en seis semanas.","a":["Encaminhei a paciente para a fisioterapia e marquei o retorno em seis semanas.","Encaminhei a paciente para fisioterapia e marquei retorno em seis semanas."],"why":"\"Encaminhar para\" es lo que se dice y se escribe en el prontuário brasileño."},
+    {"t":"mc","q":"Na reunião de quinta a gente ___ pela prótese reversa.","opts":["optou","optou para","escolheu por"],"a":0,"why":"\"Pela\" ya trae dentro el \"por\" que \"optar\" exige."},
+    {"t":"fix","q":"A ferida operatória evoluiu a uma deiscência na segunda semana.","a":["A ferida operatória evoluiu para uma deiscência na segunda semana."],"why":"El destino de una evolución clínica se marca con \"para\" en portugués."},
+    {"t":"listen","q":"Ela foi submetida a um reparo do manguito e evoluiu bem no pós-operatório.","a":["Ela foi submetida a um reparo do manguito e evoluiu bem no pós-operatório."],"why":"Dos regências en una frase: \"submetida a\" y luego \"evoluiu bem\" sin preposición."}
+  ],
+  "vocab": [
+    ["submeter a", "someter a"],
+    ["evoluir para", "evolucionar a"],
+    ["optar por", "optar por"],
+    ["encaminhar para", "derivar a"],
+    ["dar entrada em", "ingresar en"],
+    ["o retorno", "la cita de revisión"]
+  ],
+  "mission": "Escribe hoy una evolução real de tres líneas en el prontuário usando \"foi submetido a\", \"evoluiu para\" y \"optamos por\". Antes de guardarla, comprueba las contracciones ao, pelo y na una por una."
+},
+{
+  "d": 23,
+  "w": 4,
+  "title": "Por ou para e as contrações",
+  "rule": {
+    "h": "POR es causa, medio y recorrido; PARA es destino, finalidad y plazo — y con artículo se contraen",
+    "body": "por + o = pelo, por + a = pela, em + o = no, em + um = num, de + um = dum, a + a = à. \"Passei pelo ambulatório\" es recorrido y \"vou para o ambulatório\" es destino. Escribir \"por a ajuda\" o \"em o prontuário\" separados es imposible en portugués.",
+    "pairs": [
+      ["obrigado por a ajuda com o caso da luxação", "obrigado pela ajuda com o caso da luxação"],
+      ["a cirurgia foi adiada por o anestesista", "a cirurgia foi adiada pelo anestesista"],
+      ["vou a a reunião de casos de quinta", "vou à reunião de casos de quinta"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Obrigado ___ ajuda com o caso da luxação recidivante.","opts":["por a","pela","para a"],"a":1,"why":"Por + a se funden siempre en \"pela\" y no pueden ir separadas."},
+    {"t":"fix","q":"A cirurgia foi adiada por o anestesista ter ficado preso no trânsito.","a":["A cirurgia foi adiada pelo anestesista ter ficado preso no trânsito.","A cirurgia foi adiada porque o anestesista ficou preso no trânsito."],"why":"Por + o da \"pelo\", aunque la causa también se puede decir con \"porque\"."},
+    {"t":"tr","q":"Pasé por la planta para ver dos postoperatorios.","a":["Passei pela enfermaria para ver dois pós-operatórios."],"why":"El recorrido va con \"por\" y la finalidad con \"para\", en la misma frase."},
+    {"t":"mc","q":"Vou ___ reunião de casos e depois volto para o ambulatório.","opts":["a a","à","numa"],"a":1,"why":"A + a se escriben con crase y dan \"à\", que además suena más abierta."},
+    {"t":"listen","q":"Passei pelo café do hospital, mas não tinha ninguém do serviço lá.","a":["Passei pelo café do hospital, mas não tinha ninguém do serviço lá."],"why":"\"Passar por\" es recorrer un sitio y con el artículo da siempre \"pelo\"."},
+    {"t":"fix","q":"Deixei o laudo em o prontuário e avisei a secretária.","a":["Deixei o laudo no prontuário e avisei a secretária."],"why":"\"Em\" y el artículo nunca van separados porque em + o da \"no\"."},
+    {"t":"tr","q":"El paciente esperó dos horas por una camilla en urgencias.","a":["O paciente esperou duas horas por uma maca na emergência.","O paciente esperou duas horas por uma maca no pronto-socorro."],"why":"Aquí \"por\" marca aquello que se espera y em + a da \"na\"."},
+    {"t":"mc","q":"Esse exercício é ___ fortalecer o manguito, não para ganhar amplitude.","opts":["por","para","pelo"],"a":1,"why":"La finalidad se marca siempre con \"para\" y jamás con \"por\"."},
+    {"t":"fix","q":"O laudo da ressonância foi assinado por o radiologista de plantão.","a":["O laudo da ressonância foi assinado pelo radiologista de plantão."],"why":"En la pasiva el agente va con \"por\", que con artículo se contrae en \"pelo\"."},
+    {"t":"listen","q":"Troquei o plantão de sexta pelo de domingo para ir num churrasco.","a":["Troquei o plantão de sexta pelo de domingo para ir num churrasco."],"why":"\"Trocar por\" es intercambio y \"em um\" se contrae en \"num\" en el habla real."}
+  ],
+  "vocab": [
+    ["pela / pelo", "por la / por el"],
+    ["à", "a la"],
+    ["num", "en un"],
+    ["dum", "de un"],
+    ["a maca", "la camilla"],
+    ["adiar", "aplazar"]
+  ],
+  "mission": "Manda hoy tres mensajes de WhatsApp al servicio con una contracción cada uno: \"obrigado pela\", \"passei pelo\" y \"deixei no\". Reléelos antes de enviar y busca cualquier \"por a\" o \"em o\" suelto."
+},
+{
+  "d": 24,
+  "w": 4,
+  "title": "Revisão: a preposição certa na frase longa",
+  "rule": {
+    "h": "Todo junto: DE, COM, EM, PARA, POR y las contracciones, en frases de reunión de casos",
+    "body": "En frases largas la preposición se te escapa al español: acostumar-se AO, chegar AO, evoluir A, optar PARA. Hoy las frases son de las que dices de verdad un jueves por la mañana. Léelas en voz alta y comprueba la contracción antes de responder.",
+    "pairs": [
+      ["ainda não me acostumei ao ritmo e cheguei ao hospital atrasado", "ainda não me acostumei com o ritmo e cheguei no hospital atrasado"],
+      ["a paciente reclamou a demora e optou para a cirurgia", "a paciente reclamou da demora e optou pela cirurgia"],
+      ["ele foi submetido para uma artroscopia e evoluiu a uma rigidez", "ele foi submetido a uma artroscopia e evoluiu para uma rigidez"]
+    ]
+  },
+  "ex": [
+    {"t":"fix","q":"Ainda eu não me acostumei ao ritmo do serviço e hoje cheguei ao hospital quinze minutos atrasado.","a":["Ainda não me acostumei com o ritmo do serviço e hoje cheguei no hospital quinze minutos atrasado."],"why":"Tres cosas de golpe: el \"eu\" sobra, \"acostumar-se\" es \"com\" y se llega \"no\" hospital."},
+    {"t":"tr","q":"La paciente se quejó del dolor nocturno, no respondió al tratamiento y optamos por la artroscopia.","a":["A paciente se queixou da dor noturna, não respondeu ao tratamento e optamos pela artroscopia.","A paciente se queixou da dor noturna, não respondeu ao tratamento e a gente optou pela artroscopia."],"why":"Tres regências seguidas: \"queixar-se de\", \"responder a\" y \"optar por\", todas contraídas."},
+    {"t":"mc","q":"O guri deu entrada ___ emergência no sábado e foi submetido a uma redução no mesmo dia.","opts":["na","a","para a"],"a":0,"why":"\"Dar entrada\" pide \"em\", que con artículo se convierte en \"na\"."},
+    {"t":"listen","q":"Encaminhei a paciente para a fisioterapia e marquei o retorno para daqui a seis semanas.","a":["Encaminhei a paciente para a fisioterapia e marquei o retorno para daqui a seis semanas."],"why":"\"Encaminhar para\" y \"marcar para\" comparten la misma preposición de destino."},
+    {"t":"fix","q":"O caso evoluiu a uma capsulite e a gente optou para infiltração antes de pensar em cirurgia.","a":["O caso evoluiu para uma capsulite e a gente optou pela infiltração antes de pensar em cirurgia."],"why":"\"Evoluir\" va con \"para\" y \"optar\" con \"por\", que aquí se contrae en \"pela\"."},
+    {"t":"tr","q":"Cuento contigo para presentar el caso el jueves, porque todavía no me acostumbro al ritmo de la sesión.","a":["Conto contigo para apresentar o caso na quinta, porque ainda não me acostumei com o ritmo da reunião.","Conto com você para apresentar o caso na quinta-feira, porque ainda não me acostumei com o ritmo da reunião."],"why":"\"Contar com\" y \"acostumar-se com\" son las dos regências que más se te van al \"a\" español."},
+    {"t":"mc","q":"Saí do centro cirúrgico às três, passei ___ enfermaria e voltei para o ambulatório.","opts":["pela","por a","para a"],"a":0,"why":"Recorrer un sitio es \"passar por\" y por + a da \"pela\"."},
+    {"t":"fix","q":"A mãe reclamou a demora e se preocupou por a anestesia do filho durante toda a tarde.","a":["A mãe reclamou da demora e se preocupou com a anestesia do filho durante toda a tarde."],"why":"\"Reclamar de\" y \"preocupar-se com\" son justo las dos que el español rompe aquí."},
+    {"t":"listen","q":"Ele se queixa de dor há oito meses, já fez fisioterapia e não respondeu ao tratamento.","a":["Ele se queixa de dor há oito meses, já fez fisioterapia e não respondeu ao tratamento."],"why":"\"Queixar-se de\" abre y \"responder ao\" cierra, que es el esqueleto de tu anamnesis."},
+    {"t":"tr","q":"Llegué al hospital a las siete, entré al quirófano a las ocho y salí de allí a las dos.","a":["Cheguei no hospital às sete, entrei na sala de cirurgia às oito e saí de lá às duas.","Cheguei no hospital às sete, entrei no centro cirúrgico às oito e saí de lá às duas."],"why":"Chegar em, entrar em y sair de: los tres movimientos con la preposición brasileña."}
+  ],
+  "vocab": [
+    ["a capsulite adesiva", "la capsulitis adhesiva"],
+    ["a infiltração", "la infiltración"],
+    ["marcar retorno", "citar para revisión"],
+    ["a demora", "la tardanza"],
+    ["a enfermaria", "la planta de hospitalización"],
+    ["a redução", "la reducción"]
+  ],
+  "mission": "Graba 90 segundos presentando el caso más difícil de la semana como si fuera la reunião de quinta. Escúchate y anota cada preposición que se fue al español: ao, a, por, para."
+}
+]
+}

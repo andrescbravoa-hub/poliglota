@@ -1,0 +1,30 @@
+{
+"title": "Test de nivel de inglés",
+"items": [
+{"t":"mc","q":"How long ___ you been working at this hospital?","opts":["are","have","did"],"a":1,"why":"\"How long\" con duración pide present perfect."},
+{"t":"mc","q":"She ___ lift her arm above her head yesterday.","opts":["couldn't","can't","doesn't can"],"a":0,"why":"El pasado de \"can\" es \"could\" y en negativo \"couldn't\"."},
+{"t":"mc","q":"There ___ two patients waiting in the corridor.","opts":["is","are","have"],"a":1,"why":"Con plural se usa \"there are\"."},
+{"t":"mc","q":"The pain is ___ than it was last month.","opts":["worse","worst","more bad"],"a":0,"why":"El comparativo irregular de \"bad\" es \"worse\"."},
+{"t":"mc","q":"I usually ___ in the operating room on Tuesdays.","opts":["am working","work","works"],"a":1,"why":"La rutina va en present simple, no en continuo."},
+{"t":"mc","q":"He fell ___ his outstretched hand while he was skiing.","opts":["in","onto","at"],"a":1,"why":"El mecanismo de caída se describe con \"fall onto\"."},
+{"t":"mc","q":"We ___ the MRI last week, but the report isn't ready yet.","opts":["have ordered","ordered","order"],"a":1,"why":"Con \"last week\" el tiempo obligatorio es past simple."},
+{"t":"mc","q":"Most patients ___ physiotherapy for at least three months.","opts":["need","needs","are needing"],"a":0,"why":"Sujeto plural y verbo de estado en present simple."},
+{"t":"mc","q":"Could you ___ me how the pain started?","opts":["say","tell","speak"],"a":1,"why":"\"Tell\" lleva complemento de persona directamente y \"say\" no."},
+{"t":"mc","q":"The patient has been on the waiting list ___ January.","opts":["for","since","during"],"a":1,"why":"Con un punto de inicio concreto se usa \"since\"."},
+{"t":"mc","q":"If the tear ___ larger, we would consider a tendon transfer.","opts":["were","is","will be"],"a":0,"why":"En la segunda condicional el \"if\" lleva pasado."},
+{"t":"mc","q":"\"Actually\" en inglés significa...","opts":["actualmente","en realidad","de vez en cuando"],"a":1,"why":"\"Actually\" es \"en realidad\" y \"actualmente\" es \"currently\"."},
+{"t":"mc","q":"He said he ___ the shoulder twice before.","opts":["dislocated","had dislocated","has dislocated"],"a":1,"why":"En estilo indirecto el pasado retrocede a past perfect."},
+{"t":"mc","q":"I'd like to ___ a few points about the rehab protocol.","opts":["discuss about","discuss","comment about"],"a":1,"why":"\"Discuss\" nunca lleva \"about\" detrás."},
+{"t":"mc","q":"We use a ___ suture for the transosseous repair.","opts":["strong non-absorbable","non-absorbable strong","strongly non-absorbable"],"a":0,"why":"El orden de adjetivos pone la opinión antes de la clasificación."},
+{"t":"mc","q":"The study ___ that early mobilization reduces stiffness.","opts":["demonstrates","demonstrate","is demonstrating"],"a":0,"why":"El presente simple es la norma para describir lo que muestra un estudio."},
+{"t":"mc","q":"Patients ___ to the control group received standard care.","opts":["assigned","who assigned","assigning"],"a":0,"why":"El participio pasado forma una relativa reducida en pasiva."},
+{"t":"mc","q":"There was no significant difference ___ the two groups.","opts":["among","between","across of"],"a":1,"why":"Con exactamente dos grupos se usa \"between\"."},
+{"t":"mc","q":"The results should be interpreted with caution ___ the small sample size.","opts":["due to","due","because"],"a":0,"why":"\"Due to\" va delante de un sustantivo y \"because\" delante de una oración."},
+{"t":"mc","q":"I'm afraid I ___ catch the last part of your question.","opts":["didn't","don't","haven't"],"a":0,"why":"Es la fórmula fija de congreso para pedir que repitan la pregunta."},
+{"t":"mc","q":"Had we known about the axillary nerve injury, we ___ differently.","opts":["would have proceeded","would proceed","had proceeded"],"a":0,"why":"La condicional invertida de tercer tipo pide \"would have\" más participio."},
+{"t":"mc","q":"The findings are ___ with a full-thickness supraspinatus tear.","opts":["consistent","consistant","coherent"],"a":0,"why":"\"Consistent with\" es la fórmula estándar en radiología."},
+{"t":"mc","q":"Our data ___ the hypothesis that early repair improves outcomes.","opts":["support","supports","are supporting"],"a":0,"why":"\"Data\" se trata como plural en escritura científica formal."},
+{"t":"mc","q":"To ___ the risk of stiffness, we start passive motion on day one.","opts":["mitigate","mitigating","mitigation"],"a":0,"why":"Tras \"to\" de finalidad va el infinitivo desnudo."},
+{"t":"mc","q":"I take your point, ___ our series showed the opposite trend.","opts":["although","despite","in spite"],"a":0,"why":"\"Although\" introduce una oración completa y \"despite\" un sustantivo."}
+]
+}

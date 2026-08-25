@@ -1,0 +1,217 @@
+{
+"course": "en",
+"w": 7,
+"title": "Conference English",
+"days": [
+{
+  "d": 37,
+  "w": 7,
+  "title": "Abrir la charla",
+  "rule": {
+    "h": "La apertura de una charla es un guion fijo de cuatro piezas: agradecer, declarar conflictos, dar el mapa y plantear la pregunta",
+    "body": "No improvises los primeros treinta segundos: son los mismos en todos los congresos del mundo. Agradeces la invitación, dices que no tienes conflictos, anuncias en cuántas partes divides la charla y terminas con la pregunta que motivó el estudio. Memorizadas esas cuatro frases, el resto de la charla arranca sola.",
+    "pairs": [
+      ["Good morning for all", "Good morning, everyone"],
+      ["I don't have conflicts of interest to declare", "I have no conflicts of interest to disclose"],
+      ["I will speak about of our results", "I'll be talking about our results"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Para abrir agradeciendo: \"Thank you for the ___ to be here today.\"","opts":["invitation","invite","inviting"],"a":0,"why":"En registro de congreso se agradece la \"invitation\" y no el verbo"},
+    {"t":"mc","q":"¿Cómo se declara en inglés que no tienes conflictos de interés?","opts":["I have nothing to disclose.","I don't have nothing to declare.","I have no conflicts to say."],"a":0,"why":"\"Nothing to disclose\" es la fórmula fija que aparece en la diapositiva de conflictos"},
+    {"t":"listen","q":"Good morning, everyone, and thank you for the kind introduction.","a":["Good morning, everyone, and thank you for the kind introduction."],"why":"Es la primera frase que dirás y conviene tenerla automatizada de oído"},
+    {"t":"tr","q":"Hoy voy a presentar nuestros resultados a dos años de la reparación del manguito.","a":["Today I'll be presenting our two-year results after rotator cuff repair.","Today I'm going to present our two-year results after rotator cuff repair."],"why":"El futuro continuo suena más natural que el presente simple al anunciar la charla"},
+    {"t":"fix","q":"I am here to speak about of the reverse arthroplasty in fractures.","a":["I'm here to talk about reverse arthroplasty in fractures.","I am here to talk about reverse arthroplasty in fractures."],"why":"\"Speak about of\" mezcla dos estructuras y el inglés pide \"talk about\" sin preposición extra"},
+    {"t":"listen","q":"I have no financial conflicts of interest related to this presentation.","a":["I have no financial conflicts of interest related to this presentation."],"why":"Es la frase de la diapositiva de disclosure dicha en voz alta"},
+    {"t":"mc","q":"El orden habitual de una apertura de congreso es:","opts":["agradecer, declarar conflictos, dar el esquema, plantear la pregunta","plantear la pregunta, agradecer, dar los resultados, declarar conflictos","dar los resultados, agradecer, dar el esquema, declarar conflictos"],"a":0,"why":"El público espera ese orden y romperlo le hace perder el hilo desde el principio"},
+    {"t":"tr","q":"Voy a dividir la charla en tres partes.","a":["I'll divide my talk into three parts.","I'm going to divide my talk into three parts."],"why":"Se dice \"divide into\" y no \"divide in\", que es el calco del español"},
+    {"t":"fix","q":"In this talk I will explain you why we changed our protocol.","a":["In this talk I'll explain why we changed our protocol.","In this talk I'll explain to you why we changed our protocol."],"why":"\"Explain\" nunca lleva la persona detrás sin \"to\", al revés que \"explicarte\""},
+    {"t":"listen","q":"The question we asked was simple: does tenodesis change the functional outcome?","a":["The question we asked was simple: does tenodesis change the functional outcome?"],"why":"Cerrar la introducción con la pregunta en voz alta enfoca al público antes de los métodos"}
+  ],
+  "vocab": [
+    ["disclosure", "declaración de conflictos de interés"],
+    ["to disclose", "declarar / revelar"],
+    ["outline", "esquema o guion de la charla"],
+    ["on behalf of", "en nombre de"],
+    ["co-author", "coautor"],
+    ["research question", "pregunta de investigación"]
+  ],
+  "mission": "Escribe tus cuatro frases de apertura personalizadas con tu nombre, tu servicio y tu último trabajo, y dilas en voz alta cinco veces seguidas de pie, sin leerlas la última vez."
+},
+{
+  "d": 38,
+  "w": 7,
+  "title": "Transiciones entre diapositivas",
+  "rule": {
+    "h": "Cada cambio de bloque tiene su fórmula: moving on to, as you can see here, this brings me to, to summarize",
+    "body": "El público no ve tu guion: si no marcas las transiciones en voz alta, se pierde. Estas cuatro fórmulas te compran medio segundo mientras avanzas la diapositiva y además le dicen al oyente en qué parte de la charla está. Son intercambiables y no hace falta inventar nada nuevo.",
+    "pairs": [
+      ["In the next slide I go to show the technique", "On the next slide I'll show you the technique"],
+      ["Passing to the next point", "Moving on to the next point"],
+      ["Resuming, our results show a difference", "To summarize, our results show a difference"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Para cambiar de bloque temático: \"___ to our surgical technique.\"","opts":["Moving on","Passing","Going out"],"a":0,"why":"\"Move on to\" es el verbo estándar para avanzar de un apartado al siguiente"},
+    {"t":"mc","q":"\"As you can see here\" sirve para...","opts":["dirigir la mirada del público a la diapositiva","pedir disculpas por la calidad de la imagen","cerrar la charla y agradecer"],"a":0,"why":"Es un señalizador visual que sincroniza lo que dices con lo que el público mira"},
+    {"t":"listen","q":"Moving on to the technique, we used a single-row repair with three anchors.","a":["Moving on to the technique, we used a single-row repair with three anchors."],"why":"Una transición corta seguida del contenido es el patrón que más vas a repetir"},
+    {"t":"tr","q":"Como pueden ver aquí, la tasa de rerotura fue más alta en el grupo de fila simple.","a":["As you can see here, the retear rate was higher in the single-row group.","As you can see here, the re-tear rate was higher in the single-row group."],"why":"\"As you can see here\" señala la diapositiva y evita el calco \"in this slide we can see\""},
+    {"t":"fix","q":"Now I pass to the next slide with the demographic data.","a":["Now let's move on to the next slide, with the demographic data.","Let's move on to the next slide, which shows the demographic data."],"why":"\"Pass to\" es calco de \"pasar a\" y en inglés de congreso se dice \"move on to\""},
+    {"t":"listen","q":"This brings me to the main limitation of our study.","a":["This brings me to the main limitation of our study."],"why":"\"This brings me to\" enlaza el bloque anterior con el siguiente sin cortar el ritmo"},
+    {"t":"mc","q":"\"To sum up\" y \"to summarize\" se usan para:","opts":["cerrar y recoger los mensajes clave","abrir la introducción de la charla","invitar al público a preguntar"],"a":0,"why":"Anuncian el cierre y hacen que el público vuelva a prestar atención"},
+    {"t":"tr","q":"Antes de pasar a los resultados, permítanme recordar brevemente la técnica.","a":["Before I move on to the results, let me briefly go over the technique.","Before moving on to the results, let me briefly review the technique."],"why":"\"Let me\" es la forma educada de pedirse turno a uno mismo dentro de la charla"},
+    {"t":"fix","q":"In the slide that follows you can see the flowchart of the patients.","a":["On the next slide you can see the patient flowchart.","On the next slide you can see the flowchart of the patients."],"why":"En inglés el contenido va \"on\" una diapositiva y la siguiente es simplemente \"the next slide\""},
+    {"t":"listen","q":"Let me walk you through the flowchart before we look at the numbers.","a":["Let me walk you through the flowchart before we look at the numbers."],"why":"\"Walk you through\" anuncia que vas a explicar algo paso a paso"}
+  ],
+  "vocab": [
+    ["slide", "diapositiva"],
+    ["to walk someone through", "explicar algo paso a paso"],
+    ["flowchart", "diagrama de flujo"],
+    ["takeaway", "mensaje que hay que llevarse"],
+    ["overview", "visión general"],
+    ["to move on to", "pasar a"]
+  ],
+  "mission": "Coge tu última presentación, escribe en el cuaderno de notas de cada diapositiva la frase de transición exacta que vas a decir al entrar en ella y pasa el deck entero en voz alta diciendo solo las transiciones."
+},
+{
+  "d": 39,
+  "w": 7,
+  "title": "Preguntas: entender lo que te preguntan",
+  "rule": {
+    "h": "Antes de responder hay que oír: pedir repetición, pedir volumen y reformular son tres fórmulas fijas, no una derrota",
+    "body": "En el turno de preguntas el micrófono está lejos, el acento es desconocido y los nervios te tapan el oído. Pedir que repitan es normal y nadie lo interpreta como falta de inglés. Reformular la pregunta antes de contestar te da tiempo, confirma que la entendiste y hace que el público la oiga también.",
+    "pairs": [
+      ["What? Repeat please", "Sorry, could you repeat that, please?"],
+      ["I don't listen you well from here", "I'm sorry, I didn't catch that"],
+      ["You want to say that we operate always", "If I understood you correctly, you're asking whether we always operate"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"No has oído la pregunta. Lo primero que dices es:","opts":["Sorry, could you repeat the question, please?","What do you say?","Repeat, please."],"a":0,"why":"La forma con \"could\" y \"please\" es la única que suena educada bajo un micrófono"},
+    {"t":"mc","q":"\"I didn't catch that\" significa...","opts":["no lo he oído bien","no me interesa la pregunta","no la voy a contestar"],"a":0,"why":"\"Catch\" aquí es captar el sonido, no entender el concepto"},
+    {"t":"listen","q":"Sorry, could you repeat the last part of your question, please?","a":["Sorry, could you repeat the last part of your question, please?"],"why":"Pedir solo la parte que perdiste es más preciso que pedir la pregunta entera"},
+    {"t":"tr","q":"Si le he entendido bien, me pregunta si usamos la misma técnica en pacientes mayores.","a":["If I understood you correctly, you're asking whether we use the same technique in older patients.","If I understand you correctly, you're asking if we use the same technique in older patients."],"why":"Reformular te da tiempo y evita que respondas a una pregunta que nadie hizo"},
+    {"t":"fix","q":"Excuse me, I don't listen you from here.","a":["Excuse me, I can't hear you from here.","Sorry, I can't hear you from here."],"why":"\"Listen\" es escuchar con intención y para percibir el sonido el inglés usa \"hear\""},
+    {"t":"listen","q":"Would you mind speaking a little closer to the microphone?","a":["Would you mind speaking a little closer to the microphone?"],"why":"Pedir volumen con \"would you mind\" evita que suene a reproche"},
+    {"t":"mc","q":"Para reformular antes de responder: \"So your question is ___ we repair the subscapularis routinely.\"","opts":["whether","that if","if or not"],"a":0,"why":"\"Whether\" introduce una alternativa dentro de una afirmación y \"if\" queda coloquial aquí"},
+    {"t":"tr","q":"Perdón, no he oído la primera parte de la pregunta.","a":["Sorry, I didn't catch the first part of the question.","Sorry, I didn't hear the first part of the question."],"why":"Admitir qué parte falta es más útil para el que pregunta que un simple \"repeat\""},
+    {"t":"fix","q":"Can you repeat again the question, please?","a":["Could you repeat the question, please?","Could you say the question again, please?"],"why":"\"Repeat again\" es redundante y el objeto va justo detrás del verbo en inglés"},
+    {"t":"listen","q":"Just to make sure I understood, are you asking about the revision cases?","a":["Just to make sure I understood, are you asking about the revision cases?"],"why":"\"Just to make sure\" suaviza la comprobación y suena seguro, no inseguro"}
+  ],
+  "vocab": [
+    ["to catch", "captar / oír bien"],
+    ["to rephrase", "reformular"],
+    ["microphone", "micrófono"],
+    ["the back of the room", "el fondo de la sala"],
+    ["Would you mind...?", "¿le importaría...?"],
+    ["to speak up", "hablar más alto"]
+  ],
+  "mission": "Pon un vídeo de un Q&A de un congreso de hombro sin subtítulos y, cada vez que oigas una pregunta, párala y reformúlala en voz alta empezando por \"So your question is whether...\". Diez preguntas y paras."
+},
+{
+  "d": 40,
+  "w": 7,
+  "title": "Preguntas: ganar tiempo, responder y discrepar",
+  "rule": {
+    "h": "Ganar dos segundos, contestar lo que sabes y decir con elegancia que no lo sabes: eso es todo el turno de preguntas",
+    "body": "\"That's a great question\" no es adulación: es la fórmula que te compra tiempo mientras ordenas la respuesta. Si no tenéis ese dato, la respuesta profesional es decirlo y convertirlo en línea de trabajo futura. Y para discrepar, el inglés académico envuelve el desacuerdo: primero reconoces, luego rebates.",
+    "pairs": [
+      ["That is a very good question for me", "That's a great question, thank you"],
+      ["I am not agree with that", "I would respectfully disagree with that"],
+      ["We don't have looked at that", "We haven't looked at that yet"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Fórmula estándar para ganar dos segundos antes de responder:","opts":["That's a great question, thank you.","Wait a moment, I am thinking.","I will answer this after."],"a":0,"why":"Es una muletilla aceptada que te da tiempo sin dejar silencio en el micrófono"},
+    {"t":"mc","q":"No tenéis ese dato. La respuesta profesional es:","opts":["We haven't looked at that yet, but it's a good point for future work.","I don't know nothing about that.","That is not the objective of my study."],"a":0,"why":"Reconocer el hueco y convertirlo en trabajo futuro deja mejor impresión que esquivar"},
+    {"t":"listen","q":"That's a great question, and I'd like to answer it in two parts.","a":["That's a great question, and I'd like to answer it in two parts.","That's a great question, and I would like to answer it in two parts."],"why":"Anunciar que respondes en dos partes te da estructura cuando estás nervioso"},
+    {"t":"tr","q":"No hemos analizado ese subgrupo todavía, pero es exactamente lo que queremos hacer ahora.","a":["We haven't analyzed that subgroup yet, but that's exactly what we want to do next.","We haven't looked at that subgroup yet, but that is exactly what we plan to do next."],"why":"\"Yet\" señala que el trabajo sigue abierto y no que esté mal hecho"},
+    {"t":"fix","q":"I am not agree with the conclusion of that paper.","a":["I don't agree with the conclusion of that paper.","I would disagree with the conclusion of that paper."],"why":"\"Agree\" es un verbo pleno en inglés y no se construye con el verbo \"to be\""},
+    {"t":"listen","q":"I'd respectfully disagree, and let me explain why we see it differently.","a":["I'd respectfully disagree, and let me explain why we see it differently.","I would respectfully disagree, and let me explain why we see it differently."],"why":"\"Respectfully\" convierte un choque frontal en una discrepancia académica normal"},
+    {"t":"mc","q":"\"I take your point, but...\" se usa para:","opts":["reconocer el argumento antes de rebatirlo","darle la razón por completo","cambiar de tema sin responder"],"a":0,"why":"El inglés académico concede primero y contradice después, nunca al revés"},
+    {"t":"tr","q":"Entiendo su punto, pero en nuestra serie el resultado fue el contrario.","a":["I take your point, but in our series the result was the opposite.","I see your point, but in our series we found the opposite."],"why":"\"Take your point\" concede sin ceder y es la bisagra antes del \"but\""},
+    {"t":"fix","q":"Sorry, I don't have this information in the head right now.","a":["Sorry, I don't have that information off the top of my head.","Sorry, I don't have that number off the top of my head."],"why":"\"Off the top of my head\" es la fórmula fija para un dato que no recuerdas ahora mismo"},
+    {"t":"listen","q":"I'm afraid our data can't answer that, but here is what we saw.","a":["I'm afraid our data can't answer that, but here is what we saw.","I am afraid our data cannot answer that, but here is what we saw."],"why":"\"I'm afraid\" anuncia una mala noticia y suaviza el no tener la respuesta"}
+  ],
+  "vocab": [
+    ["to buy time", "ganar tiempo"],
+    ["off the top of my head", "de memoria, así de pronto"],
+    ["fair point", "argumento razonable"],
+    ["to look into", "estudiar a fondo / investigar"],
+    ["I'm afraid...", "me temo que..."],
+    ["to disagree", "estar en desacuerdo"]
+  ],
+  "mission": "Pídele a un colega del servicio que te dispare cinco preguntas difíciles sobre tu último caso, en inglés o en portugués, y respóndelas todas en inglés empezando obligatoriamente por una fórmula de ganar tiempo. Grábalo y escúchate."
+},
+{
+  "d": 41,
+  "w": 7,
+  "title": "Networking y conversación de pasillo",
+  "rule": {
+    "h": "En el café del congreso el guion es corto: presentarte, comentar el programa, pedir un contacto y cerrar la conversación",
+    "body": "El networking no es improvisar: son cuatro movimientos con frases fijas. Preséntate diciendo quién eres y dónde trabajas, engancha con una pregunta sobre el congreso, pide el correo con una excusa concreta y cierra con \"it was great talking to you\". Cerrar bien es tan importante como abrir.",
+    "pairs": [
+      ["I am fellow of shoulder in Brazil", "I'm a shoulder and elbow fellow in Brazil"],
+      ["Nice to know you, doctor", "Nice to meet you, doctor"],
+      ["Give me your email, please", "Could I get your email so I can send you the paper?"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Te presentas en el coffee break. La fórmula más natural es:","opts":["Hi, I'm Andres, I'm a shoulder and elbow fellow in Porto Alegre.","Hello, I am the doctor Andres of the shoulder.","Good morning, my name is doctor Bravo of Ecuador."],"a":0,"why":"El inglés se presenta con el nombre a secas y el cargo con artículo indefinido"},
+    {"t":"mc","q":"\"How are you finding the meeting so far?\" significa:","opts":["¿qué te está pareciendo el congreso?","¿cómo has llegado hasta el congreso?","¿dónde encuentras la sala del congreso?"],"a":0,"why":"\"To find\" con complemento de opinión es preguntar por la impresión, no por la localización"},
+    {"t":"listen","q":"Hi, I don't think we've met, I'm Andres from Porto Alegre.","a":["Hi, I don't think we've met, I'm Andres from Porto Alegre.","Hi, I don't think we have met, I'm Andres from Porto Alegre."],"why":"\"I don't think we've met\" es la manera estándar de romper el hielo con un desconocido"},
+    {"t":"tr","q":"¿Qué te ha parecido la sesión de prótesis invertida de esta mañana?","a":["What did you think of the reverse arthroplasty session this morning?","How did you find the reverse arthroplasty session this morning?"],"why":"Preguntar por una sesión concreta da conversación inmediata sin tener que inventar tema"},
+    {"t":"fix","q":"It was very nice to know you, doctor Lima.","a":["It was very nice to meet you, doctor Lima.","It was really nice to meet you, doctor Lima."],"why":"\"Know\" es conocer de antes y el primer encuentro siempre va con \"meet\""},
+    {"t":"listen","q":"Are you going to the welcome reception tonight?","a":["Are you going to the welcome reception tonight?"],"why":"Es la pregunta que convierte una charla de pasillo en un contacto real"},
+    {"t":"mc","q":"Para pedir el contacto sin sonar brusco: \"Could I ___ your email so I can send you the paper?\"","opts":["get","take","catch"],"a":0,"why":"\"Get someone's email\" es la colocación natural y \"take\" suena a quitárselo"},
+    {"t":"tr","q":"Trabajo con el grupo de hombro y codo de la Santa Casa, en Porto Alegre.","a":["I work with the shoulder and elbow group at Santa Casa in Porto Alegre.","I'm with the shoulder and elbow team at Santa Casa in Porto Alegre."],"why":"El inglés dice \"at\" para la institución y \"in\" para la ciudad"},
+    {"t":"fix","q":"I am here since Monday and I am enjoying a lot the congress.","a":["I've been here since Monday and I'm really enjoying the meeting.","I've been here since Monday and I'm enjoying the meeting a lot."],"why":"Con \"since\" va present perfect y el adverbio no puede colarse entre el verbo y su objeto"},
+    {"t":"listen","q":"It was great talking to you, I'll let you get to the next session.","a":["It was great talking to you, I'll let you get to the next session.","It was great talking to you, I will let you get to the next session."],"why":"Cerrar dando una salida al otro es lo que evita el final incómodo de la conversación"}
+  ],
+  "vocab": [
+    ["coffee break", "pausa para el café"],
+    ["meeting", "congreso"],
+    ["to catch up", "ponerse al día"],
+    ["business card", "tarjeta de visita"],
+    ["to be based in", "estar radicado en"],
+    ["I'll let you go", "te dejo seguir"]
+  ],
+  "mission": "Escribe y memoriza tus tres frases de presentación en inglés (nombre, puesto en la Santa Casa, en qué estás trabajando) y suéltalas hoy en voz alta delante del espejo en menos de quince segundos, sin leer."
+},
+{
+  "d": 42,
+  "w": 7,
+  "title": "Revisión: la charla entera y las preguntas difíciles",
+  "rule": {
+    "h": "Revisión: apertura, transiciones, comprensión de la pregunta, respuesta y despedida, todo seguido y con frases largas",
+    "body": "Hoy las frases son más largas y mezclan dos o tres fórmulas de la semana en la misma línea, como pasa de verdad en la sala. Fíjate en los errores que se repiten en cadena: \"I am not agree\", \"explain you\", \"passing to\", \"nice to know you\". Léelas en voz alta antes de responder.",
+    "pairs": [
+      ["Passing to the conclusions, I explain you the message", "Moving on to the conclusions, let me give you the take-home message"],
+      ["I am not agree, and I don't listen the question well", "I'd disagree, and I didn't catch the question"],
+      ["Nice to know you, I am fellow of shoulder", "Nice to meet you, I'm a shoulder fellow"]
+    ]
+  },
+  "ex": [
+    {"t":"listen","q":"Thank you very much for the kind introduction, and thank you to the organizers for the invitation.","a":["Thank you very much for the kind introduction, and thank you to the organizers for the invitation."],"why":"Es la apertura completa dicha a velocidad real y con dos agradecimientos encadenados"},
+    {"t":"tr","q":"Antes de empezar, quiero declarar que no tengo ningún conflicto de interés relacionado con esta presentación.","a":["Before I start, I'd like to disclose that I have no conflicts of interest related to this presentation.","Before I begin, I want to state that I have no conflicts of interest related to this talk."],"why":"Une la fórmula de apertura con la de conflictos en una sola frase larga"},
+    {"t":"fix","q":"Passing to the next slide, here you can see the flowchart of our patients and I explain you the exclusions.","a":["Moving on to the next slide, here you can see our patient flowchart and I'll walk you through the exclusions.","Moving on to the next slide, you can see our patient flowchart and I'll explain the exclusions."],"why":"Hay dos calcos encadenados: \"passing to\" por \"moving on to\" y \"explain you\" sin la preposición"},
+    {"t":"mc","q":"Un revisor te pregunta por algo que no habéis medido. La mejor respuesta es:","opts":["That's a fair point, we haven't looked at that yet, and it's on our list for the next study.","Sorry, that question is not important for our work.","I don't know, next question please."],"a":0,"why":"Reconocer, admitir el hueco y proyectarlo al futuro es la secuencia que espera el auditorio"},
+    {"t":"listen","q":"If I understood you correctly, you're asking whether we repaired the subscapularis in every case.","a":["If I understood you correctly, you're asking whether we repaired the subscapularis in every case.","If I understood you correctly, you are asking whether we repaired the subscapularis in every case."],"why":"Reformular una pregunta larga de oído es justo lo que falla cuando hay nervios"},
+    {"t":"tr","q":"Me temo que no tengo ese dato aquí, pero puedo enviárselo por correo esta semana.","a":["I'm afraid I don't have that number with me, but I can email it to you this week.","I'm afraid I don't have that data here, but I can send it to you by email this week."],"why":"Convierte un \"no lo sé\" en un compromiso concreto, que es lo que salva la respuesta"},
+    {"t":"fix","q":"I am not agree with the previous speaker because our results was different.","a":["I'd respectfully disagree with the previous speaker, because our results were different.","I don't agree with the previous speaker, because our results were different."],"why":"Van dos errores juntos, el \"to be agree\" y la concordancia de \"results were\""},
+    {"t":"listen","q":"This brings me to my last slide, and then I'm happy to take questions.","a":["This brings me to my last slide, and then I'm happy to take questions.","This brings me to my last slide, and then I am happy to take questions."],"why":"Es la transición que cierra la charla y abre el turno de preguntas de una sola vez"},
+    {"t":"tr","q":"Como pueden ver aquí, la diferencia entre los dos grupos no fue estadísticamente significativa.","a":["As you can see here, the difference between the two groups was not statistically significant.","As you can see here, the difference between the two groups wasn't statistically significant."],"why":"Combina el señalizador visual con la manera neutra de dar un resultado negativo"},
+    {"t":"mc","q":"Para cerrar el turno de preguntas y agradecer al final:","opts":["Thank you all for your attention and for your questions.","Thanks for all, this is finished now.","That is all, goodbye everybody."],"a":0,"why":"\"Thank you for your attention\" es la fórmula de cierre esperada en un congreso"}
+  ],
+  "vocab": [
+    ["take-home message", "mensaje para llevarse a casa"],
+    ["to take questions", "abrir el turno de preguntas"],
+    ["previous speaker", "el ponente anterior"],
+    ["statistically significant", "estadísticamente significativo"],
+    ["chair", "moderador de la sesión"],
+    ["to run out of time", "quedarse sin tiempo"]
+  ],
+  "mission": "Presenta tu último caso en inglés durante cinco minutos delante de dos residentes, con diapositivas, y pídeles que te hagan tres preguntas al final. Grábalo y cuenta cuántas veces dijiste una fórmula de la semana."
+}
+]
+}

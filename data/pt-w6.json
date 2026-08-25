@@ -1,0 +1,217 @@
+{
+"course": "pt",
+"w": 6,
+"title": "Português clínico II — centro cirúrgico e enfermaria",
+"days": [
+{
+  "d": 31,
+  "w": 6,
+  "title": "Pedir na sala: instrumental e comandos",
+  "rule": {
+    "h": "En la sala se pide con imperativo corto y el pronombre delante: \"me passa\"",
+    "body": "Nadie dice \"passa-me\" ni \"pode passar-me\" en el centro cirúrgico: se dice \"me passa\", \"me dá\", \"segura aqui\". El imperativo gaúcho de \"tu\" suena igual que la tercera persona del presente, así que \"passa\", \"corta\", \"aumenta\", \"liga\". El \"por favor\" va al final y ablanda todo el pedido.",
+    "pairs": [
+      ["passa-me a pinça, por favor", "me passa a pinça, por favor"],
+      ["me pode dar o afastador?", "pode me dar o afastador?"],
+      ["aumenta a presión da bomba", "aumenta a pressão da bomba"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"No meio da artroscopia, o jeito brasileiro de pedir é assim: ___","opts":["passa-me a pinça","me passa a pinça","a pinça me passa"],"a":1,"why":"El pronombre va delante del verbo incluso abriendo la frase, y la enclisis suena de Portugal."},
+    {"t":"fix","q":"Passa-me o afastador de Hohmann que eu não estou enxergando a glenoide.","a":["Me passa o afastador de Hohmann que não estou enxergando a glenoide.","Me passa o afastador de Hohmann, que não tô enxergando a glenoide."],"why":"Pronombre delante del verbo y un solo sujeto por idea, que el \"eu\" ahí es calco del español."},
+    {"t":"tr","q":"Súbeme la presión de la bomba, que está sangrando mucho.","a":["Aumenta a pressão da bomba, que está sangrando muito.","Sobe a pressão da bomba, que tá sangrando muito."],"why":"\"Pressão\" lleva doble ese y el pedido va en imperativo corto sin \"me\" delante."},
+    {"t":"listen","q":"Me passa uma âncora de cinco e meio e o passador de fio.","a":["Me passa uma âncora de cinco e meio e o passador de fio."],"why":"El calibre se dice \"cinco e meio\" y el instrumento que lleva el hilo es \"o passador de fio\"."},
+    {"t":"mc","q":"Instrumentadora, ___ o shaver e troca a lâmina, por favor.","opts":["prende","liga","acende"],"a":1,"why":"Los aparatos se \"ligam\" y solo la luz o el fuego se \"acende\"."},
+    {"t":"fix","q":"Me dá a tijera de Metzenbaum e corta os fios que sobraram.","a":["Me dá a tesoura de Metzenbaum e corta os fios que sobraram."],"why":"La tijera es \"a tesoura\", una palabra que no se parece nada al español y que se te escapa siempre."},
+    {"t":"tr","q":"¿Me puedes dar el cauterio? Está sangrando el borde del deltoides.","a":["Pode me dar o cautério? Está sangrando a borda do deltoide.","Tu pode me dar o cautério? Tá sangrando a borda do deltoide."],"why":"Con dos verbos el pronombre se mete entre el modal y el infinitivo, nunca delante de \"pode\"."},
+    {"t":"mc","q":"Pede mais uma ___ de 5,5 milímetros para completar a fileira medial.","opts":["âncora","ancla","anchora"],"a":0,"why":"En portugués es \"âncora\", esdrújula y con circunflejo, y además es femenina."},
+    {"t":"fix","q":"Cadê o porta-agulhas? Eu preciso de ele agora para passar o ponto.","a":["Cadê o porta-agulhas? Preciso dele agora para passar o ponto."],"why":"\"De\" más \"ele\" se contrae siempre en \"dele\" y el sujeto sobra."},
+    {"t":"listen","q":"Segura o braço em rotação externa e não solta até eu amarrar o fio.","a":["Segura o braço em rotação externa e não solta até eu amarrar o fio."],"why":"Dos imperativos seguidos y un infinitivo personal en \"até eu amarrar\", que es el ritmo real de la sala."}
+  ],
+  "vocab": [
+    ["a pinça", "la pinza"],
+    ["o afastador", "el separador"],
+    ["a âncora", "el ancla de sutura"],
+    ["o fio", "el hilo de sutura"],
+    ["a tesoura", "la tijera"],
+    ["o shaver", "el rasurador artroscópico"]
+  ],
+  "mission": "En tu próxima artroscopia pide cinco cosas seguidas en voz alta empezando por \"me passa\" o \"me dá\", sin decir ni una vez \"passa-me\". Cuenta cuántas te salieron en español."
+},
+{
+  "d": 32,
+  "w": 6,
+  "title": "Posicionamento e anestesia",
+  "rule": {
+    "h": "Se opera \"em cadeira de praia\" e \"sob bloqueio\": ni \"playa\" ni \"baixo\"",
+    "body": "La posición va con \"em\" (em cadeira de praia, em decúbito lateral) y la anestesia con \"sob\" (sob anestesia geral, sob bloqueio interescalênico). \"Baixo\" en portugués solo es adjetivo de altura, nunca preposición. Y cuidado con las palabras que el español te dicta mal: coxim, torniquete, faixa.",
+    "pairs": [
+      ["o paciente foi posicionado em cadeira de playa", "o paciente foi posicionado em cadeira de praia"],
+      ["a cirurgia foi feita baixo bloqueio interescalênico", "a cirurgia foi feita sob bloqueio interescalênico"],
+      ["colocamos um cojim embaixo do ombro", "colocamos um coxim embaixo do ombro"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"O paciente vai ficar em ___ para a artroscopia de ombro.","opts":["cadeira de playa","cadeira de praia","silla de praia"],"a":1,"why":"La posición se llama \"cadeira de praia\" y \"playa\" es español puro."},
+    {"t":"fix","q":"Vamos posicionar o paciente em decúbito lateral com um cojim embaixo do tórax.","a":["Vamos posicionar o paciente em decúbito lateral com um coxim embaixo do tórax."],"why":"El rollo de apoyo se escribe \"coxim\", con x, y \"cojim\" no existe en portugués."},
+    {"t":"tr","q":"El paciente fue operado bajo bloqueo interescalénico y sedación.","a":["O paciente foi operado sob bloqueio interescalênico e sedação.","O paciente foi operado sob bloqueio interescalênico associado a sedação."],"why":"El \"bajo\" de la anestesia es \"sob\" y \"baixo\" solo sirve para hablar de altura."},
+    {"t":"listen","q":"O anestesista já fez o bloqueio interescalênico guiado por ultrassom.","a":["O anestesista já fez o bloqueio interescalênico guiado por ultrassom."],"why":"Es la frase que oyes en la sala justo antes de que empiece la antissepsia."},
+    {"t":"mc","q":"O braço ___ apoiado no suporte durante toda a cirurgia.","opts":["fica","se queda","queda"],"a":0,"why":"El español \"quedarse\" se dice \"ficar\" y \"quedar\" con ese sentido no existe."},
+    {"t":"fix","q":"O torniquete foi insuflado a 250 mmHg e ficou por uma hora e média.","a":["O torniquete foi insuflado a 250 mmHg e ficou por uma hora e meia."],"why":"El tiempo se dice \"uma hora e meia\" y \"média\" es el promedio."},
+    {"t":"tr","q":"Hay que acolchonar bien los puntos de apoyo para no lesionar el nervio cubital.","a":["Tem que acolchoar bem os pontos de apoio para não lesar o nervo ulnar.","A gente tem que acolchoar bem os pontos de apoio para não lesar o nervo ulnar."],"why":"En Brasil el cubital es \"o nervo ulnar\" y en el prontuário se \"lesa\", no se \"lesiona\"."},
+    {"t":"mc","q":"A enfermagem faz a ___ com clorexidina degermante antes de colocar os campos.","opts":["antissepsia","antisepsia","antiseptia"],"a":0,"why":"En portugués va con doble ese y con esa palabra empieza toda descripción operatoria."},
+    {"t":"fix","q":"Eu prefiro operar na cadeira de praia porque eu enxergo melhor o espaço subacromial.","a":["Prefiro operar na cadeira de praia porque enxergo melhor o espaço subacromial."],"why":"Dos sujetos explícitos en una frase corta delatan enseguida al hispanohablante."},
+    {"t":"listen","q":"Coloca o coxim embaixo do quadril e prende o cinto antes de inclinar a mesa.","a":["Coloca o coxim embaixo do quadril e prende o cinto antes de inclinar a mesa."],"why":"Secuencia real de posicionamiento con dos imperativos cortos seguidos."}
+  ],
+  "vocab": [
+    ["a cadeira de praia", "la posición de silla de playa"],
+    ["o decúbito lateral", "el decúbito lateral"],
+    ["o coxim", "el rodillo de apoyo"],
+    ["o bloqueio interescalênico", "el bloqueo interescalénico"],
+    ["o torniquete", "el manguito de isquemia"],
+    ["se paramentar", "vestirse estéril"]
+  ],
+  "mission": "Antes de la primera cirugía de mañana dile al anestesista en portugués cómo quieres al paciente: posición, coxim, torniquete y qué bloqueo esperas. Frase entera, sin saltar al español a mitad."
+},
+{
+  "d": 33,
+  "w": 6,
+  "title": "Descrição operatória escrita",
+  "rule": {
+    "h": "La descripción operatoria arranca con el participio, no con \"se realizó\"",
+    "body": "\"Realizado o portal posterior\", \"identificada a lesão\", \"foram colocadas duas âncoras\": participio delante y concordancia con lo que viene detrás. El \"se\" del español o desaparece o se pega detrás del verbo, como en \"optou-se por\". Nada de sujetos ni de \"nós fizemos\": el texto es impersonal.",
+    "pairs": [
+      ["Se realizou o reparo do manguito rotador", "Realizado o reparo do manguito rotador"],
+      ["Foi colocado duas âncoras de 5,5 mm", "Foram colocadas duas âncoras de 5,5 mm"],
+      ["Ao final, se fez a síntesis por planos", "Ao final, realizada síntese por planos"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Realizados os portais posterior e anterior, procedeu-se ao ___ articular.","opts":["inventário","inventario","invento"],"a":0,"why":"La exploración de la articulación se llama \"inventário articular\" y lleva acento."},
+    {"t":"tr","q":"Se realizó la reparación del manguito rotador con dos anclas de 5,5 mm.","a":["Realizado o reparo do manguito rotador com duas âncoras de 5,5 mm.","Foi realizado o reparo do manguito rotador com duas âncoras de 5,5 mm."],"why":"El informe brasileño abre con el participio y \"âncora\" es femenina, así que pide \"duas\"."},
+    {"t":"fix","q":"Se realizou a via deltopeitoral e se identificou a lesão do subescapular.","a":["Realizada a via deltopeitoral e identificada a lesão do subescapular.","Realizou-se a via deltopeitoral e identificou-se a lesão do subescapular."],"why":"El \"se\" nunca abre el verbo en portugués escrito: o se pospone o se cae con el participio."},
+    {"t":"listen","q":"Achados: rotura completa do supraespinhal com retração de dois centímetros.","a":["Achados: rotura completa do supraespinhal com retração de dois centímetros."],"why":"Los hallazgos se encabezan así, sin verbo y con dos puntos."},
+    {"t":"mc","q":"Ao final, revisão da hemostasia e ___ por planos com Vicryl 2-0.","opts":["síntese","síntesis","sintetização"],"a":0,"why":"El cierre por planos se llama \"síntese\" y \"síntesis\" es la forma española."},
+    {"t":"fix","q":"Foi colocado duas âncoras na grande tuberosidade e passado os fios pelo tendão.","a":["Foram colocadas duas âncoras na grande tuberosidade e passados os fios pelo tendão."],"why":"El participio concuerda en género y número con aquello que se coloca o se pasa."},
+    {"t":"tr","q":"Se optó por la conversión a cirugía abierta por la mala visualización.","a":["Optado pela conversão para cirurgia aberta pela má visualização.","Optou-se pela conversão para cirurgia aberta devido à má visualização."],"why":"\"Optar\" pide \"por\" y esa preposición se contrae con el artículo en \"pela\"."},
+    {"t":"listen","q":"Procedeu-se à tenodese do bíceps com parafuso de interferência no sulco.","a":["Procedeu-se à tenodese do bíceps com parafuso de interferência no sulco."],"why":"\"Proceder a\" lleva crase delante de femenino y es la fórmula estándar del relato."},
+    {"t":"mc","q":"___ o portal lateral, foi introduzido o shaver para regularizar a borda.","opts":["Confeccionado","Confecionado","Confectado"],"a":0,"why":"El portal se \"confecciona\" y en Brasil esa palabra mantiene la doble c."},
+    {"t":"fix","q":"Inventário articular: cartílago preservado e lábio glenoidal íntegro.","a":["Inventário articular: cartilagem preservada e lábio glenoidal íntegro."],"why":"\"Cartilagem\" es femenina en portugués y arrastra la concordancia del adjetivo."}
+  ],
+  "vocab": [
+    ["o portal", "el portal artroscópico"],
+    ["o inventário articular", "la exploración articular"],
+    ["os achados", "los hallazgos"],
+    ["o reparo", "la reparación"],
+    ["a síntese", "el cierre por planos"],
+    ["a cartilagem", "el cartílago"]
+  ],
+  "mission": "Escribe hoy entera, en portugués y en estilo telegráfico, la descripción operatoria de una cirugía tuya. Pídele al residente que te la lea y te marque lo que le suene traducido."
+},
+{
+  "d": 34,
+  "w": 6,
+  "title": "Evolução e prescrição no prontuário",
+  "rule": {
+    "h": "La evolución se escribe en telegrama y la conducta va en infinitivo",
+    "body": "Sin sujeto y casi sin verbos conjugados: \"1º PO, paciente em bom estado geral, afebril, ferida limpa e seca\". La conducta se lista en infinitivo suelto: \"manter analgesia, retirar dreno, iniciar fisioterapia\". Las frecuencias se dicen \"de 6 em 6 horas\" y la condición siempre con \"se\", nunca con \"si\".",
+    "pairs": [
+      ["Dipirona 1 g EV cada 6 horas si dor", "Dipirona 1 g EV de 6 em 6 horas se dor"],
+      ["Paciente sem quexas, dieta libre", "Paciente sem queixas, dieta livre"],
+      ["Conduta: mantemos a analgesia e retiramos o dreno", "Conduta: manter analgesia e retirar o dreno"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"1º PO de artroscopia de ombro direito, paciente em bom estado ___, sem queixas.","opts":["geral","general","generalizado"],"a":0,"why":"\"General\" no existe en portugués y el bloque fijo del prontuário es \"em bom estado geral\"."},
+    {"t":"fix","q":"2º PO de artroscopia, ferida operatória limpa e seca, sem signos flogísticos.","a":["2º PO de artroscopia, ferida operatória limpa e seca, sem sinais flogísticos."],"why":"Los signos clínicos son \"sinais\" y \"signos\" en portugués solo sirve para el zodíaco."},
+    {"t":"tr","q":"Mantener analgesia, retirar el drenaje y empezar fisioterapia pasiva mañana.","a":["Manter analgesia, retirar o dreno e iniciar fisioterapia passiva amanhã.","Manter a analgesia, retirar o dreno e iniciar a fisioterapia passiva amanhã."],"why":"La conducta se escribe en infinitivo suelto, sin sujeto y sin futuro."},
+    {"t":"listen","q":"Dipirona um grama endovenosa de seis em seis horas e tramadol se dor forte.","a":["Dipirona um grama endovenosa de seis em seis horas e tramadol se dor forte.","Dipirona 1 g endovenosa de 6 em 6 horas e tramadol se dor forte."],"why":"La frecuencia se dice repitiendo el número y la condición se abrevia con \"se\" a secas."},
+    {"t":"mc","q":"Dreno de sucção com ___ de 40 ml nas últimas 24 horas.","opts":["débito","gasto","rendimento"],"a":0,"why":"Lo que sale por el drenaje es el \"débito\" en el prontuário brasileño."},
+    {"t":"fix","q":"Paciente refere dor 3 em 10, dieta libre aceita bem, deambulando sem ajuda.","a":["Paciente refere dor 3 em 10, dieta livre aceita bem, deambulando sem ajuda."],"why":"\"Libre\" es español y en la prescripción se escribe \"dieta livre\"."},
+    {"t":"tr","q":"Curación diaria de la herida y retirada de los puntos a los catorce días.","a":["Curativo diário e retirada dos pontos com quatorze dias.","Curativo diário e retirar os pontos com quatorze dias."],"why":"La curación se llama \"curativo\" y es masculino, así que arrastra \"diário\"."},
+    {"t":"mc","q":"Prescrição: cefazolina 1 g EV 8/8h e ondansetrona 4 mg EV ___.","opts":["se necessário","si necessário","si for necesario"],"a":0,"why":"El \"si\" condicional del español es \"se\" en portugués, sin acento y con e."},
+    {"t":"fix","q":"Paciente sem quexas, dor controlada com a analgesia prescrita.","a":["Paciente sem queixas, dor controlada com a analgesia prescrita."],"why":"El grupo \"queix-\" va siempre con ei y con x, igual que en \"se queixar de dor\"."},
+    {"t":"listen","q":"Evolução: mantém tipoia, curativo limpo, alta hospitalar prevista para amanhã.","a":["Evolução: mantém tipoia, curativo limpo, alta hospitalar prevista para amanhã."],"why":"Tres bloques telegráficos seguidos, que es el ritmo real de la nota escrita."}
+  ],
+  "vocab": [
+    ["a evolução", "la nota de evolución"],
+    ["o dreno", "el drenaje"],
+    ["o débito", "el gasto del drenaje"],
+    ["sem sinais flogísticos", "sin signos inflamatorios"],
+    ["a dipirona", "el metamizol"],
+    ["o jejum", "el ayuno"]
+  ],
+  "mission": "Escribe hoy tú mismo la evolución y la prescripción de dos postoperatorios en el prontuário, en portugués telegráfico. Compara luego la tuya con la que escribió el residente y marca las diferencias."
+},
+{
+  "d": 35,
+  "w": 6,
+  "title": "Alta e orientações ao paciente",
+  "rule": {
+    "h": "Al paciente se le habla de \"o senhor\" y con instrucciones cortas y concretas",
+    "body": "Cinco bloques fijos en toda alta: retorno, pontos, curativo, tipoia y señales de alarma. Tres fórmulas que en español dirías de otra manera: \"daqui a quinze dias\", \"de oito em oito horas\" y \"se tiver febre\". Cierra siempre preguntando \"ficou alguma dúvida?\", que es lo que hace el staff.",
+    "pairs": [
+      ["o senhor volta dentro de quinze dias", "o senhor volta daqui a quinze dias"],
+      ["toma o remédio cada oito horas", "toma o remédio de oito em oito horas"],
+      ["se tem febre, procura a emergência", "se tiver febre, procura a emergência"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"O senhor volta no ambulatório ___ quinze dias para tirar os pontos.","opts":["dentro de","daqui a","em cima de"],"a":1,"why":"El \"dentro de\" español se dice \"daqui a\" cuando cuentas el plazo desde hoy."},
+    {"t":"fix","q":"A senhora toma o comprimido cada oito horas se tiver dor.","a":["A senhora toma o comprimido de oito em oito horas se tiver dor.","A senhora toma o comprimido a cada oito horas se tiver dor."],"why":"La frecuencia se dice repitiendo el número, como en \"de oito em oito horas\"."},
+    {"t":"tr","q":"Si tiene fiebre o sale secreción por la herida, busque urgencias enseguida.","a":["Se tiver febre ou sair secreção pela ferida, procura a emergência na hora.","Se tiver febre ou sair secreção pela ferida, procure a emergência imediatamente."],"why":"Después de \"se\" hipotético el brasileño usa futuro do subjuntivo y no presente."},
+    {"t":"listen","q":"O senhor mantém a tipoia por seis semanas e só tira para o banho.","a":["O senhor mantém a tipoia por seis semanas e só tira para o banho."],"why":"Orientación que vas a repetir en cada postoperatorio de manguito, palabra por palabra."},
+    {"t":"mc","q":"Vou te dar a ___ dos remédios e o pedido da fisioterapia.","opts":["receita","receta","prescrição da farmácia"],"a":0,"why":"El papel con los medicamentos es la \"receita\" y \"receta\" es español."},
+    {"t":"fix","q":"O senhor não pode mojar o curativo durante sete dias.","a":["O senhor não pode molhar o curativo durante sete dias.","O senhor não pode molhar o curativo por sete dias."],"why":"\"Mojar\" es español y el verbo portugués es \"molhar\", con lh."},
+    {"t":"tr","q":"Le doy el justificante de quince días para el trabajo.","a":["Vou te dar o atestado de quinze dias para o trabalho.","Te dou o atestado de quinze dias para o trabalho."],"why":"El justificante médico se llama \"atestado\" y el pronombre va delante del verbo."},
+    {"t":"mc","q":"A alta está liberada, então ___ hoje à tarde com o acompanhante.","opts":["o senhor vai para casa","o senhor vai a casa","o senhor vai na casa"],"a":0,"why":"\"Ir para casa\" es un bloque fijo que no admite artículo ni la preposición \"a\"."},
+    {"t":"fix","q":"A senhora vai fazer fisioterapia três vezes por semana durante dois meses, e depois ela volta comigo.","a":["A senhora vai fazer fisioterapia três vezes por semana durante dois meses, e depois volta comigo."],"why":"Si tratas de \"a senhora\", cambiar a \"ela\" suena a que estás hablando de otra persona."},
+    {"t":"listen","q":"Gelo vinte minutos, três vezes ao dia, e nada de dirigir enquanto estiver de tipoia.","a":["Gelo vinte minutos, três vezes ao dia, e nada de dirigir enquanto estiver de tipoia."],"why":"\"Nada de\" más infinitivo es la manera corta de prohibir algo sin sonar duro."}
+  ],
+  "vocab": [
+    ["a alta", "el alta hospitalaria"],
+    ["o encaminhamento", "el volante de derivación"],
+    ["os pontos", "los puntos de sutura"],
+    ["a receita", "la receta"],
+    ["o atestado", "el justificante médico"],
+    ["a emergência", "urgencias"]
+  ],
+  "mission": "Dale el alta hoy a un paciente explicándole en voz alta los cinco bloques: retorno, pontos, curativo, tipoia y cuándo buscar la emergência. Termina con \"ficou alguma dúvida?\" y contesta lo que te pregunte."
+},
+{
+  "d": 36,
+  "w": 6,
+  "title": "Revisão: equipe, plantão e passagem de casos",
+  "rule": {
+    "h": "Todo junto y rápido: pasar la guardia, pedir ayuda y avisar al equipo",
+    "body": "En la passagem de plantão la frase es larga y no da tiempo de traducir: ahí vuelven el \"eu\" de más, el adverbio suelto y el presente donde va futuro do subjuntivo. Hoy mezclas la semana entera con el vocabulario de guardia: leito, escala, parecer, jejum, suspender. Léelas en voz alta antes de responder.",
+    "pairs": [
+      ["eu vou te passar o plantão, mas ainda eu não escrevi as evoluções", "vou te passar o plantão, mas ainda não escrevi as evoluções"],
+      ["chama-me se o paciente tem febre na madrugada", "me chama se o paciente tiver febre na madrugada"],
+      ["a cirurgia foi cancelada porque o paciente comeu e o jejum não cumpriu", "a cirurgia foi suspensa porque o paciente quebrou o jejum"]
+    ]
+  },
+  "ex": [
+    {"t":"fix","q":"Eu vou te passar o plantão, mas ainda eu não escrevi as evoluções dos dois pacientes que eu operei hoje de tarde.","a":["Vou te passar o plantão, mas ainda não escrevi as evoluções dos dois pacientes que operei hoje à tarde.","Vou te passar o plantão, mas ainda não escrevi as evoluções dos dois pacientes que operei hoje de tarde."],"why":"Sujeto repetido tres veces y \"ainda\" separado del verbo son los dos calcos que más te delatan."},
+    {"t":"tr","q":"Avisa al centro quirúrgico que vamos a necesitar el arco en C y dos anclas más para la primera cirugía de mañana.","a":["Avisa o centro cirúrgico que a gente vai precisar do arco cirúrgico e de mais duas âncoras para a primeira cirurgia de amanhã.","Avisa o centro cirúrgico que vamos precisar do arco cirúrgico e de mais duas âncoras para a primeira cirurgia de amanhã."],"why":"\"Precisar\" pide \"de\" en los dos complementos y el orden natural es \"mais duas\"."},
+    {"t":"mc","q":"A cirurgia das oito foi ___ porque o paciente tomou café da manhã e quebrou o jejum.","opts":["suspensa","suspendida","suspensada"],"a":0,"why":"Con el verbo \"ser\" se usa el participio corto \"suspensa\", que es lo que aparece en el mapa cirúrgico."},
+    {"t":"listen","q":"Chamei o residente para reduzir a luxação e pedi parecer da clínica médica antes de internar o paciente.","a":["Chamei o residente para reduzir a luxação e pedi parecer da clínica médica antes de internar o paciente."],"why":"Frase entera de guardia con \"pedir parecer\", que es lo que en español llamas interconsulta."},
+    {"t":"fix","q":"Me chama se o paciente do leito doze tem febre na madrugada ou se o dreno drena mais de cem mililitros.","a":["Me chama se o paciente do leito doze tiver febre na madrugada ou se o dreno drenar mais de cem mililitros."],"why":"Tras \"se\" hipotético el brasileño automatiza el futuro do subjuntivo en los dos verbos."},
+    {"t":"tr","q":"Todavía no conseguí hablar con el anestesista, así que no sé si la cirugía de las dos se mantiene.","a":["Ainda não consegui falar com o anestesista, então não sei se a cirurgia das duas está mantida.","Ainda não consegui falar com o anestesista, então não sei se a cirurgia das duas segue mantida."],"why":"\"Ainda não\" abre la frase pegado al verbo y \"então\" es el \"así que\" del habla real."},
+    {"t":"mc","q":"— Consegue vir ___ no cotovelo do leito quinze? — Já tô subindo.","opts":["dar uma olhada","dar um olhar","botar o olho"],"a":0,"why":"\"Dar uma olhada\" es la fórmula fija para pedirle a alguien que mire algo rápido."},
+    {"t":"listen","q":"Passei o caso para o staff, mas ele quer que a gente peça uma tomografia antes de indicar a cirurgia.","a":["Passei o caso para o staff, mas ele quer que a gente peça uma tomografia antes de indicar a cirurgia."],"why":"Después de \"querer que\" viene subjuntivo, que es justo donde se te cae el automatismo."},
+    {"t":"fix","q":"Na passagem de plantão nada eu falei do politrauma porque eu pensei que o colega já tinha visto ele.","a":["Na passagem de plantão não falei nada do politrauma porque achei que o colega já tinha visto o caso.","Na passagem de plantão não falei nada do politrauma porque pensei que o colega já tinha visto o paciente."],"why":"El negativo va detrás del verbo con \"não\" delante, y \"visto ele\" no existe como objeto."},
+    {"t":"mc","q":"Amanhã não posso pegar o plantão da noite: ___ com o R3 da escala.","opts":["troquei","cambiei","mudei"],"a":0,"why":"Los turnos se \"trocam\" en Brasil y \"cambiar\" es interferencia directa del español."}
+  ],
+  "vocab": [
+    ["passar o plantão", "entregar la guardia"],
+    ["a escala", "el rol de guardias"],
+    ["o parecer", "la interconsulta"],
+    ["o leito", "la cama del paciente"],
+    ["quebrar o jejum", "romper el ayuno"],
+    ["dar uma olhada", "echar un vistazo"]
+  ],
+  "mission": "En la próxima passagem de plantão pasa dos pacientes en portugués sin mirar notas y grábate en el móvil. Al escucharte, cuenta cuántas veces dijiste presente donde tocaba futuro do subjuntivo después de \"se\"."
+}
+]
+}

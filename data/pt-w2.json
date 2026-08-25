@@ -1,0 +1,217 @@
+{
+"course": "pt",
+"w": 2,
+"title": "Contar casos: perfeito vs imperfeito",
+"days": [
+{
+  "d": 7,
+  "w": 2,
+  "title": "Perfeito: lo que pasó y se cerró",
+  "rule": {
+    "h": "Si el hecho está cerrado, va en pretérito perfeito, aunque sea de esta mañana",
+    "body": "El perfeito simples (atendi, operei, chegou) cubre tu \"atendí\" y también tu \"he atendido\". Cuidado con \"tenho operado\": no es \"he operado\", significa que vienes operando de forma repetida estos días. Las formas que más vas a usar son -ei (eu operei), -ou (ele chegou) y -aram (os residentes apresentaram).",
+    "pairs": [
+      ["Hoje de manhã eu atendo três pacientes e opero um.", "Hoje de manhã atendi três pacientes e operei um."],
+      ["Essa semana tenho operado dois manguitos.", "Essa semana operei dois manguitos."],
+      ["Ontem eu operé uma fratura de clavícula.", "Ontem operei uma fratura de clavícula."]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Ontem de manhã ___ seis pacientes no ambulatório e ainda passei na enfermaria.","opts":["atendo","atendi","tenho atendido"],"a":1,"why":"La acción está cerrada en un momento concreto de ayer, así que pide perfeito simples."},
+    {"t":"fix","q":"Na semana passada eu opero uma fratura de clavícula no plantão da noite.","a":["Na semana passada operei uma fratura de clavícula no plantão da noite.","Na semana passada eu operei uma fratura de clavícula no plantão da noite."],"why":"Con \"na semana passada\" el hecho ya se cerró y el presente suena a error de hispanohablante."},
+    {"t":"tr","q":"El paciente llegó a urgencias el domingo y lo operamos el lunes.","a":["O paciente chegou na emergência no domingo e a gente operou na segunda.","O paciente chegou na emergência no domingo e nós operamos na segunda."],"why":"Son dos hechos cerrados del relato y los dos van en perfeito, con \"chegar em\" y no \"chegar a\"."},
+    {"t":"mc","q":"\"Esse mês tenho operado bastante\" quiere decir que:","opts":["operaste una sola vez este mes","vienes operando de forma repetida estos días","vas a operar mucho el mes que viene"],"a":1,"why":"El \"tenho + particípio\" brasileño marca repetición reciente y no equivale al \"he operado\" español."},
+    {"t":"listen","q":"Ontem operei um manguito de manhã e atendi no ambulatório à tarde.","a":["Ontem operei um manguito de manhã e atendi no ambulatório à tarde."],"why":"Dos perfeitos seguidos son el ritmo normal para resumir tu día en el pase."},
+    {"t":"fix","q":"Eu já terminé a evolução do paciente do leito doze.","a":["Já terminei a evolução do paciente do leito doze.","Eu já terminei a evolução do paciente do leito doze."],"why":"La primera persona del perfeito acaba en -ei y nunca en -é como en español."},
+    {"t":"tr","q":"Ayer le expliqué el diagnóstico a la familia y entendieron todo.","a":["Ontem expliquei o diagnóstico para a família e eles entenderam tudo.","Ontem expliquei o diagnóstico para a família e entenderam tudo."],"why":"\"Explicar para\" es lo natural en Brasil y los dos verbos cierran hechos de ayer."},
+    {"t":"mc","q":"Os residentes ___ o caso na reunião de quinta e o chefe concordou com a conduta.","opts":["apresentam","apresentaram","têm apresentado"],"a":1,"why":"Fue un hecho único en la reunión pasada, no una costumbre repetida."},
+    {"t":"fix","q":"A dor melhora depois que eu infiltrei o ombro dela na terça.","a":["A dor melhorou depois que infiltrei o ombro dela na terça.","A dor melhorou depois que eu infiltrei o ombro dela na terça."],"why":"Los dos verbos cuentan lo que ya ocurrió el martes, así que ninguno puede ir en presente."},
+    {"t":"listen","q":"A cirurgia começou às sete e meia e terminou pouco depois do meio-dia.","a":["A cirurgia começou às sete e meia e terminou pouco depois do meio-dia."],"why":"Los verbos de inicio y fin de un procedimiento son perfeito puro."}
+  ],
+  "vocab": [
+    ["a emergência", "urgencias"],
+    ["dar entrada", "ingresar por urgencias"],
+    ["a queda da própria altura", "la caída desde su propia altura"],
+    ["o afastamento do trabalho", "la baja laboral"],
+    ["anteontem", "anteayer"],
+    ["encaminhar", "derivar"]
+  ],
+  "mission": "En el pase de esta mañana cuenta en tres frases lo que hiciste ayer, todo en perfeito: a quién atendiste, a quién operaste y qué pediste. Si te sale un presente narrativo, corta y repite la frase entera."
+},
+{
+  "d": 8,
+  "w": 2,
+  "title": "Imperfeito: el decorado del caso",
+  "rule": {
+    "h": "El imperfeito pinta la escena: cómo era, qué había y qué hacía siempre",
+    "body": "Era, estava, tinha, doía, trabalhava: todo lo que describe el fondo o la costumbre va en imperfeito y no hace avanzar la historia. Dos trampas tuyas: \"hacía dos años que\" es \"fazia dois anos que\", y lo que está en curso se dice con gerundio brasileño, \"estava esperando\", nunca con el \"estava a esperar\" de Portugal.",
+    "pairs": [
+      ["Quando eu era residente eu operava pouco, mas eu via muita coisa.", "Quando era residente operava pouco, mas via muita coisa."],
+      ["O paciente estava a esperar na sala desde as sete.", "O paciente estava esperando na sala desde as sete."],
+      ["Fazia dois anos que ele tem dor, mas nunca procurou o médico.", "Fazia dois anos que ele tinha dor, mas nunca procurou o médico."]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Quando eu ___ residente no Equador, fazia plantão todo fim de semana.","opts":["fui","era","estive"],"a":1,"why":"Una etapa larga de tu vida es fondo del relato y por eso pide imperfeito."},
+    {"t":"fix","q":"O paciente estava a esperar no corredor desde as sete da manhã.","a":["O paciente estava esperando no corredor desde as sete da manhã.","O paciente esperava no corredor desde as sete da manhã."],"why":"El \"estar a + infinitivo\" es de Portugal y en Brasil siempre se usa el gerundio."},
+    {"t":"tr","q":"Hacía dos años que le dolía el hombro por la noche y no podía dormir del lado derecho.","a":["Fazia dois anos que o ombro doía de noite e ele não conseguia dormir do lado direito.","Havia dois anos que o ombro doía à noite e ele não conseguia dormir do lado direito."],"why":"\"Fazia\" también va en imperfeito porque mide una situación que seguía abierta."},
+    {"t":"mc","q":"Na primeira consulta ele ___ 68 anos e ainda trabalhava como pedreiro.","opts":["teve","tinha","tem"],"a":1,"why":"La edad y el trabajo describen cómo era el paciente entonces, no algo que ocurrió."},
+    {"t":"listen","q":"Ele trabalhava como pedreiro e levantava peso acima da cabeça o dia inteiro.","a":["Ele trabalhava como pedreiro e levantava peso acima da cabeça o dia inteiro."],"why":"Dos imperfeitos seguidos dibujan la rutina que explica la lesión."},
+    {"t":"fix","q":"Quando eu cheguei no plantão, o ombro dele já estava luxado e ele tem muita dor.","a":["Quando cheguei no plantão, o ombro dele já estava luxado e ele tinha muita dor.","Quando eu cheguei no plantão, o ombro dele já estava luxado e ele tinha muita dor."],"why":"El dolor es parte del decorado de aquella escena y no puede quedarse en presente."},
+    {"t":"tr","q":"Antes de la cirugía no era capaz de levantar el brazo por encima del hombro.","a":["Antes da cirurgia ele não conseguia levantar o braço acima do ombro.","Antes da cirurgia não conseguia levantar o braço acima do ombro."],"why":"\"Conseguir\" es el verbo natural para la capacidad física y aquí describe un estado que duraba."},
+    {"t":"mc","q":"\"Eu jogava videogame todo dia depois do plantão\" quiere decir que:","opts":["lo hiciste una sola vez","era tu costumbre en aquella época","lo vas a hacer a partir de hoy"],"a":1,"why":"El imperfeito de costumbre equivale a \"solía jugar\" y no fija ningún día concreto."},
+    {"t":"fix","q":"Antes eu não me acostumo com o frio de Porto Alegre e ficava dentro de casa.","a":["Antes eu não me acostumava com o frio de Porto Alegre e ficava dentro de casa.","Antes não me acostumava com o frio de Porto Alegre e ficava dentro de casa."],"why":"Con \"antes\" hablas de un hábito pasado, así que los dos verbos van en imperfeito."},
+    {"t":"listen","q":"Enquanto a gente esperava o anestesista, o residente preparava o material.","a":["Enquanto a gente esperava o anestesista, o residente preparava o material."],"why":"Dos acciones en curso a la vez piden imperfeito en las dos partes de la frase."}
+  ],
+  "vocab": [
+    ["fazia dois anos que", "hacía dos años que"],
+    ["a dor noturna", "el dolor nocturno"],
+    ["o pedreiro", "el albañil"],
+    ["antigamente", "antes, en aquella época"],
+    ["não conseguir", "no ser capaz de"],
+    ["morar", "vivir en un sitio"]
+  ],
+  "mission": "Pregúntale hoy a un residente cómo era su vida en el primer año y apunta cinco verbos en imperfeito que use. Después cuéntale tú cómo era tu guardia en Ecuador con tres frases de puro decorado."
+},
+{
+  "d": 9,
+  "w": 2,
+  "title": "Perfeito vs imperfeito en el relato",
+  "rule": {
+    "h": "Imperfeito es la cámara fija; perfeito es lo que rompe la escena",
+    "body": "En un caso, el imperfeito sostiene el fondo (estava, tinha, doía) y el perfeito marca cada paso que hace avanzar la historia (caiu, chegou, operei). La pareja típica es \"estava fazendo X quando aconteceu Y\". Si dudas, pregúntate si ese verbo cuenta algo nuevo o solo describe cómo estaban las cosas.",
+    "pairs": [
+      ["Enquanto eu operei, o residente pedia o arco cirúrgico.", "Enquanto eu operava, o residente pediu o arco cirúrgico."],
+      ["Quando ele chegava na emergência, o ombro já estava luxado.", "Quando ele chegou na emergência, o ombro já estava luxado."],
+      ["Ontem eu atendia uma paciente que tinha dor há seis meses.", "Ontem atendi uma paciente que tinha dor há seis meses."]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Ele descia a escada quando ___ e bateu o ombro no chão.","opts":["escorregava","escorregou","tem escorregado"],"a":1,"why":"Lo que interrumpe la escena es puntual y por eso va en perfeito."},
+    {"t":"fix","q":"Enquanto eu operei, o residente pediu o arco cirúrgico duas vezes.","a":["Enquanto eu operava, o residente pediu o arco cirúrgico duas vezes.","Enquanto operava, o residente pediu o arco cirúrgico duas vezes."],"why":"\"Enquanto\" marca lo que estaba en curso, así que ese verbo tiene que ir en imperfeito."},
+    {"t":"tr","q":"Mientras esperábamos el resultado, el paciente empezó a quejarse de hormigueo.","a":["Enquanto a gente esperava o resultado, o paciente começou a se queixar de formigamento.","Enquanto esperávamos o resultado, o paciente começou a se queixar de formigamento."],"why":"La espera es el fondo y el inicio de la queja es el hecho que entra en escena."},
+    {"t":"mc","q":"Ela ___ dor há seis meses quando finalmente procurou o ambulatório.","opts":["teve","tinha","tem"],"a":1,"why":"El dolor ya venía durando cuando ocurrió la consulta, así que es fondo."},
+    {"t":"listen","q":"Ele jogava vôlei todo sábado até que sentiu o ombro sair do lugar.","a":["Ele jogava vôlei todo sábado até que sentiu o ombro sair do lugar."],"why":"La costumbre en imperfeito y el episodio que la corta en perfeito, en una sola frase."},
+    {"t":"fix","q":"Na quinta o residente apresentava o caso e o chefe discordava da conduta.","a":["Na quinta o residente apresentou o caso e o chefe discordou da conduta."],"why":"Son dos hechos puntuales de aquella reunión concreta y no el decorado de una rutina."},
+    {"t":"tr","q":"El paciente estaba estable, pero por la noche le subió la fiebre y avisamos al jefe.","a":["O paciente estava estável, mas de noite a febre subiu e a gente avisou o chefe.","O paciente estava estável, mas à noite a febre subiu e avisamos o chefe."],"why":"El estado va en imperfeito y los dos hechos de la noche cambian el rumbo del caso."},
+    {"t":"mc","q":"¿Cuál es el relato correcto?","opts":["Ontem eu atendia uma paciente que teve dor há seis meses.","Ontem atendi uma paciente que tinha dor há seis meses.","Ontem eu atendia uma paciente que tinha dor há seis meses."],"a":1,"why":"Tu consulta es un hecho cerrado y el dolor de ella es la situación que ya venía."},
+    {"t":"fix","q":"Eu estava a escrever a evolução quando a enfermeira me chamava para o leito 12.","a":["Eu estava escrevendo a evolução quando a enfermeira me chamou para o leito 12.","Estava escrevendo a evolução quando a enfermeira me chamou para o leito 12."],"why":"El gerundio brasileño marca lo que estaba en curso y el perfeito lo que lo interrumpió."},
+    {"t":"listen","q":"A cirurgia estava tranquila até que o arco cirúrgico parou de funcionar.","a":["A cirurgia estava tranquila até que o arco cirúrgico parou de funcionar."],"why":"\"Até que\" es la bisagra habitual entre el fondo y el hecho que lo rompe."}
+  ],
+  "vocab": [
+    ["escorregar", "resbalar"],
+    ["o formigamento", "el hormigueo"],
+    ["sair do lugar", "salirse de sitio, luxarse"],
+    ["até que", "hasta que"],
+    ["enquanto", "mientras"],
+    ["a conduta", "la actitud terapéutica"]
+  ],
+  "mission": "Cuéntale hoy a un colega en el café el caso más raro de la semana usando dos veces la fórmula \"estava... quando...\". Si te sale todo en perfeito, para y rehaz la frase con el fondo en imperfeito."
+},
+{
+  "d": 10,
+  "w": 2,
+  "title": "Irregulares I: fui, tive, fiz, pus, vi",
+  "rule": {
+    "h": "Cinco perfeitos irregulares que aparecen en todos tus casos",
+    "body": "Ir y ser comparten \"fui\": \"fui ao centro cirúrgico\" y \"fui residente em Quito\". Ter hace tive y teve, fazer hace fiz y fez, pôr hace pus y pôs, ver hace vi y viu. Nada de \"tuve\", \"fazi\" ni \"ponhei\": en el quirófano \"pus\" convive con \"coloquei\" y \"botei\", pero la forma regularizada no existe.",
+    "pairs": [
+      ["Ontem eu fazi a artroscopia com o chefe.", "Ontem fiz a artroscopia com o chefe."],
+      ["No fim da cirurgia eu ponhei o dreno.", "No fim da cirurgia eu pus o dreno."],
+      ["Eu tuve que chamar o anestesista duas vezes.", "Tive que chamar o anestesista duas vezes."]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Ontem ___ duas cirurgias de manguito e ainda passei no ambulatório.","opts":["fazi","fiz","fazia"],"a":1,"why":"El perfeito de fazer en primera persona es irregular y no admite terminación regular."},
+    {"t":"fix","q":"Eu tuve que cancelar a cirurgia porque o paciente não fez o pré-operatório.","a":["Tive que cancelar a cirurgia porque o paciente não fez o pré-operatório.","Eu tive que cancelar a cirurgia porque o paciente não fez o pré-operatório."],"why":"\"Tuve\" es español y en portugués la raíz irregular da tive, teve y tiveram."},
+    {"t":"tr","q":"Fui al quirófano a las siete y no salí hasta el mediodía.","a":["Fui para o centro cirúrgico às sete e só saí ao meio-dia.","Fui ao centro cirúrgico às sete e só saí ao meio-dia."],"why":"El mismo \"fui\" vale para ir y para ser, y el contexto lo desambigua sin problema."},
+    {"t":"mc","q":"\"Fui residente em Quito\" e \"fui ao congresso em São Paulo\" mostram que \"fui\":","opts":["solo sirve para ir","solo sirve para ser","sirve para ser y para ir"],"a":2,"why":"Ser e ir comparten todo el perfeito, así que la forma es idéntica en los dos casos."},
+    {"t":"listen","q":"Ontem vi o exame dele, fiz o pedido da ressonância e falei com a família.","a":["Ontem vi o exame dele, fiz o pedido da ressonância e falei com a família."],"why":"Tres verbos seguidos y dos de ellos irregulares, que es lo normal al resumir el día."},
+    {"t":"fix","q":"Depois de fechar a pele eu ponhei o curativo e a tipoia.","a":["Depois de fechar a pele pus o curativo e a tipoia.","Depois de fechar a pele coloquei o curativo e a tipoia."],"why":"\"Pôr\" hace \"pus\" y la alternativa hablada es \"coloquei\" o \"botei\"."},
+    {"t":"tr","q":"Tuve que poner un tornillo más porque la fractura estaba muy conminuta.","a":["Tive que pôr mais um parafuso porque a fratura estava muito cominutiva.","Tive que colocar mais um parafuso porque a fratura estava muito cominutiva."],"why":"\"Tive que\" más infinitivo es la fórmula para la obligación puntual del pasado."},
+    {"t":"mc","q":"Quando ___ o resultado da ressonância, marquei a cirurgia para a semana seguinte.","opts":["vi","via","vejo"],"a":0,"why":"Ver el resultado fue el momento puntual que desencadenó la decisión."},
+    {"t":"fix","q":"Eu puse gelo no ombro dele e mandei para casa com tipoia.","a":["Pus gelo no ombro dele e mandei para casa com tipoia.","Coloquei gelo no ombro dele e mandei para casa com tipoia."],"why":"\"Puse\" es español puro y el portugués solo acepta pus o el más coloquial coloquei."},
+    {"t":"listen","q":"Tive que fazer a cirurgia sozinho porque o chefe estava no congresso.","a":["Tive que fazer a cirurgia sozinho porque o chefe estava no congresso."],"why":"Perfeito para tu obligación de ese día e imperfeito para dónde estaba el jefe."}
+  ],
+  "vocab": [
+    ["o dreno", "el drenaje"],
+    ["o parafuso", "el tornillo"],
+    ["o curativo", "el apósito, la cura"],
+    ["o pré-operatório", "el preoperatorio"],
+    ["a fratura cominutiva", "la fractura conminuta"],
+    ["botar", "poner, en habla informal"]
+  ],
+  "mission": "Mándale al residente un audio de WhatsApp resumiendo tu jueves usando fui, tive, fiz, pus y vi una vez cada uno. Escúchalo antes de enviarlo y cuenta cuántos te salieron sin pensar."
+},
+{
+  "d": 11,
+  "w": 2,
+  "title": "Irregulares II y el \"tinha feito\"",
+  "rule": {
+    "h": "Vim, trouxe, disse, pude, soube, y lo anterior con tinha + participio",
+    "body": "Trouxe se escribe con ou y con x, pôde lleva circunflejo, y soube significa enterarse en un momento concreto, mientras que sabia es lo que ya sabías de antes. Para lo que ya estaba hecho antes de otro hecho pasado usa tinha + participio: \"quando cheguei, o residente já tinha reduzido\". El \"havia reduzido\" existe, pero suena a texto escrito.",
+    "pairs": [
+      ["A residente truxe o exame na reunião.", "A residente trouxe o exame na reunião."],
+      ["Eu não supe do cancelamento a tempo.", "Não soube do cancelamento a tempo."],
+      ["Quando cheguei, o residente já fez o curativo.", "Quando cheguei, o residente já tinha feito o curativo."]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Quando eu cheguei na emergência, o residente já ___ o ombro.","opts":["reduziu","tinha reduzido","reduzia"],"a":1,"why":"Lo que ocurrió antes de otro hecho pasado se marca con tinha más participio."},
+    {"t":"fix","q":"A residente truxe as radiografias para a reunião de quinta.","a":["A residente trouxe as radiografias para a reunião de quinta."],"why":"El perfeito de trazer se escribe con ou y con x, igual que trouxeram."},
+    {"t":"tr","q":"Le dije a la familia que ya habíamos hablado con anestesia.","a":["Falei para a família que a gente já tinha falado com a anestesia.","Disse para a família que já tínhamos falado com a anestesia."],"why":"Disse y falei valen los dos, y la conversación previa exige el pasado anterior."},
+    {"t":"mc","q":"Só ___ do resultado da biópsia hoje de manhã, quando abri o sistema.","opts":["soube","sabi","sabia"],"a":0,"why":"En perfeito, saber significa enterarse en un instante concreto."},
+    {"t":"listen","q":"Quando eu vim para Porto Alegre, nunca tinha visto uma prótese reversa de perto.","a":["Quando eu vim para Porto Alegre, nunca tinha visto uma prótese reversa de perto.","Quando vim para Porto Alegre, nunca tinha visto uma prótese reversa de perto."],"why":"Lo que no habías vivido hasta aquel momento pasado pide tinha más participio."},
+    {"t":"fix","q":"Eu vim para o Brasil faz dois anos e ainda eu não me acostumo com o frio.","a":["Vim para o Brasil faz dois anos e ainda não me acostumei com o frio.","Eu vim para o Brasil faz dois anos e ainda não me acostumei com o frio."],"why":"\"Ainda não\" va pegado al verbo y pide perfeito porque el proceso empezó y sigue sin cerrarse."},
+    {"t":"tr","q":"Cuando entré al quirófano, la instrumentista ya había abierto la caja.","a":["Quando entrei no centro cirúrgico, a instrumentadora já tinha aberto a caixa.","Quando entrei na sala, a instrumentadora já tinha aberto a caixa."],"why":"La caja se abrió antes de tu entrada, así que el orden temporal se marca con tinha."},
+    {"t":"mc","q":"O paciente contou que ___ o ombro jogando futebol na adolescência.","opts":["luxou","tinha luxado","luxa"],"a":1,"why":"El episodio es anterior al momento en que él lo contó."},
+    {"t":"fix","q":"Ele me falou que não podeu vir na consulta porque estava trabalhando.","a":["Ele me falou que não pôde vir na consulta porque estava trabalhando.","Ele me disse que não pôde vir na consulta porque estava trabalhando."],"why":"Poder es irregular en perfeito y su tercera persona lleva circunflejo."},
+    {"t":"listen","q":"O residente disse que já tinha pedido a tomografia, mas o pedido não estava no sistema.","a":["O residente disse que já tinha pedido a tomografia, mas o pedido não estava no sistema."],"why":"Frase típica del pase, con disse en perfeito y la petición previa en tinha más participio."}
+  ],
+  "vocab": [
+    ["trouxe", "trajo, traje, del verbo trazer"],
+    ["a instrumentadora", "la instrumentista"],
+    ["ficar sabendo", "enterarse"],
+    ["o pedido de exame", "la solicitud de la prueba"],
+    ["já tinha feito", "ya había hecho"],
+    ["reduzir a luxação", "reducir la luxación"]
+  ],
+  "mission": "En la reunión de casos del jueves suelta una frase con \"já tinha\" para decir qué estaba hecho antes de que tú llegaras. Y usa \"só soube\" o \"só fiquei sabendo\" al contar cuándo te enteraste de algo."
+},
+{
+  "d": 12,
+  "w": 2,
+  "title": "Revisão: el caso de principio a fin",
+  "rule": {
+    "h": "Fondo en imperfeito, lo previo con tinha, y los hechos en perfeito",
+    "body": "Hoy las frases son de reunión de casos: largas y con los tres tiempos mezclados. Orden natural del relato: quién era y cómo estaba, qué ya venía de antes, qué pasó y qué hiciste. Léelas en voz alta antes de responder para oír dónde cambia el tiempo verbal.",
+    "pairs": [
+      ["O paciente cai da moto na sexta, chegava na emergência e eu opero no sábado.", "O paciente caiu da moto na sexta, chegou na emergência e operei no sábado."],
+      ["Ele tem dor faz dois anos e nunca fez fisioterapia, então eu indico cirurgia.", "Ele tinha dor fazia dois anos e nunca tinha feito fisioterapia, então indiquei cirurgia."],
+      ["Quando eu cheguei, o residente já reduziu a luxação e eu ponhei a tipoia.", "Quando cheguei, o residente já tinha reduzido a luxação e eu pus a tipoia."]
+    ]
+  },
+  "ex": [
+    {"t":"fix","q":"Ontem eu atendo um paciente de 54 anos que tem dor no ombro direito faz oito meses e nunca fez fisioterapia.","a":["Ontem atendi um paciente de 54 anos que tinha dor no ombro direito fazia oito meses e nunca tinha feito fisioterapia.","Ontem atendi um paciente de 54 anos que tinha dor no ombro direito havia oito meses e nunca tinha feito fisioterapia."],"why":"Perfeito para lo que tú hiciste, imperfeito para el cuadro que ya venía y tinha para lo que faltaba de antes."},
+    {"t":"tr","q":"El paciente se cayó de la moto el viernes, llegó a urgencias con el hombro luxado y el residente ya lo había reducido cuando llegué.","a":["O paciente caiu da moto na sexta, chegou na emergência com o ombro luxado e o residente já tinha reduzido quando cheguei.","O paciente caiu da moto na sexta, deu entrada na emergência com o ombro luxado e o residente já tinha reduzido quando eu cheguei."],"why":"Tres hechos en perfeito y uno anterior a todos ellos marcado con tinha."},
+    {"t":"mc","q":"Na reunião de quinta o residente apresentou o caso, mas ninguém ___ que a paciente já tinha feito duas infiltrações.","opts":["sabia","soube","sabe"],"a":0,"why":"Es información de fondo que faltaba en la sala, no un enterarse puntual."},
+    {"t":"listen","q":"Quando cheguei no plantão, o paciente já tinha dado entrada, estava com muita dor e ninguém tinha pedido o raio-x.","a":["Quando cheguei no plantão, o paciente já tinha dado entrada, estava com muita dor e ninguém tinha pedido o raio-x."],"why":"Los tres tiempos en una sola frase, que es como se cuenta de verdad una guardia."},
+    {"t":"fix","q":"Enquanto eu operei a fratura, o anestesista me falava que a pressão caiu e eu tuve que parar.","a":["Enquanto eu operava a fratura, o anestesista me falou que a pressão tinha caído e tive que parar.","Enquanto operava a fratura, o anestesista me falou que a pressão tinha caído e tive que parar."],"why":"Fondo en imperfeito, aviso puntual en perfeito y la caída de la tensión ya era anterior al aviso."},
+    {"t":"tr","q":"Le expliqué a la familia que había hecho todo lo que podía, pero que el tendón ya estaba retraído.","a":["Expliquei para a família que tinha feito tudo o que podia, mas que o tendão já estava retraído.","Expliquei para a família que eu tinha feito tudo o que dava, mas que o tendão já estava retraído."],"why":"\"Tinha feito\" ordena lo anterior y \"podia\" describe tu margen en aquel momento."},
+    {"t":"mc","q":"¿Cuál relato es el correcto?","opts":["Ontem eu opero um manguito que já estava rompido fazia dois anos.","Ontem operei um manguito que já estava rompido fazia dois anos.","Ontem operei um manguito que já esteve rompido fazia dois anos."],"a":1,"why":"La cirugía es un acto puntual y la rotura era un estado que venía durando."},
+    {"t":"listen","q":"Ela contou que tinha caído da escada em casa, mas que só procurou o hospital dois dias depois.","a":["Ela contou que tinha caído da escada em casa, mas que só procurou o hospital dois dias depois."],"why":"La caída es anterior al relato y la visita al hospital es un hecho cerrado más."},
+    {"t":"fix","q":"Eu vim de Quito faz dois anos, mas quando eu cheguei na Santa Casa eu nunca via uma prótese reversa.","a":["Vim de Quito faz dois anos, mas quando cheguei na Santa Casa nunca tinha visto uma prótese reversa.","Eu vim de Quito faz dois anos, mas quando cheguei na Santa Casa nunca tinha visto uma prótese reversa."],"why":"Lo que no habías vivido antes de otro pasado exige mais-que-perfeito con tinha."},
+    {"t":"tr","q":"El jueves presenté el caso, dije que había indicado la cirugía y nadie discrepó de la conducta.","a":["Na quinta apresentei o caso, disse que tinha indicado a cirurgia e ninguém discordou da conduta.","Na quinta apresentei o caso, falei que tinha indicado a cirurgia e ninguém discordou da conduta."],"why":"\"Discordar\" pide de y la indicación ya estaba decidida antes de esa reunión."}
+  ],
+  "vocab": [
+    ["a queda da moto", "la caída de la moto"],
+    ["o tendão rompido", "el tendón roto"],
+    ["a pressão caiu", "bajó la tensión"],
+    ["discordar de", "discrepar de"],
+    ["procurar o hospital", "acudir al hospital"],
+    ["desde então", "desde entonces"]
+  ],
+  "mission": "Graba 90 segundos contando un caso completo: cómo estaba el paciente antes, qué ya se había hecho, qué pasó y qué hiciste tú. Escúchate y marca cada verbo como perfeito, imperfeito o tinha más participio."
+}
+]
+}

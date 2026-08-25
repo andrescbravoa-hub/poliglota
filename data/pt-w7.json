@@ -1,0 +1,217 @@
+{
+"course": "pt",
+"w": 7,
+"title": "Hipóteses, condicionais e discussão de casos",
+"days": [
+{
+  "d": 37,
+  "w": 7,
+  "title": "Se for, quando tiver: futuro do subjuntivo automático",
+  "rule": {
+    "h": "Después de se, quando, enquanto y assim que hablando de futuro, el portugués exige futuro do subjuntivo",
+    "body": "En español dices \"si tengo tiempo\" con presente; en portugués eso es \"se eu tiver tempo\". La forma sale del pretérito de eles: fizeram → fizer, tiveram → tiver, vieram → vier, quiseram → quiser, puderam → puder. No lo razones en la reunión de quinta: entrénalo hasta que salga solo.",
+    "pairs": [
+      ["se a ressonância mostra lesão total, a gente opera", "se a ressonância mostrar lesão total, a gente opera"],
+      ["quando ele chega no retorno, eu peço uma radiografia nova", "quando ele chegar no retorno, eu peço uma radiografia nova"],
+      ["assim que eu tenho o resultado, te aviso", "assim que eu tiver o resultado, te aviso"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Se a ressonância ___ lesão total do supraespinhal, a gente indica reparo artroscópico.","opts":["mostra","mostrar","mostre"],"a":1,"why":"Tras \"se\" con valor de futuro el portugués usa futuro do subjuntivo donde el español deja el presente."},
+    {"t":"fix","q":"Quando o paciente vem no retorno de seis semanas, eu peço uma radiografia nova.","a":["Quando o paciente vier no retorno de seis semanas, eu peço uma radiografia nova.","Quando o paciente vier no retorno de seis semanas, peço uma radiografia nova."],"why":"\"Quando\" apuntando al futuro pide vier y nunca el presente vem."},
+    {"t":"tr","q":"Si puedo terminar antes de mediodía, paso por la sesión de casos.","a":["Se eu puder terminar antes do meio-dia, passo na reunião de casos.","Se puder terminar antes do meio-dia, passo na reunião de casos."],"why":"El condicional real de futuro se arma con puder, no con posso."},
+    {"t":"listen","q":"Assim que o anestesista liberar, a gente começa a cirurgia.","a":["Assim que o anestesista liberar, a gente começa a cirurgia."],"why":"\"Assim que\" es \"en cuanto\" y arrastra siempre futuro do subjuntivo."},
+    {"t":"mc","q":"Enquanto ele não ___ força no deltoide, não libero carga no membro.","opts":["tem","tiver","tenha"],"a":1,"why":"\"Enquanto\" con proyección futura toma tiver y no el presente do subjuntivo tenha."},
+    {"t":"fix","q":"Se eu tenho tempo depois do plantão, eu escrevo a evolução dos dois pós-operatórios.","a":["Se eu tiver tempo depois do plantão, escrevo a evolução dos dois pós-operatórios.","Se eu tiver tempo depois do plantão, eu escrevo a evolução dos dois pós-operatórios."],"why":"Es el calco directo de \"si tengo tiempo\", que en portugués obliga a tiver."},
+    {"t":"tr","q":"Cuando quieras discutir el caso, me avisas.","a":["Quando você quiser discutir o caso, me avisa.","Quando quiser discutir o caso, me avisa."],"why":"\"Querer\" hace quiser en futuro do subjuntivo y la respuesta va en presente."},
+    {"t":"listen","q":"Se o residente fizer a apresentação, eu comento os exames de imagem no final.","a":["Se o residente fizer a apresentação, eu comento os exames de imagem no final.","Se o residente fizer a apresentação, comento os exames de imagem no final."],"why":"Fizer viene de fizeram y es la forma que te va a salir cada jueves."},
+    {"t":"mc","q":"Se ___ dúvida sobre a indicação, levo o caso para a reunião de quinta.","opts":["houver","haver","há"],"a":0,"why":"Haver hace houver y es el futuro do subjuntivo más frecuente en discusión clínica."},
+    {"t":"fix","q":"Assim que ele vem de Caxias, eu marco a cirurgia para a semana seguinte.","a":["Assim que ele vier de Caxias, eu marco a cirurgia para a semana seguinte.","Assim que ele vier de Caxias, marco a cirurgia para a semana seguinte."],"why":"El futuro do subjuntivo de vir es vier, mientras que la forma vir corresponde al verbo ver."}
+  ],
+  "vocab": [
+    ["assim que", "en cuanto"],
+    ["enquanto", "mientras"],
+    ["o retorno", "la consulta de control"],
+    ["liberar carga", "permitir el apoyo o la carga"],
+    ["a conduta", "la actitud terapéutica"],
+    ["se for necessário", "si hace falta"]
+  ],
+  "mission": "En el ambulatorio de hoy planifica en voz alta con el residente tres conductas seguidas: \"se a ressonância mostrar...\", \"se ele não melhorar...\", \"assim que o resultado chegar...\". Cuenta cuántas veces se te escapa el presente."
+},
+{
+  "d": 38,
+  "w": 7,
+  "title": "Se fosse meu paciente, eu operaria",
+  "rule": {
+    "h": "La hipótesis irreal se arma con se + imperfeito do subjuntivo y la consecuencia en condicional",
+    "body": "Es la frase que más vas a decir opinando sobre el caso de otro: \"se fosse meu paciente, eu operaria\". Nunca metas condicional detrás de \"se\": no existe \"se eu poderia\", es \"se eu pudesse\". Para lo que ya no tiene remedio, sube un piso: \"se tivesse chegado antes, teria dado certo\".",
+    "pairs": [
+      ["se eu poderia escolher, eu faria uma reversa", "se eu pudesse escolher, eu faria uma reversa"],
+      ["se ele huvesse chegado antes, o resultado seria outro", "se ele tivesse chegado antes, o resultado seria outro"],
+      ["se eu era você, tentava fisioterapia primeiro", "se eu fosse você, tentaria fisioterapia primeiro"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Se ___ meu paciente, eu tentaria três meses de fisioterapia antes de indicar cirurgia.","opts":["fosse","seria","era"],"a":0,"why":"Detrás de \"se\" hipotético va imperfeito do subjuntivo y el condicional se guarda para la consecuencia."},
+    {"t":"tr","q":"Si fuera mi paciente, yo operaría esta semana.","a":["Se fosse meu paciente, eu operaria essa semana.","Se fosse meu paciente, eu operaria nesta semana."],"why":"Es la fórmula estándar para opinar sobre un caso ajeno sin invadir al colega."},
+    {"t":"fix","q":"Se eu poderia escolher, eu faria uma reversa nesse caso de artropatia.","a":["Se eu pudesse escolher, eu faria uma reversa nesse caso de artropatia.","Se eu pudesse escolher, faria uma reversa nesse caso de artropatia."],"why":"El condicional nunca entra en la prótasis: la hipótesis va en pudesse."},
+    {"t":"listen","q":"No lugar dele, eu pediria uma tomografia antes de decidir a via de acesso.","a":["No lugar dele, eu pediria uma tomografia antes de decidir a via de acesso.","No lugar dele, pediria uma tomografia antes de decidir a via de acesso."],"why":"\"No lugar dele\" evita el \"se\" y suaviza mucho la discrepancia en la reunión."},
+    {"t":"mc","q":"Se o paciente ___ vinte anos a menos, a indicação seria reparo e não prótese.","opts":["tivesse","teria","tinha"],"a":0,"why":"La condición irreal exige tivesse aunque el español permita el imperfecto tenía."},
+    {"t":"fix","q":"Se ele huvesse chegado nas primeiras horas, a gente teria tentado a redução fechada.","a":["Se ele tivesse chegado nas primeiras horas, a gente teria tentado a redução fechada.","Se ele tivesse chegado nas primeiras horas, teríamos tentado a redução fechada."],"why":"Ese \"huvesse\" no existe en portugués y aquí el auxiliar natural es ter."},
+    {"t":"tr","q":"Yo diría que en ese caso valdría la pena esperar el resultado.","a":["Eu diria que nesse caso valeria a pena esperar o resultado.","Diria que nesse caso valeria a pena esperar o resultado."],"why":"El condicional solo sirve para bajar el tono de la opinión sin necesidad de \"se\"."},
+    {"t":"mc","q":"Se a gente ___ esse caso para a reunião, alguém traria uma referência da literatura.","opts":["levasse","levaria","levava"],"a":0,"why":"Otra vez la prótasis en subjuntivo y la consecuencia en condicional."},
+    {"t":"listen","q":"Se eu tivesse visto a radiografia antes, teria pedido a tomografia no mesmo dia.","a":["Se eu tivesse visto a radiografia antes, teria pedido a tomografia no mesmo dia."],"why":"Para el pasado ya cerrado se usa tivesse visto más teria pedido."},
+    {"t":"tr","q":"Si no fuera por la infección, el resultado habría sido excelente.","a":["Se não fosse pela infecção, o resultado teria sido excelente.","Se não fosse a infecção, o resultado teria sido excelente."],"why":"\"Se não fosse\" es el bloque fijo para señalar la única causa del mal desenlace."}
+  ],
+  "vocab": [
+    ["valeria a pena", "valdría la pena"],
+    ["no lugar dele", "en su lugar"],
+    ["a via de acesso", "la vía de abordaje"],
+    ["a redução fechada", "la reducción cerrada"],
+    ["a artroplastia reversa", "la prótesis invertida"],
+    ["o tratamento conservador", "el tratamiento conservador"]
+  ],
+  "mission": "Hoy, sobre un caso que no sea tuyo, di en voz alta \"se fosse meu paciente, eu faria...\" y añade el motivo en la misma frase. Grábate y comprueba que no dijiste \"se eu poderia\" ni \"se eu era\"."
+},
+{
+  "d": 39,
+  "w": 7,
+  "title": "Duda y opinión: não acho que seja",
+  "rule": {
+    "h": "Opinión afirmativa con indicativo, pero duda, negación y talvez piden presente do subjuntivo",
+    "body": "\"Acho que é tendinite\" va en indicativo, pero en cuanto niegas o dudas cambia todo: \"não acho que seja\", \"duvido que seja\", \"é possível que tenha\", \"pode ser que precise\". Ojo con talvez: en portugués arrastra subjuntivo siempre, aunque en español digas \"quizá necesita\".",
+    "pairs": [
+      ["não acho que é uma lesão do manguito", "não acho que seja uma lesão do manguito"],
+      ["talvez ele precisa de uma infiltração", "talvez ele precise de uma infiltração"],
+      ["é possível que ele tem uma lesão do labrum", "é possível que ele tenha uma lesão do labrum"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Não acho que ___ uma lesão do manguito; a dor é mais compatível com o bíceps.","opts":["é","seja","será"],"a":1,"why":"Al negar la opinión el portugués obliga al subjuntivo aunque el español admita el indicativo."},
+    {"t":"fix","q":"Talvez ele precisa de uma infiltração antes de a gente pensar em cirurgia.","a":["Talvez ele precise de uma infiltração antes de a gente pensar em cirurgia.","Talvez ele precise de uma infiltração antes de pensarmos em cirurgia."],"why":"\"Talvez\" delante del verbo exige subjuntivo sin excepción."},
+    {"t":"tr","q":"Es posible que tenga una lesión SLAP asociada.","a":["É possível que ele tenha uma lesão SLAP associada.","Pode ser que ele tenha uma lesão SLAP associada."],"why":"Las expresiones de posibilidad abren siempre subordinada en subjuntivo."},
+    {"t":"listen","q":"Duvido que essa dor seja só tendinite; o exame aponta instabilidade.","a":["Duvido que essa dor seja só tendinite; o exame aponta instabilidade."],"why":"\"Duvido que\" es la forma elegante de decir que no te convence la hipótesis del colega."},
+    {"t":"mc","q":"Acho que ___ tendinite calcária, mas ainda não tenho certeza.","opts":["seja","é","fosse"],"a":1,"why":"En afirmativa \"acho que\" mantiene indicativo y solo la negación cambia el modo."},
+    {"t":"fix","q":"Espero que a paciente melhora com a fisioterapia até o retorno de quatro semanas.","a":["Espero que a paciente melhore com a fisioterapia até o retorno de quatro semanas.","Espero que ela melhore com a fisioterapia até o retorno de quatro semanas."],"why":"Los verbos de deseo abren subjuntivo igual que en español, pero aquí lo pierdes por velocidad."},
+    {"t":"tr","q":"Puede ser que tengamos que cambiar la conducta después de la tomografía.","a":["Pode ser que a gente tenha que mudar a conduta depois da tomografia.","Pode ser que tenhamos que mudar a conduta depois da tomografia."],"why":"Con \"a gente\" el verbo va en tercera persona y sigue en subjuntivo."},
+    {"t":"mc","q":"É provável que o resultado ___ mais da qualidade do osso do que da técnica.","opts":["depende","dependa","dependia"],"a":1,"why":"\"É provável que\" es expresión de probabilidad y no admite indicativo."},
+    {"t":"listen","q":"Não acredito que esse paciente tenha condições clínicas para uma cirurgia tão longa.","a":["Não acredito que esse paciente tenha condições clínicas para uma cirurgia tão longa."],"why":"Es la fórmula para vetar una indicación por riesgo sin sonar agresivo."},
+    {"t":"fix","q":"Não é que eu discordo do colega, é que ainda não vejo indicação cirúrgica.","a":["Não é que eu discorde do colega, é que ainda não vejo indicação cirúrgica.","Não é que eu discorde dele, é que ainda não vejo indicação cirúrgica."],"why":"\"Não é que\" niega la propia afirmación y por eso arrastra subjuntivo."}
+  ],
+  "vocab": [
+    ["talvez", "quizá"],
+    ["pode ser que", "puede que"],
+    ["duvido que", "dudo que"],
+    ["ter certeza", "estar seguro"],
+    ["a tendinite calcária", "la tendinitis calcificante"],
+    ["as condições clínicas", "el estado general para operar"]
+  ],
+  "mission": "Ante el primer caso dudoso de hoy, di en voz alta tres frases seguidas: \"não acho que seja...\", \"pode ser que...\", \"talvez ele precise de...\". Si te sale \"não acho que é\", repite la frase entera corregida."
+},
+{
+  "d": 40,
+  "w": 7,
+  "title": "Discrepar sin pelearse en la reunión",
+  "rule": {
+    "h": "Concordar pide com, discordar pide de, y la cortesía se hace matizando, no cediendo",
+    "body": "\"Concordo com o colega\", \"discordo da indicação\": las preposiciones son fijas y el español te empuja a cambiarlas. Para discrepar sin herir, tienes tres bloques listos: \"concordo em parte, mas...\", \"eu vejo de outro jeito porque...\" y \"só uma ponderação: ...\". Decir \"você está errado\" en la reunión de quinta te cierra puertas.",
+    "pairs": [
+      ["eu estou de acordo com o colega", "eu concordo com o colega"],
+      ["discordo com a indicação cirúrgica", "discordo da indicação cirúrgica"],
+      ["com todo respeito, você está errado", "com todo respeito, eu vejo de outro jeito"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"___ com o colega na hipótese, mas não na indicação cirúrgica.","opts":["Estou de acordo","Concordo","Sou de acordo"],"a":1,"why":"El brasileño resuelve el acuerdo con un solo verbo y la perífrasis suena traducida."},
+    {"t":"fix","q":"Eu discordo com a indicação de reversa nesse paciente de cinquenta anos.","a":["Eu discordo da indicação de reversa nesse paciente de cinquenta anos.","Discordo da indicação de reversa nesse paciente de cinquenta anos."],"why":"Discordar rige de y solo concordar lleva com."},
+    {"t":"tr","q":"Estoy de acuerdo en parte, pero pediría una tomografía antes.","a":["Concordo em parte, mas pediria uma tomografia antes.","Concordo em parte, porém pediria uma tomografia antes."],"why":"\"Concordo em parte\" es el abridor más seguro para discrepar después."},
+    {"t":"listen","q":"Faz sentido o que tu falou, porém a idade dele muda bastante a indicação.","a":["Faz sentido o que tu falou, porém a idade dele muda bastante a indicação.","Faz sentido o que tu falou, mas a idade dele muda bastante a indicação."],"why":"Validar antes de objetar es lo que separa la crítica de la agresión."},
+    {"t":"mc","q":"Não sei se ___ do colega; a lesão me parece mais aguda do que crônica.","opts":["concordo","concordo com","discordo"],"a":2,"why":"El \"do\" que sigue ya contrae la preposición de, que solo pide discordar."},
+    {"t":"fix","q":"Concordo contigo em que a fratura é instável, mas eu tentaria fixação.","a":["Concordo contigo que a fratura é instável, mas eu tentaria fixação.","Concordo com você que a fratura é instável, mas eu tentaria fixação."],"why":"El \"en que\" del español desaparece cuando concordar ya lleva su complemento con persona."},
+    {"t":"tr","q":"Con todo respeto, veo el caso de otra manera.","a":["Com todo respeito, eu vejo o caso de outro jeito.","Com todo o respeito, vejo o caso de outra maneira."],"why":"\"De outro jeito\" es el giro hablado que usan de verdad en Porto Alegre."},
+    {"t":"mc","q":"___ que o paciente é diabético e ainda fuma meio maço por dia.","opts":["Vale lembrar","Vale a lembrança","Vale para lembrar"],"a":0,"why":"\"Vale lembrar\" introduce un dato incómodo sin acusar a nadie de haberlo olvidado."},
+    {"t":"listen","q":"Concordo com a hipótese, mas eu ficaria mais tranquilo com uma tomografia antes.","a":["Concordo com a hipótese, mas eu ficaria mais tranquilo com uma tomografia antes.","Concordo com a hipótese, mas ficaria mais tranquilo com uma tomografia antes."],"why":"El condicional convierte una exigencia en una preferencia personal."},
+    {"t":"fix","q":"Você está errado, essa fratura não tem indicação de cirurgia.","a":["Eu vejo diferente, não acho que essa fratura tenha indicação de cirurgia.","Eu vejo de outro jeito, não acho que essa fratura tenha indicação de cirurgia."],"why":"En la reunión se discute la conducta y no la persona, y por eso entra el subjuntivo de la duda."}
+  ],
+  "vocab": [
+    ["concordar com", "estar de acuerdo con"],
+    ["discordar de", "no estar de acuerdo con"],
+    ["a ponderação", "la matización"],
+    ["ficar mais tranquilo", "quedarse más tranquilo"],
+    ["de outro jeito", "de otra manera"],
+    ["faz sentido", "tiene sentido"]
+  ],
+  "mission": "En la próxima discusión discrepa de alguien sin decir que se equivoca: usa \"concordo em parte, mas...\" o \"eu vejo de outro jeito porque...\". Anota en el móvil la fórmula exacta que te salió."
+},
+{
+  "d": 41,
+  "w": 7,
+  "title": "Presentar el caso con conectores",
+  "rule": {
+    "h": "Los conectores son la columna del caso: portanto concluye, no entanto contrasta, ou seja reformula",
+    "body": "Un caso bien presentado se sostiene en cuatro piezas: além disso para sumar, portanto para concluir, no entanto o entretanto para contrastar y ou seja para reformular. Cuidado con los calcos: \"sem embargo\" no existe en portugués y \"ou seja\" nunca va seguido de \"que\". Empieza siempre con \"trata-se de\" y el conector marcará el resto.",
+    "pairs": [
+      ["sem embargo, a dor não melhorou com fisioterapia", "no entanto, a dor não melhorou com fisioterapia"],
+      ["ou seja que ele não fez fisioterapia nenhuma", "ou seja, ele não fez fisioterapia nenhuma"],
+      ["além de isso, ele é diabético", "além disso, ele é diabético"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"A radiografia não mostrou fratura; ___, a dor persiste há seis semanas.","opts":["no entanto","sem embargo","embora"],"a":0,"why":"\"Sem embargo\" es español disfrazado y el contraste real se marca con no entanto."},
+    {"t":"fix","q":"Ele tem dor noturna e fraqueza para elevação, ou seja que é uma lesão completa.","a":["Ele tem dor noturna e fraqueza para elevação, ou seja, é uma lesão completa.","Ele tem dor noturna e fraqueza para elevação, ou seja, trata-se de uma lesão completa."],"why":"\"Ou seja\" va entre comas y jamás lleva \"que\" detrás."},
+    {"t":"tr","q":"Además, el paciente es diabético; por lo tanto, el riesgo de infección es mayor.","a":["Além disso, o paciente é diabético; portanto, o risco de infecção é maior.","Além disso, o paciente é diabético; logo, o risco de infecção é maior."],"why":"\"Além de isso\" no se contrae bien y la forma fija es além disso."},
+    {"t":"listen","q":"Trata-se de um paciente de sessenta anos com dor no ombro direito há oito meses.","a":["Trata-se de um paciente de sessenta anos com dor no ombro direito há oito meses."],"why":"\"Trata-se de\" es la apertura estándar de cualquier caso en la Santa Casa."},
+    {"t":"mc","q":"Ele não melhorou com fisioterapia nem com infiltração; ___, indicamos a cirurgia.","opts":["ou seja","portanto","no entanto"],"a":1,"why":"Aquí hay una conclusión a partir de los datos anteriores y no una reformulación."},
+    {"t":"fix","q":"Sem embargo, o paciente não quis operar naquele momento.","a":["No entanto, o paciente não quis operar naquele momento.","Entretanto, o paciente não quis operar naquele momento."],"why":"Es el falso amigo más delator del hispanohablante presentando casos."},
+    {"t":"tr","q":"Por otro lado, la movilidad pasiva estaba conservada.","a":["Por outro lado, a mobilidade passiva estava preservada.","Por outro lado, a amplitude passiva estava preservada."],"why":"\"Preservada\" es la palabra que se usa en el examen físico brasileño."},
+    {"t":"mc","q":"A fratura consolidou; ___, o paciente ainda tem rigidez importante.","opts":["entretanto","portanto","além disso"],"a":0,"why":"Consolidar y seguir rígido es una oposición, así que toca conector de contraste."},
+    {"t":"listen","q":"Além disso, ele é tabagista, o que aumenta o risco de falha do reparo.","a":["Além disso, ele é tabagista, o que aumenta o risco de falha do reparo."],"why":"\"O que\" retoma toda la frase anterior y evita repetir el dato."},
+    {"t":"tr","q":"Resumiendo: hombro doloroso, Jobe positivo y resonancia con rotura completa; por lo tanto, indico reparo artroscópico.","a":["Resumindo: ombro doloroso, Jobe positivo e ressonância com ruptura completa; portanto, indico reparo artroscópico.","Resumindo: ombro doloroso, Jobe positivo e ressonância com ruptura completa; sendo assim, indico reparo artroscópico."],"why":"El cierre del caso siempre encadena resumen más conector de conclusión."}
+  ],
+  "vocab": [
+    ["no entanto", "sin embargo"],
+    ["portanto", "por lo tanto"],
+    ["ou seja", "es decir"],
+    ["além disso", "además"],
+    ["por outro lado", "por otro lado"],
+    ["trata-se de", "se trata de"]
+  ],
+  "mission": "Presenta hoy un caso real en noventa segundos usando obligatoriamente portanto, no entanto, ou seja y além disso, uno por frase. Grábalo y escúchalo para ver si algún conector quedó forzado."
+},
+{
+  "d": 42,
+  "w": 7,
+  "title": "Revisão: discutir un caso entero bajo presión",
+  "rule": {
+    "h": "Todo junto: futuro do subjuntivo para el plan, imperfeito para la hipótesis, subjuntivo para la duda y conectores para el hilo",
+    "body": "Hoy las frases son largas porque en la reunión de quinta nadie habla en frases cortas. La interferencia vuelve cuando encadenas: se + presente, discordar com, sem embargo y não acho que é. Lee cada frase en voz alta antes de responder para oír dónde se te rompe el ritmo.",
+    "pairs": [
+      ["se seria meu paciente, eu operava na semana que vem", "se fosse meu paciente, eu operaria na semana que vem"],
+      ["quando o resultado chega eu te aviso, sem embargo já adianto a conduta", "quando o resultado chegar eu te aviso, no entanto já adianto a conduta"],
+      ["não acho que é indicação, ou seja que eu discordo com o colega", "não acho que seja indicação, ou seja, discordo do colega"]
+    ]
+  },
+  "ex": [
+    {"t":"fix","q":"Se eu tenho o resultado da tomografia antes da reunião, eu apresento o caso, mas se não tenho, eu peço para adiar.","a":["Se eu tiver o resultado da tomografia antes da reunião, apresento o caso, mas se não tiver, peço para adiar.","Se eu tiver o resultado da tomografia antes da reunião, eu apresento o caso, mas se não tiver, eu peço para adiar."],"why":"Las dos condiciones apuntan al futuro y las dos exigen tiver."},
+    {"t":"tr","q":"Si fuera mi paciente, yo esperaría la tomografía; sin embargo, entiendo que el colega quiera operar esta semana.","a":["Se fosse meu paciente, eu esperaria a tomografia; no entanto, entendo que o colega queira operar essa semana.","Se fosse meu paciente, eu esperaria a tomografia; entretanto, entendo que o colega queira operar essa semana."],"why":"Tres capas seguidas: hipótesis irreal, contraste sin \"sem embargo\" y subjuntivo tras entender."},
+    {"t":"mc","q":"Não acho que ___ indicação de reversa agora; por outro lado, se ele ___ piora funcional, revejo a conduta.","opts":["seja / tiver","é / tem","seja / tem"],"a":0,"why":"La negación de opinión pide subjuntivo y la condición futura pide tiver, cada una con su modo."},
+    {"t":"listen","q":"Concordo com a hipótese do colega, entretanto eu pediria uma tomografia antes de marcar a cirurgia.","a":["Concordo com a hipótese do colega, entretanto eu pediria uma tomografia antes de marcar a cirurgia.","Concordo com a hipótese do colega, entretanto pediria uma tomografia antes de marcar a cirurgia."],"why":"Es el molde completo para discrepar en parte sin bloquear la discusión."},
+    {"t":"fix","q":"Eu discordo com o residente: se o paciente huvesse feito fisioterapia, talvez ele não precisava de cirurgia.","a":["Eu discordo do residente: se o paciente tivesse feito fisioterapia, talvez ele não precisasse de cirurgia.","Discordo do residente: se o paciente tivesse feito fisioterapia, talvez ele não precisasse de cirurgia."],"why":"Tres errores encadenados: la regência de discordar, el inexistente huvesse y el talvez sin subjuntivo."},
+    {"t":"tr","q":"Cuando pueda hablar con la familia, les explico que es posible que necesite una segunda cirugía.","a":["Quando eu puder falar com a família, explico que é possível que ele precise de uma segunda cirurgia.","Quando puder falar com a família, explico que é possível que ele precise de uma segunda cirurgia."],"why":"Puder abre el futuro real y precise cierra la posibilidad, dos modos en una sola frase."},
+    {"t":"mc","q":"Vale lembrar que ele é diabético; ___, o risco de infecção é maior e ___ mais prudente esperar.","opts":["portanto / seria","ou seja / era","no entanto / seria"],"a":0,"why":"Es una conclusión encadenada y la prudencia se sugiere en condicional."},
+    {"t":"listen","q":"Se o exame mostrar retração maior do que a esperada, talvez a gente tenha que converter para reversa.","a":["Se o exame mostrar retração maior do que a esperada, talvez a gente tenha que converter para reversa."],"why":"Futuro do subjuntivo en la condición y presente do subjuntivo después de talvez."},
+    {"t":"fix","q":"Assim que o anestesista vem, a gente começa; sem embargo, se ele não pode hoje, eu remarco.","a":["Assim que o anestesista vier, a gente começa; no entanto, se ele não puder hoje, eu remarco.","Assim que o anestesista vier, a gente começa; entretanto, se ele não puder hoje, remarco."],"why":"Vier y puder son los dos futuros do subjuntivo que más se caen bajo presión."},
+    {"t":"tr","q":"Resumiendo: no creo que sea una lesión aguda; por lo tanto, si mejora con fisioterapia, mantengo el tratamiento conservador.","a":["Resumindo: não acho que seja uma lesão aguda; portanto, se ele melhorar com fisioterapia, mantenho o tratamento conservador.","Resumindo: não acho que seja uma lesão aguda; sendo assim, se ele melhorar com fisioterapia, mantenho o tratamento conservador."],"why":"Cierre de caso con los tres bloques de la semana en una sola respiración."}
+  ],
+  "vocab": [
+    ["adiar", "aplazar"],
+    ["remarcar", "reprogramar la fecha"],
+    ["converter para", "reconvertir a"],
+    ["a piora funcional", "el empeoramiento funcional"],
+    ["rever a conduta", "replantear la actitud terapéutica"],
+    ["o desfecho", "el desenlace clínico"]
+  ],
+  "mission": "Graba dos minutos presentando el caso más difícil de la semana: identificación con \"trata-se de\", hipótesis con \"não acho que seja\", plan con \"se ... mostrar\" y una discrepancia cortés. Escúchate y marca cada calco del español."
+}
+]
+}

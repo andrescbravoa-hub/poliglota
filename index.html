@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Poliglota Clínico</title>
+<meta name="description" content="Portugués brasileño e inglés médico para cirujano de hombro y codo.">
+<meta name="theme-color" content="#0f1720">
+<meta name="color-scheme" content="dark light">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>
+/* CSS crítico inline: primer pintado sin esperar a app.css */
+:root{--bg:#0f1720;--bg2:#16212c;--card:#1b2836;--line:#2a3b4d;--tx:#e8eef4;--tx2:#9db0c2;--ac:#2fb8a0;--ok:#3ddc84;--bad:#ff6b6b;--warn:#ffb454;--topH:61px}
+@media (prefers-color-scheme:light){:root{--bg:#f4f7fa;--bg2:#fff;--card:#fff;--line:#d8e2ec;--tx:#12222f;--tx2:#516375;--ac:#127f6c}}
+html[data-theme=dark]{--bg:#0f1720;--bg2:#16212c;--card:#1b2836;--line:#2a3b4d;--tx:#e8eef4;--tx2:#9db0c2;--ac:#2fb8a0}
+html[data-theme=light]{--bg:#f4f7fa;--bg2:#fff;--card:#fff;--line:#d8e2ec;--tx:#12222f;--tx2:#516375;--ac:#127f6c}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+#top{position:sticky;top:0;z-index:40;background:var(--bg2);border-bottom:1px solid var(--line);padding:calc(env(safe-area-inset-top) + 8px) 12px 8px}
+#bar{display:flex;align-items:center;gap:10px;min-height:44px}
+#app{padding:14px 12px calc(env(safe-area-inset-bottom) + 90px);max-width:720px;margin:0 auto}
+.sk{height:14px;border-radius:7px;background:var(--card);margin:12px 0}
+button{font:inherit;color:inherit}
+</style>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<header id="top">
+  <div id="bar">
+    <button id="back" class="ico" aria-label="Volver" hidden>‹</button>
+    <div id="crumb">
+      <strong id="ttl">Poliglota Clínico</strong>
+      <span id="sub"></span>
+    </div>
+    <div id="streak" title="Racha de días consecutivos" hidden></div>
+  </div>
+  <div id="alert" hidden role="status"></div>
+</header>
+
+<main id="app" aria-live="polite">
+  <div class="sk" style="width:60%"></div>
+  <div class="sk" style="width:90%"></div>
+  <div class="sk" style="width:75%"></div>
+</main>
+
+<div id="accents" hidden></div>
+
+<noscript><p style="padding:16px">Esta aplicación necesita JavaScript.</p></noscript>
+
+<script src="js/storage.js" defer></script>
+<script src="js/audio.js" defer></script>
+<script src="js/drill.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

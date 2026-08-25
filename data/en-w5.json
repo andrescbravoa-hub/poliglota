@@ -1,0 +1,217 @@
+{
+"course": "en",
+"w": 5,
+"title": "Presenting a case",
+"days": [
+{
+  "d": 25,
+  "w": 5,
+  "title": "La estructura de una presentación de caso",
+  "rule": {
+    "h": "Una presentación de caso en inglés va siempre en el mismo orden y cada bloque tiene su frase de entrada",
+    "body": "Opening line, chief complaint, history of present illness, past medical history, examination, imaging y plan. El auditorio inglés escucha esperando ese orden, así que si lo cambias se pierde aunque tu gramática sea impecable. Aprende la frase que abre cada bloque y el resto sale solo.",
+    "pairs": [
+      ["This is a patient of 62 years old with pain in the shoulder", "This is a 62-year-old right-hand-dominant woman with shoulder pain"],
+      ["He assisted to the emergency room after the fall", "He presented to the emergency room after the fall"],
+      ["In the physical exam we found a positive Jobe test", "On examination, he had a positive Jobe test"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"La frase de apertura estándar de un caso suena así...","opts":["This is a patient of 62 years old with pain in the shoulder","This is a 62-year-old right-hand-dominant woman with a two-year history of shoulder pain","I present you the case of a woman, 62 years, with shoulder pain"],"a":1,"why":"El inglés empaqueta edad, dominancia manual y duración en una sola frase de apertura."},
+    {"t":"mc","q":"El motivo de consulta se llama ___ en una presentación formal.","opts":["main problem","chief complaint","principal symptom"],"a":1,"why":"\"Chief complaint\" es el término fijo del bloque y no admite sinónimos improvisados."},
+    {"t":"tr","q":"Presento el caso de un hombre de 54 años, diestro, albañil de oficio.","a":["I'll present the case of a 54-year-old right-hand-dominant man who works as a bricklayer.","This is a 54-year-old right-hand-dominant man who works as a bricklayer."],"why":"La dominancia y el trabajo van en la primera frase porque condicionan todo el plan."},
+    {"t":"fix","q":"The patient assisted to the emergency room two days after the fall.","a":["The patient presented to the emergency room two days after the fall.","The patient came to the emergency room two days after the fall."],"why":"\"Assist\" es ayudar y para acudir a un sitio el inglés usa \"present to\" o \"come to\"."},
+    {"t":"listen","q":"This is a 62-year-old right-hand-dominant woman with a two-year history of right shoulder pain.","a":["This is a 62-year-old right-hand-dominant woman with a two-year history of right shoulder pain."],"why":"Es la frase de apertura que vas a repetir en cada caso, así que tiene que salir de memoria."},
+    {"t":"tr","q":"En sus antecedentes destacan diabetes tipo 2 e hipertensión.","a":["His past medical history is significant for type 2 diabetes and hypertension.","His past medical history includes type 2 diabetes and hypertension."],"why":"\"Significant for\" es la fórmula fija con la que se abre el bloque de antecedentes."},
+    {"t":"fix","q":"In the physical exam we found a positive Jobe test and a painful arc.","a":["On examination, he had a positive Jobe test and a painful arc.","On physical examination, he had a positive Jobe test and a painful arc."],"why":"El bloque de exploración se abre con \"on examination\" y no con una traducción literal del español."},
+    {"t":"listen","q":"On examination, he had a painful arc and weakness in external rotation.","a":["On examination, he had a painful arc and weakness in external rotation."],"why":"Fíjate en que el hallazgo va con \"had\" y no con un verbo calcado de \"presentar\"."},
+    {"t":"mc","q":"¿Qué bloque va justo después de la history of present illness?","opts":["el plan","los antecedentes","las imágenes"],"a":1,"why":"El orden fijo coloca los antecedentes antes de la exploración y de las imágenes."},
+    {"t":"tr","q":"Las radiografías simples no mostraron artrosis glenohumeral.","a":["Plain radiographs showed no glenohumeral arthritis.","The plain X-rays did not show any glenohumeral arthritis."],"why":"El inglés prefiere negar dentro del objeto con \"showed no\" antes que negar el verbo."}
+  ],
+  "vocab": [
+    ["chief complaint", "motivo de consulta"],
+    ["history of present illness", "historia de la enfermedad actual"],
+    ["past medical history", "antecedentes personales"],
+    ["right-hand-dominant", "diestro"],
+    ["to present to the ER", "acudir a urgencias"],
+    ["workup", "estudio diagnóstico"]
+  ],
+  "mission": "Coge el último caso que presentaste en la reunión del jueves y dilo en voz alta en inglés en menos de noventa segundos, respetando los siete bloques en orden. Grábate y comprueba que ninguno se te queda fuera."
+},
+{
+  "d": 26,
+  "w": 5,
+  "title": "Anamnesis y exploración en voz alta",
+  "rule": {
+    "h": "El paciente \"reports\" y \"denies\", y los hallazgos objetivos \"were noted\"",
+    "body": "El inglés clínico se apoya en cuatro moldes: he reports night pain, he denies numbness, he was noted to have weakness, on examination he had. No traduzcas \"refiere\" por \"refers\" ni \"niega\" por \"negates\": son dos calcos que te delatan en la primera frase. Con estos cuatro moldes cubres casi toda la anamnesis.",
+    "pairs": [
+      ["He refers pain in the shoulder at night", "He reports pain in the shoulder at night"],
+      ["He negates numbness in the hand", "He denies numbness in the hand"],
+      ["Was found that he had weakness in external rotation", "He was noted to have weakness in external rotation"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"___ night pain that wakes him up two or three times.","opts":["He refers","He reports","He refers to"],"a":1,"why":"El paciente \"reports\" sus síntomas y \"refer\" en inglés es derivar a otro médico."},
+    {"t":"mc","q":"El equivalente clínico de \"niega parestesias\" es...","opts":["he negates paresthesias","he denies numbness or tingling","he refuses paresthesias"],"a":1,"why":"El inglés hablado prefiere \"numbness or tingling\" a la palabra técnica y usa \"deny\"."},
+    {"t":"fix","q":"The patient refers night pain and difficulty sleeping on that side.","a":["The patient reports night pain and difficulty sleeping on that side.","He reports night pain and difficulty sleeping on that side."],"why":"\"Refer\" en inglés es derivar a otro médico y lo que el paciente hace es \"report\"."},
+    {"t":"fix","q":"He negates numbness or tingling in the fingers.","a":["He denies numbness or tingling in the fingers.","He denies any numbness or tingling in the fingers."],"why":"\"Negate\" es anular algo lógicamente y el verbo de la anamnesis es \"deny\"."},
+    {"t":"tr","q":"Refiere dolor nocturno desde hace seis meses y niega traumatismo previo.","a":["He reports night pain for the past six months and denies any previous trauma.","He has had night pain for six months and denies any prior trauma."],"why":"Los dos verbos de la anamnesis aparecen encadenados igual que en un informe real."},
+    {"t":"listen","q":"He reports pain with overhead activity and denies any locking or catching.","a":["He reports pain with overhead activity and denies any locking or catching."],"why":"\"Locking\" y \"catching\" son los dos síntomas mecánicos que siempre hay que preguntar."},
+    {"t":"listen","q":"He was noted to have a positive belly-press test and marked internal rotation weakness.","a":["He was noted to have a positive belly-press test and marked internal rotation weakness."],"why":"\"Was noted to have\" atribuye el hallazgo a otro explorador o a un registro previo."},
+    {"t":"tr","q":"En la exploración presentaba una pérdida de rotación externa pasiva.","a":["On examination, he had a loss of passive external rotation.","On examination, passive external rotation was limited."],"why":"El inglés no usa \"presented\" para los hallazgos y resuelve con \"had\" o con voz pasiva."},
+    {"t":"mc","q":"\"Was noted to have\" se usa sobre todo para...","opts":["lo que el paciente cuenta en la consulta","un hallazgo objetivo de otro explorador o de un registro previo","lo que el paciente niega"],"a":1,"why":"La pasiva marca distancia porque el hallazgo no lo has objetivado tú."},
+    {"t":"fix","q":"In the exam of today he has weakness in external rotation.","a":["On examination today, he has weakness in external rotation.","On examination today, he had weakness in external rotation."],"why":"\"In the exam of today\" es orden español y el molde inglés es \"on examination today\"."}
+  ],
+  "vocab": [
+    ["to report a symptom", "referir un síntoma"],
+    ["to deny", "negar"],
+    ["numbness", "adormecimiento"],
+    ["tingling", "hormigueo"],
+    ["to be noted to have", "objetivarse / constatarse"],
+    ["catching", "enganche / resalte"]
+  ],
+  "mission": "En el ambulatorio de mañana, después de cada paciente escribe dos líneas en inglés en tu libreta con la fórmula \"he reports... and denies...\". Al final de la mañana léelas todas seguidas en voz alta."
+},
+{
+  "d": 27,
+  "w": 5,
+  "title": "Matizar: hedging clínico",
+  "rule": {
+    "h": "En inglés académico casi nada \"is\": las cosas \"appear to be\" y los hallazgos \"are suggestive of\"",
+    "body": "Afirmar en seco suena arrogante y además es indefendible en el turno de preguntas. \"It appears\", \"is suggestive of\", \"would favor\" y \"cannot be ruled out\" te dejan margen sin sonar inseguro. \"We elected to\" es la forma culta de decir que elegiste esa opción entre varias razonables, no que no tenías otra.",
+    "pairs": [
+      ["The MRI says a full-thickness tear", "The MRI is suggestive of a full-thickness tear"],
+      ["We decided to do a reverse arthroplasty", "We elected to perform a reverse arthroplasty"],
+      ["Infection is not possible in this case", "Infection cannot be completely ruled out in this case"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"The MRI ___ a full-thickness tear of the supraspinatus.","opts":["says","is suggestive of","tells"],"a":1,"why":"Una prueba de imagen no habla, sugiere o muestra."},
+    {"t":"mc","q":"\"We elected to\" transmite que...","opts":["no había ninguna otra opción","elegiste esa opción entre varias razonables","lo pidió el paciente"],"a":1,"why":"Implica que hubo alternativas y que la decisión fue deliberada."},
+    {"t":"fix","q":"The X-ray says there is a glenohumeral arthritis.","a":["The X-ray is suggestive of glenohumeral arthritis.","The X-ray shows glenohumeral arthritis."],"why":"Además del verbo, \"arthritis\" es incontable y no lleva artículo indefinido."},
+    {"t":"fix","q":"It is obvious that this patient needs a reverse arthroplasty.","a":["It appears that this patient would benefit from a reverse arthroplasty.","This patient would probably benefit from a reverse arthroplasty."],"why":"\"Obvious\" cierra la discusión y en un congreso conviene dejarse margen."},
+    {"t":"tr","q":"Los hallazgos son sugestivos de una rotura parcial de la cara articular.","a":["The findings are suggestive of a partial articular-sided tear.","The findings suggest a partial articular-sided tear."],"why":"\"Articular-sided\" es el término que usa la literatura para la cara articular."},
+    {"t":"tr","q":"Optamos por una reparación artroscópica de una sola hilera.","a":["We elected to perform an arthroscopic single-row repair.","We elected to do a single-row arthroscopic repair."],"why":"\"Elect to\" es el verbo que usa la descripción operatoria en inglés americano."},
+    {"t":"listen","q":"The findings are suggestive of a partial tear, but a full-thickness lesion cannot be ruled out.","a":["The findings are suggestive of a partial tear, but a full-thickness lesion cannot be ruled out."],"why":"Es la frase completa de matiz que necesitas al comentar una resonancia dudosa."},
+    {"t":"listen","q":"Given his age and his job, we elected to repair the cuff rather than replace the joint.","a":["Given his age and his job, we elected to repair the cuff rather than replace the joint."],"why":"\"Given\" abre la justificación y \"rather than\" contrasta las dos opciones sin repetir el verbo."},
+    {"t":"mc","q":"¿Cuál es la forma más prudente de referirse a una posible infección?","opts":["Infection is impossible here","Infection cannot be completely ruled out","There is no infection for sure"],"a":1,"why":"Descartar del todo algo que no has cultivado es lo que te hunde en las preguntas."},
+    {"t":"tr","q":"Yo me inclinaría por una prótesis invertida en un paciente de esa edad.","a":["I would favor a reverse arthroplasty in a patient of that age.","I would lean toward a reverse arthroplasty in a patient of that age."],"why":"\"Would favor\" da tu opinión sin convertirla en una norma para todos."}
+  ],
+  "vocab": [
+    ["to be suggestive of", "ser sugestivo de"],
+    ["to elect to", "optar por"],
+    ["to rule out", "descartar"],
+    ["to favor", "inclinarse por"],
+    ["findings", "hallazgos"],
+    ["borderline", "en el límite / dudoso"]
+  ],
+  "mission": "Coge la discusión de un paper de manguito que tengas a mano y subraya cada verbo matizado que encuentres. Luego reescribe en voz alta tres frases tuyas del último caso usando \"is suggestive of\", \"we elected to\" y \"cannot be ruled out\"."
+},
+{
+  "d": 28,
+  "w": 5,
+  "title": "Cifras y estadística dichas en voz alta",
+  "rule": {
+    "h": "Las cifras hay que decirlas, no leerlas: point zero three, one point four, twenty-two out of thirty-four",
+    "body": "El decimal es \"point\" y las cifras que van detrás se dicen sueltas: 0,03 es \"point zero three\" o \"zero point zero three\", nunca \"zero coma zero three\". Las proporciones llevan \"out of\" y los porcentajes van en singular: ninety-five percent. Ensáyalo en voz alta antes del congreso, porque las cifras leídas a la española son lo que más te delata.",
+    "pairs": [
+      ["a p value of zero coma zero three", "a p value of point zero three"],
+      ["twenty-two of thirty-four patients", "twenty-two out of thirty-four patients"],
+      ["ninety-five percents of the cases", "ninety-five percent of the cases"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"En voz alta, una p de 0,03 se dice...","opts":["a p value of zero comma zero three","a p value of point zero three","a p value of point three"],"a":1,"why":"El decimal en inglés es \"point\" y cada cifra de detrás se dice suelta."},
+    {"t":"mc","q":"Un hazard ratio de 1,4 se dice ___ en voz alta.","opts":["one comma four","one point four","one and four"],"a":1,"why":"La coma decimal española se convierte en \"point\" al hablar."},
+    {"t":"tr","q":"Veintidós de treinta y cuatro pacientes volvieron al deporte.","a":["Twenty-two out of thirty-four patients returned to sport.","Twenty-two of the thirty-four patients returned to sport."],"why":"La proporción hablada lleva \"out of\" y el número no se lee dígito a dígito."},
+    {"t":"tr","q":"El resultado fue significativo, con un valor p de 0,01.","a":["The result was significant, with a p value of point zero one.","The result was significant, with a p value of zero point zero one."],"why":"Las dos formas se oyen en congresos y las dos evitan la coma española."},
+    {"t":"listen","q":"The mean Constant score improved from forty-two to eighty-six at two years.","a":["The mean Constant score improved from forty-two to eighty-six at two years."],"why":"\"Improved from X to Y\" es el molde con el que se cuenta cualquier escala funcional."},
+    {"t":"listen","q":"We found a p value of point zero three and a hazard ratio of one point four.","a":["We found a p value of point zero three and a hazard ratio of one point four."],"why":"Es la frase exacta que tienes que poder decir sin mirar la diapositiva."},
+    {"t":"listen","q":"The mean follow-up was thirty-eight months, with a range of twenty-four to sixty.","a":["The mean follow-up was thirty-eight months, with a range of twenty-four to sixty."],"why":"El seguimiento se da en meses y el rango se dice con \"to\", no con guion."},
+    {"t":"fix","q":"The complication rate was of a fifteen percent in our series.","a":["The complication rate was fifteen percent in our series.","The complication rate was fifteen percent in this series."],"why":"El calco de \"fue de un quince por ciento\" mete un \"of\" y un artículo que el inglés no lleva."},
+    {"t":"fix","q":"We followed the patients during a mean of two years and a half.","a":["We followed the patients for a mean of two and a half years.","The patients were followed for a mean of two and a half years."],"why":"La duración va con \"for\" y el medio se coloca delante del sustantivo."},
+    {"t":"mc","q":"El intervalo de confianza del 95% se dice en voz alta...","opts":["a ninety-five percent confidence interval","a confidence interval of ninety-five percents","an interval of confidence of ninety-five percent"],"a":0,"why":"El porcentaje va delante como adjetivo y en singular, sin la ese del plural."}
+  ],
+  "vocab": [
+    ["p value", "valor p"],
+    ["hazard ratio", "cociente de riesgos"],
+    ["confidence interval", "intervalo de confianza"],
+    ["mean follow-up", "seguimiento medio"],
+    ["out of", "de entre, en una proporción"],
+    ["range", "rango de valores"]
+  ],
+  "mission": "Abre la tabla de resultados del último paper que leíste y lee en voz alta todas las cifras de una fila entera, incluidos los decimales y los intervalos, sin mirar el texto. Repite hasta que no se te escape ninguna coma española."
+},
+{
+  "d": 29,
+  "w": 5,
+  "title": "Respuestas cortas y defender tu plan",
+  "rule": {
+    "h": "Defender tu plan es reconocer el punto del otro y devolverlo con datos propios",
+    "body": "\"That's a fair point\" desarma la crítica sin darle la razón entera. \"In our hands\" te deja hablar de tus resultados sin entrar a discutir la literatura. \"Our threshold for\" explica cuándo indicas algo sin sonar dogmático. Y las respuestas cortas nunca son un \"yes\" a secas: son \"yes, we did\" o \"no, it wasn't\".",
+    "pairs": [
+      ["You are wrong, our results are good", "That's a fair point, but in our hands the results have been good"],
+      ["Did you use a graft? Yes", "Did you use a graft? Yes, we did"],
+      ["We always operate on these patients", "Our threshold for surgery in these patients is low"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Ante una crítica en el turno de preguntas, ___ reconoce el punto sin renunciar a tu postura.","opts":["You are wrong","That's a fair point","I don't agree at all"],"a":1,"why":"Aceptar la objeción antes de responder te compra credibilidad y tiempo."},
+    {"t":"mc","q":"\"In our hands\" sirve sobre todo para...","opts":["hablar de tus propios resultados sin discutir la literatura","criticar la técnica del que pregunta","citar un metaanálisis reciente"],"a":0,"why":"Delimita tu afirmación a tu serie y así nadie puede rebatirla con otros datos."},
+    {"t":"fix","q":"That's a fair point, but in our hands the reverse works very good.","a":["That's a fair point, but in our hands the reverse has worked very well.","That's a fair point, but in our hands the reverse works very well."],"why":"\"Good\" es adjetivo y para modificar al verbo hace falta el adverbio \"well\"."},
+    {"t":"fix","q":"Our threshold for surgery in these patients are quite low.","a":["Our threshold for surgery in these patients is quite low."],"why":"El sujeto es \"threshold\" y no \"patients\", así que el verbo va en singular."},
+    {"t":"tr","q":"Es una objeción razonable, pero en nuestra experiencia la reparación ha funcionado bien en pacientes jóvenes.","a":["That's a fair point, but in our hands the repair has worked well in young patients.","That's a fair point, but in our hands repair has done well in young patients."],"why":"El present perfect marca que el resultado sigue vigente en tu serie."},
+    {"t":"tr","q":"Nuestro umbral para operar es más bajo en pacientes que trabajan por encima de la cabeza.","a":["Our threshold for surgery is lower in overhead workers.","Our threshold for operating is lower in patients who work overhead."],"why":"\"Threshold for\" evita el dogmatismo de decir que siempre operas."},
+    {"t":"listen","q":"That's a fair point, and I'd say it depends on how much fatty infiltration you see.","a":["That's a fair point, and I'd say it depends on how much fatty infiltration you see.","That's a fair point, and I would say it depends on how much fatty infiltration you see."],"why":"\"It depends on how much\" te deja matizar sin comprometerte a una cifra."},
+    {"t":"listen","q":"We haven't compared the two techniques directly, so I can only speak from our own experience.","a":["We haven't compared the two techniques directly, so I can only speak from our own experience.","We have not compared the two techniques directly, so I can only speak from our own experience."],"why":"Admitir el límite del estudio antes de que lo hagan ellos desactiva la pregunta."},
+    {"t":"mc","q":"\"Did you use a bone graft?\" — la respuesta corta correcta es...","opts":["Yes, we used","Yes, we did","Yes, we do it"],"a":1,"why":"La respuesta corta repite el auxiliar de la pregunta y no el verbo principal."},
+    {"t":"tr","q":"Todavía no tenemos datos a largo plazo, así que solo puedo hablar de dos años de seguimiento.","a":["We don't have long-term data yet, so I can only speak to two years of follow-up.","We don't have long-term results yet, so I can only comment on two years of follow-up."],"why":"\"Speak to\" es el verbo académico para referirse a los datos que sí tienes."}
+  ],
+  "vocab": [
+    ["a fair point", "una objeción razonable"],
+    ["in our hands", "en nuestra experiencia"],
+    ["threshold", "umbral"],
+    ["to speak to the data", "referirse a unos datos concretos"],
+    ["long-term data", "datos a largo plazo"],
+    ["overhead worker", "trabajador con actividad por encima de la cabeza"]
+  ],
+  "mission": "Pídele a un residente que te haga tres preguntas hostiles en inglés sobre tu último caso y responde cada una empezando por \"that's a fair point\" y cerrando con \"in our hands\". Cronométrate: menos de veinte segundos por respuesta."
+},
+{
+  "d": 30,
+  "w": 5,
+  "title": "Revisión: el caso completo de principio a fin",
+  "rule": {
+    "h": "Hoy encadenas todo: apertura, anamnesis, matices, cifras y defensa del plan",
+    "body": "Las frases de hoy son largas a propósito, porque en un congreso nadie te deja parar cada seis palabras. Junta la frase de apertura, la exploración con \"was noted to have\", la imagen con \"is suggestive of\", las cifras dichas en voz alta y una respuesta que defienda tu plan sin cerrarte puertas.",
+    "pairs": [
+      ["I present the case of a man of 58 years that assisted to consult", "I'll present a 58-year-old right-hand-dominant man who presented to our clinic"],
+      ["The MRI says a massive tear and we decided a reverse", "The MRI is suggestive of a massive tear, so we elected to perform a reverse arthroplasty"],
+      ["The p was of zero coma zero two", "The p value was point zero two"]
+    ]
+  },
+  "ex": [
+    {"t":"listen","q":"This is a 58-year-old right-hand-dominant man who presented to our clinic with six months of night pain and weakness.","a":["This is a 58-year-old right-hand-dominant man who presented to our clinic with six months of night pain and weakness."],"why":"Apertura completa con dominancia, motivo y duración en una sola respiración."},
+    {"t":"listen","q":"On examination, he was noted to have a positive external rotation lag sign and marked atrophy of the infraspinatus.","a":["On examination, he was noted to have a positive external rotation lag sign and marked atrophy of the infraspinatus."],"why":"Junta el molde de la exploración con dos hallazgos que pesan en la decisión."},
+    {"t":"tr","q":"La resonancia sugiere una rotura masiva retraída, aunque no se puede descartar del todo que sea reparable.","a":["The MRI is suggestive of a massive retracted tear, although we cannot completely rule out that it is repairable.","The MRI is suggestive of a massive retracted tear, although reparability cannot be completely ruled out."],"why":"Encadena el hedging de la imagen con la reserva sobre la reparabilidad."},
+    {"t":"fix","q":"In the physical exam of today he refers pain and negates numbness in the hand.","a":["On examination today, he reports pain and denies numbness in the hand.","On examination today, he reported pain and denied numbness in the hand."],"why":"Hay tres calcos del español seguidos en la misma frase corta."},
+    {"t":"tr","q":"Veintiocho de treinta y seis pacientes recuperaron la elevación activa completa a los dos años.","a":["Twenty-eight out of thirty-six patients regained full active elevation at two years.","Twenty-eight of the thirty-six patients recovered full active elevation at two years."],"why":"Proporción hablada con \"out of\" y resultado funcional en la misma frase."},
+    {"t":"listen","q":"The mean follow-up was forty-one months and the p value for the difference in Constant score was point zero two.","a":["The mean follow-up was forty-one months and the p value for the difference in Constant score was point zero two."],"why":"Dos cifras dichas en voz alta seguidas, que es donde se te traba la lengua."},
+    {"t":"fix","q":"We decided to do a reverse because in our hands works very good in this group.","a":["We elected to perform a reverse arthroplasty because in our hands it has worked very well in this group.","We elected to do a reverse arthroplasty because in our hands it has worked very well in this group."],"why":"Falta el sujeto \"it\", el adverbio correcto es \"well\" y el registro pide \"elected to\"."},
+    {"t":"mc","q":"En la discusión, ¿qué frase te deja mejor margen?","opts":["It is obvious that a repair would have failed","A repair would probably have failed in this tear pattern","A repair always fails in this tear pattern"],"a":1,"why":"El condicional con \"probably\" afirma sin convertirlo en una ley general."},
+    {"t":"tr","q":"Es una objeción razonable, pero nuestro umbral para la prótesis invertida es más bajo en mayores de setenta años.","a":["That's a fair point, but our threshold for reverse arthroplasty is lower in patients over seventy.","That's a fair point, but our threshold for a reverse is lower in patients older than seventy."],"why":"Reconocer y matizar en la misma frase es el molde de respuesta que más vas a usar."},
+    {"t":"mc","q":"¿Cuál es el orden correcto de los bloques de la presentación?","opts":["chief complaint, plan, examination, imaging","opening line, chief complaint, history, past medical history, examination, imaging, plan","examination, opening line, imaging, chief complaint, plan"],"a":1,"why":"Ese orden es el que espera el auditorio y el que evita que tengas que volver atrás."}
+  ],
+  "vocab": [
+    ["lag sign", "signo del retraso"],
+    ["retracted tear", "rotura retraída"],
+    ["repairable", "reparable"],
+    ["active elevation", "elevación activa"],
+    ["fatty infiltration", "infiltración grasa"],
+    ["to regain", "recuperar"]
+  ],
+  "mission": "Presenta entero en inglés, de pie y en voz alta, un caso tuyo de rotura masiva: apertura, anamnesis, exploración, imagen matizada, cifras de tu serie y una respuesta a la pregunta \"why not a repair?\". Grábalo y escúchalo entero una vez."
+}
+]
+}

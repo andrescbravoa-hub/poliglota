@@ -1,0 +1,217 @@
+{
+"course": "pt",
+"w": 8,
+"title": "Português informal e gaúcho",
+"days": [
+{
+  "d": 43,
+  "w": 8,
+  "title": "Fala real: cê, tá, né, pra, tô",
+  "rule": {
+    "h": "El brasileño reduce todo al hablar: você a cê, está a tá, para a pra, estou a tô",
+    "body": "Nadie dice en el pasillo lo que está escrito en el prontuário. Las reducciones no son \"hablar mal\": son el registro normal entre colegas, y no usarlas es lo que te marca como extranjero. Añade dos piezas que valen oro: \"tem\" en lugar de \"há\" para decir hay, y \"cadê\" para preguntar dónde está algo.",
+    "pairs": [
+      ["Onde está o prontuário do leito 12?", "Cadê o prontuário do leito 12?"],
+      ["Você vai para o congresso, não é verdade?", "Cê vai pro congresso, né?"],
+      ["Há duas cirurgias marcadas para amanhã.", "Tem duas cirurgias marcadas pra amanhã."]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"— ___ o residente? Tá todo mundo esperando. — Foi buscar o arco.","opts":["Cadê","Onde é","Qual é"],"a":0,"why":"\"Cadê\" concentra en una palabra el \"onde está\" y es lo único que se oye en el hospital"},
+    {"t":"fix","q":"Eu estou com pressa e eu vou para o centro cirúrgico agora.","a":["Tô com pressa e vou pro centro cirúrgico agora.","Estou com pressa e vou pro centro cirúrgico agora."],"why":"Dos sujetos de más y dos formas de libro donde el habla real reduce a \"tô\" y \"pro\""},
+    {"t":"tr","q":"¿Hay alguien en la sala de yesos ahora?","a":["Tem alguém na sala de gesso agora?","Tem gente na sala de gesso agora?"],"why":"El brasileño hablado usa \"tem\" para el \"hay\" español y deja \"há\" para lo escrito"},
+    {"t":"listen","q":"Tô indo pro ambulatório agora, qualquer coisa me chama.","a":["Tô indo pro ambulatório agora, qualquer coisa me chama.","Estou indo pro ambulatório agora, qualquer coisa me chama."],"why":"\"Qualquer coisa me chama\" es la fórmula fija para decir que estás disponible"},
+    {"t":"mc","q":"Não tem mais ninguém no plantão, ___?","opts":["não é verdade","né","verdade"],"a":1,"why":"\"Né\" es la contracción de \"não é\" y cierra casi cualquier frase brasileña"},
+    {"t":"fix","q":"Há três pacientes esperando desde as sete da manhã.","a":["Tem três pacientes esperando desde as sete da manhã.","Tem três pacientes esperando desde as sete."],"why":"Escrito \"há\" está perfecto, pero dicho en voz alta suena a locutor de telediario"},
+    {"t":"tr","q":"Es como una tendinitis, pero más profunda.","a":["É tipo uma tendinite, só que mais profunda.","É tipo uma tendinite, mas mais profunda."],"why":"\"Tipo\" funciona como el \"como\" aproximativo y \"só que\" es el \"pero\" del habla"},
+    {"t":"mc","q":"¿Cuál de estas frases le dirías al residente en el pasillo?","opts":["Você está com tempo agora, por gentileza?","Cê tá com um tempinho agora?","Tu estás com tempo agora?"],"a":1,"why":"Entre colegas se reduce y se pide en diminutivo, que suaviza el pedido"},
+    {"t":"fix","q":"Depois eu te falo, agora eu estou meio sem tempo.","a":["Depois te falo, agora tô meio sem tempo.","Depois eu te falo, agora tô meio sem tempo."],"why":"\"Meio sem tempo\" ya es informal, así que el \"estou\" completo desentona en la misma frase"},
+    {"t":"listen","q":"Tipo assim, a dor dele piorou de noite, aí a gente pediu a tomografia.","a":["Tipo assim, a dor dele piorou de noite, aí a gente pediu a tomografia."],"why":"\"Aí\" encadena la consecuencia igual que el \"entonces\" español y aparece en cada relato oral"}
+  ],
+  "vocab": [
+    ["cadê", "¿dónde está? (habla real)"],
+    ["tá", "está (forma reducida)"],
+    ["cê", "você reducido"],
+    ["pra", "para (reducido)"],
+    ["tipo", "o sea, como (muletilla)"],
+    ["aí", "entonces (encadena el relato)"]
+  ],
+  "mission": "Hoy en el pasillo pídele algo a un residente usando \"cadê\", \"tá\" y \"pra\" en tres frases seguidas. Si se te escapa \"onde está\" o \"para o\", repite la frase entera en versión reducida."
+},
+{
+  "d": 44,
+  "w": 8,
+  "title": "Gauchês: bah, tchê, tri e o \"tu vai\"",
+  "rule": {
+    "h": "En Porto Alegre se usa \"tu\", pero con el verbo en tercera persona: tu vai, tu viu, tu quer",
+    "body": "El \"tu vais\" de la gramática no existe en la calle gaúcha: aquí se dice \"tu vai\", \"tu viu\", \"tu pode\". A eso súmale bah para la sorpresa, tchê como vocativo, tri como intensificador y guri o guria para chico y chica. Con un paciente mayor o con el jefe de servicio, baja el gauchês y pasa a \"o senhor\" y a frases completas, porque ahí suena a exceso de confianza.",
+    "pairs": [
+      ["Tu vais ao congresso em Gramado?", "Tu vai no congresso em Gramado?"],
+      ["Nossa, o menino é muito legal.", "Bah, o guri é tri legal."],
+      ["Tu viste o exame do paciente do leito 8?", "Tu viu o exame do paciente do leito 8?"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"___ no plantão de sábado? Preciso trocar com alguém.","opts":["Tu vais","Tu vai","Tu ir"],"a":1,"why":"El gaúcho de Porto Alegre mantiene el pronombre \"tu\" pero conjuga el verbo en tercera persona"},
+    {"t":"fix","q":"Tu queres tomar um chimarrão depois da visita?","a":["Tu quer tomar um chimarrão depois da visita?","Quer tomar um chimarrão depois da visita?"],"why":"La conjugación de libro delata que aprendiste el \"tu\" en una tabla y no en la Santa Casa"},
+    {"t":"tr","q":"¿Viste la resonancia que te mandé anoche?","a":["Tu viu a ressonância que eu te mandei ontem à noite?","Tu viu a ressonância que te mandei ontem à noite?"],"why":"\"Tu viu\" es la pregunta gaúcha por excelencia y el pronombre va delante del verbo"},
+    {"t":"listen","q":"Bah, tchê, essa cirurgia foi tri complicada, durou quatro horas.","a":["Bah, tchê, essa cirurgia foi tri complicada, durou quatro horas."],"why":"\"Tri\" sustituye a \"muito\" y va siempre pegado al adjetivo"},
+    {"t":"mc","q":"— Tu acha que o chefe libera a sala às três? — ___, ele nunca libera.","opts":["Capaz","Com certeza","Claro que sim"],"a":0,"why":"En Rio Grande do Sul \"capaz\" niega y significa ni de broma, al revés de lo que sugiere la palabra"},
+    {"t":"fix","q":"Bah, tchê, o senhor tá com uma fratura tri feia aí.","a":["O senhor está com uma fratura bem feia aí.","O senhor está com uma fratura feia aí."],"why":"Con un paciente mayor el gauchês suena a falta de respeto y el registro tiene que subir"},
+    {"t":"tr","q":"El chaval de dieciséis años se volvió a luxar el hombro jugando al fútbol.","a":["O guri de dezesseis anos luxou o ombro de novo jogando futebol.","O guri de dezesseis anos deslocou o ombro de novo jogando futebol."],"why":"\"Guri\" es el chaval en gaúcho y \"de novo\" va después del verbo, nunca delante"},
+    {"t":"mc","q":"Levei a cuia e a bomba pra tomar ___ com os residentes na sala de descanso.","opts":["chimarrão","tereré","café com leite"],"a":0,"why":"La cuia y la bomba solo se usan para el chimarrão, que es el mate caliente gaúcho"},
+    {"t":"fix","q":"Tu vais ver a guria do leito 12 antes de ir embora?","a":["Tu vai ver a guria do leito 12 antes de ir embora?","Tu vai ver a guria do leito 12 antes de ir?"],"why":"Misma regla también con perífrasis: el auxiliar va en tercera persona"},
+    {"t":"listen","q":"O pai do guri é um bagual, carregou o filho no colo até a emergência.","a":["O pai do guri é um bagual, carregou o filho no colo até a emergência."],"why":"\"Bagual\" describe al tipo grande y bruto, y aquí es un elogio afectuoso"}
+  ],
+  "vocab": [
+    ["bah", "expresión gaúcha de sorpresa"],
+    ["tchê", "che, tío (vocativo gaúcho)"],
+    ["tri", "muy, súper"],
+    ["o guri / a guria", "el chaval / la chavala"],
+    ["capaz!", "¡qué va! (negación gaúcha)"],
+    ["bagual", "tipo grande y bruto"]
+  ],
+  "mission": "Ofrécele un chimarrão a alguien del servicio y aguanta dos minutos de charla usando \"tu vai\", \"tu viu\" y un \"bah\". Después repite la misma información a un paciente mayor con \"o senhor\" y frases completas, para sentir el cambio de registro."
+},
+{
+  "d": 45,
+  "w": 8,
+  "title": "Telefone e zap",
+  "rule": {
+    "h": "Al teléfono se dice \"alô\", se \"atende\" la llamada y se \"desliga\", y en el móvil todo pasa por el zap",
+    "body": "\"Atender\" es contestar el teléfono y \"desligar\" es colgar; el \"diga\" español no existe. En Brasil el audio de WhatsApp sustituye a media conversación, así que \"me manda um áudio\" y \"me chama no zap\" son frases de todos los días. Aprende también las abreviaturas del grupo del servicio: vc, tb, blz, pfv, obg, flw.",
+    "pairs": [
+      ["Diga? Quem fala?", "Alô? Quem tá falando?"],
+      ["Te mando uma mensagem de voz pelo WhatsApp.", "Te mando um áudio no zap."],
+      ["Estás conectado agora?", "Tu tá on agora?"]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"___? Quem tá falando?","opts":["Diga","Alô","Escuto"],"a":1,"why":"\"Alô\" es lo único que se dice al descolgar y el \"diga\" es calco directo del español"},
+    {"t":"tr","q":"Te mando un audio cuando salga de quirófano.","a":["Te mando um áudio quando eu sair do centro cirúrgico.","Te mando um áudio quando sair do centro cirúrgico."],"why":"Tras \"quando\" con valor de futuro va el futuro do subjuntivo, que aquí es \"sair\""},
+    {"t":"fix","q":"Eu vou te chamar por telefone depois que eu termine a cirurgia.","a":["Te ligo depois que eu terminar a cirurgia.","Eu te ligo depois que eu terminar a cirurgia."],"why":"Llamar por teléfono es \"ligar\" y tras \"depois que\" va \"terminar\", no el presente do subjuntivo"},
+    {"t":"listen","q":"Oi, tudo bem? Me chama no zap que eu te mando o laudo agora à tarde.","a":["Oi, tudo bem? Me chama no zap que eu te mando o laudo agora à tarde."],"why":"\"Me chama no zap\" no es llamar por voz sino escribir por WhatsApp"},
+    {"t":"mc","q":"En el grupo del servicio, un residente cierra el mensaje con \"flw\", que significa:","opts":["falou, o sea chao","por favor","falha no sistema"],"a":0,"why":"\"Falou\" es la despedida informal y en el chat se escribe sin vocales"},
+    {"t":"fix","q":"A ligação está cortando, eu não te escuto bem.","a":["A ligação tá cortando, não tô te ouvindo bem.","A ligação tá cortando, não tô te escutando bem."],"why":"El brasileño prefiere \"ouvir\" para lo que llega al oído y el gerundio para lo que pasa ahora mismo"},
+    {"t":"tr","q":"Se me acabó la batería, por eso no contesté.","a":["Acabou a bateria do celular, por isso não atendi.","Acabou a bateria, por isso eu não atendi."],"why":"\"Atender\" es contestar la llamada, y en Brasil el móvil es siempre \"celular\""},
+    {"t":"mc","q":"___ que eu já te ligo de volta em dois minutos.","opts":["Não desliga","Não pendura","Não desconecta"],"a":0,"why":"Colgar es \"desligar\" y el imperativo informal cae en la forma de \"você\""},
+    {"t":"fix","q":"Tu tá conectado agora? Eu te enviei três mensagens.","a":["Tu tá on agora? Te mandei três mensagens.","Tu tá on agora? Eu te mandei três mensagens."],"why":"\"Tá on\" es lo que se dice de quien está disponible en el chat y \"mandar\" gana a \"enviar\" en el habla"},
+    {"t":"listen","q":"Desculpa a demora, tava no centro cirúrgico e o celular ficou no armário.","a":["Desculpa a demora, tava no centro cirúrgico e o celular ficou no armário.","Desculpa a demora, estava no centro cirúrgico e o celular ficou no armário."],"why":"\"Desculpa a demora\" es la disculpa estándar por tardar en responder un mensaje"}
+  ],
+  "vocab": [
+    ["alô", "¿aló? (al descolgar)"],
+    ["o zap", "el WhatsApp"],
+    ["o áudio", "el mensaje de voz"],
+    ["atender", "contestar una llamada"],
+    ["desligar", "colgar"],
+    ["tá on", "está conectado"]
+  ],
+  "mission": "Mándale hoy un áudio de treinta segundos a un colega del servicio: saluda, pide algo concreto y despídete con \"falou\". Escúchalo antes de enviarlo y cuenta cuántas veces dijiste \"você\" en vez de \"cê\"."
+},
+{
+  "d": 46,
+  "w": 8,
+  "title": "Cafezinho, aniversário e despedidas",
+  "rule": {
+    "h": "Lo social del hospital funciona con fórmulas fijas: bora, valeu, parabéns, imagina, falou",
+    "body": "\"Bora\" abre cualquier invitación, \"valeu\" agradece entre colegas, \"imagina\" es el de nada de todos los días y \"falou\" cierra la jornada. Ojo con dos calcos caros: se dice \"parabéns\", no felicidades, y se dice \"convidar\", no invitar. Y cuando pasa el sobre para el regalo de alguien, eso se llama vaquinha.",
+    "pairs": [
+      ["Vamos a tomar um café depois da visita?", "Bora tomar um cafezinho depois da visita?"],
+      ["Felicidades pelo teu aniversário.", "Parabéns pelo teu aniversário."],
+      ["Muito obrigado por a ajuda de ontem.", "Valeu pela ajuda de ontem."]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"___ tomar um cafezinho antes da reunião de quinta?","opts":["Vamos a","Bora","Vamos para"],"a":1,"why":"\"Bora\" viene de \"vamos embora\" y es la manera natural de proponer algo entre colegas"},
+    {"t":"fix","q":"Vamos a comer um bolo na sala dos residentes, é o aniversário da Camila.","a":["Vamos comer um bolo na sala dos residentes, é o aniversário da Camila.","Bora comer um bolo na sala dos residentes, é o aniversário da Camila."],"why":"En portugués \"vamos\" ya lleva el infinitivo pegado y no admite la preposición del español"},
+    {"t":"tr","q":"Están haciendo una colecta para el regalo del jefe.","a":["Estão fazendo uma vaquinha pro presente do chefe.","Estão fazendo uma vaquinha para o presente do chefe."],"why":"\"Vaquinha\" es la colecta informal entre compañeros y no tiene equivalente literal"},
+    {"t":"listen","q":"Bora descer pro café? A gente ainda tem uns vinte minutos antes da reunião.","a":["Bora descer pro café? A gente ainda tem uns vinte minutos antes da reunião."],"why":"\"Uns vinte minutos\" con el artículo delante del número es la forma de decir unos veinte"},
+    {"t":"mc","q":"— Valeu por cobrir meu plantão ontem. — ___","opts":["Imagina, tranquilo","Por nada de nada","De nada, senhor"],"a":0,"why":"\"Imagina\" es el de nada informal y quita importancia al favor"},
+    {"t":"fix","q":"Muito obrigado por a ajuda de ontem no plantão.","a":["Muito obrigado pela ajuda de ontem no plantão.","Valeu pela ajuda de ontem no plantão."],"why":"\"Por\" más el artículo \"a\" se contrae obligatoriamente en \"pela\""},
+    {"t":"tr","q":"Me invitaron a un asado el sábado en casa del residente.","a":["Me convidaram pra um churrasco no sábado na casa do residente.","Me convidaram para um churrasco no sábado na casa do residente."],"why":"Invitar a alguien es \"convidar\" y el asado es \"churrasco\""},
+    {"t":"mc","q":"Al salir del hospital al final de la guardia le dices al equipo: ___","opts":["Falou, pessoal, até amanhã!","Adeus a todos","Que passem bem"],"a":0,"why":"\"Adeus\" en Brasil suena a despedida definitiva y \"que passem bem\" es de Portugal"},
+    {"t":"fix","q":"Felicidades pelo teu aniversário, guria!","a":["Parabéns pelo teu aniversário, guria!","Parabéns pelo aniversário, guria!"],"why":"\"Felicidades\" existe pero no se usa para felicitar el cumpleaños"},
+    {"t":"listen","q":"Manda um abraço pra tua esposa e diz que eu agradeço o doce que ela mandou.","a":["Manda um abraço pra tua esposa e diz que eu agradeço o doce que ela mandou."],"why":"\"Manda um abraço pra\" es la cortesía fija para incluir a la familia del otro"}
+  ],
+  "vocab": [
+    ["o cafezinho", "el café corto del pasillo"],
+    ["bora", "vamos (de vamos embora)"],
+    ["a vaquinha", "la colecta entre todos"],
+    ["convidar", "invitar"],
+    ["valeu", "gracias, vale"],
+    ["falou", "chao (despedida informal)"]
+  ],
+  "mission": "Baja hoy al café con alguien del equipo y arranca tú la invitación con \"bora tomar um cafezinho?\". Antes de irte del hospital despídete del grupo en voz alta con \"falou, pessoal, até amanhã\"."
+},
+{
+  "d": 47,
+  "w": 8,
+  "title": "Fora do hospital: churrasco, mercado, Uber, academia",
+  "rule": {
+    "h": "Fuera del hospital cambian las palabras: academia, trânsito, espeto, síndico, musculação",
+    "body": "Aquí es donde más calcos del español se cuelan, porque nadie te corrige. Tres trampas que valen la pena memorizar hoy: \"tráfico\" en portugués es narcotráfico y el de los coches es \"trânsito\", el gimnasio es \"academia\" y no ginásio, y las pesas son \"musculação\". En la churrascaria la carne llega en el espeto y el que manda en el edificio es el síndico.",
+    "pairs": [
+      ["Vou pedir um Uber para ir para o gimnásio.", "Vou pedir um Uber pra ir pra academia."],
+      ["Na churrascaria eu peço a conta ao camarero.", "Na churrascaria eu peço a conta pro garçom."],
+      ["No mercado o carro de compras estava quebrado.", "No mercado o carrinho tava quebrado."]
+    ]
+  },
+  "ex": [
+    {"t":"mc","q":"Depois do plantão vou treinar na ___ perto de casa.","opts":["academia","ginásia","gimnásio"],"a":0,"why":"En Brasil el gimnasio es \"academia\" y \"ginásio\" es el pabellón deportivo"},
+    {"t":"fix","q":"O motorista do Uber me disse que a rua estava com muito tráfico.","a":["O motorista do Uber falou que a rua tava com muito trânsito.","O motorista do Uber disse que a rua tava com muito trânsito."],"why":"\"Tráfico\" en portugués es el de drogas y el de los coches es \"trânsito\""},
+    {"t":"tr","q":"Pedí picaña al punto y ensalada de guarnición.","a":["Pedi picanha ao ponto e salada de acompanhamento.","Pedi picanha ao ponto com salada de acompanhamento."],"why":"El punto de la carne se dice \"ao ponto\" y la guarnición es \"acompanhamento\""},
+    {"t":"listen","q":"Bah, a fila do mercado no sábado de manhã é de meia hora, tchê.","a":["Bah, a fila do mercado no sábado de manhã é de meia hora, tchê."],"why":"La cola es \"fila\" y el súper es simplemente \"o mercado\" en el habla"},
+    {"t":"mc","q":"O ___ do condomínio avisou que vão trocar o elevador na segunda.","opts":["síndico","zelador","porteiro"],"a":0,"why":"El síndico es el vecino que administra el edificio y decide las obras"},
+    {"t":"fix","q":"Eu vou ao gimnásio três vezes por semana para fazer pesas.","a":["Vou na academia três vezes por semana pra fazer musculação.","Vou na academia três vezes por semana para fazer musculação."],"why":"Dos calcos en una frase corta: el gimnasio es \"academia\" y las pesas son \"musculação\""},
+    {"t":"tr","q":"Anoche jugué hasta tarde y hoy estoy muerto de sueño.","a":["Ontem à noite joguei até tarde e hoje tô morrendo de sono.","Ontem à noite joguei até tarde e hoje tô caindo de sono."],"why":"El brasileño dice que se está muriendo de sueño con gerundio, no con adjetivo"},
+    {"t":"mc","q":"Na churrascaria o garçom passa de mesa em mesa com o ___ de picanha.","opts":["espeto","garfo","palito"],"a":0,"why":"El espeto es la brocheta grande del rodízio y el garfo es el tenedor"},
+    {"t":"fix","q":"O taxista me deixou na porta do meu condomínio, mas o portero não abriu.","a":["O motorista me deixou na porta do meu prédio, mas o porteiro não abriu.","O motorista do Uber me deixou na porta do prédio, mas o porteiro não abriu."],"why":"El bloque donde vives es \"prédio\" y el condomínio es la comunidad, además de que \"portero\" lleva i"},
+    {"t":"listen","q":"Marquei o treino de pernas pras seis, depois passo no mercado pra comprar carvão.","a":["Marquei o treino de pernas pras seis, depois passo no mercado pra comprar carvão."],"why":"\"Pras\" es la contracción hablada de para as y aparece siempre con horas"}
+  ],
+  "vocab": [
+    ["a academia", "el gimnasio"],
+    ["o trânsito", "el tráfico de coches"],
+    ["o espeto", "el pincho del rodízio"],
+    ["o síndico", "el administrador del edificio"],
+    ["a musculação", "las pesas"],
+    ["o carrinho", "el carrito de la compra"]
+  ],
+  "mission": "Hoy en la academia, el mercado o el Uber arranca una conversación de un minuto entero en portugués informal con alguien que no conozcas. Al terminar apunta en el móvil las tres palabras que te faltaron y búscalas."
+},
+{
+  "d": 48,
+  "w": 8,
+  "title": "Revisão geral: oito semanas em frases longas",
+  "rule": {
+    "h": "Todo junto y sin pensar: sujeto suelto, pronombre delante, regência correcta, subjuntivo automático y registro elegido a propósito",
+    "body": "Hoy las frases son largas porque es ahí donde vuelve la interferencia del español. Cada ejercicio mezcla algo de las ocho semanas: orden de palabras, perfeito, ortografía, regência, clínica, subjuntivo e informal. La pregunta extra de hoy es siempre la misma: a quién se lo estás diciendo, porque la misma información se dice de tres maneras según sea el residente, el paciente o el chefe.",
+    "pairs": [
+      ["Se eu tiver tempo, eu vou te chamar pelo WhatsApp depois que eu termino.", "Se eu tiver um tempo, te chamo no zap depois que terminar."],
+      ["Eu me acostumei ao frio, mas ainda eu não me acostumo com o chimarrão amargo.", "Já me acostumei com o frio, mas ainda não me acostumei com o chimarrão amargo."],
+      ["Tu vais ver o paciente que se quixou de dor, não é verdade?", "Tu vai ver o paciente que se queixou de dor, né?"]
+    ]
+  },
+  "ex": [
+    {"t":"fix","q":"Eu acho que eu não vou no churrasco, porque eu ainda tenho três laudos que escrever e eu preciso passar no mercado.","a":["Acho que não vou no churrasco, porque ainda tenho três laudos pra escrever e preciso passar no mercado.","Acho que não vou no churrasco, porque ainda tenho três laudos para escrever e preciso passar no mercado."],"why":"Cuatro sujetos donde cabe uno y el \"que escrever\" del español, que en portugués pide \"para\""},
+    {"t":"tr","q":"Si el jefe libera la sala más temprano, te mando un audio y nos tomamos un café antes de la sesión del jueves.","a":["Se o chefe liberar a sala mais cedo, te mando um áudio e a gente toma um café antes da reunião de quinta.","Se o chefe liberar a sala mais cedo, te mando um áudio e a gente toma um café antes da reunião de quinta-feira."],"why":"\"Se\" con valor de futuro pide futuro do subjuntivo y \"a gente\" lleva el verbo en tercera persona"},
+    {"t":"listen","q":"Bah, tchê, o guri do leito 14 se queixou de dor a noite toda, mas ainda não fizeram a tomografia.","a":["Bah, tchê, o guri do leito 14 se queixou de dor a noite toda, mas ainda não fizeram a tomografia."],"why":"\"Queixar-se\" mantiene la preposición \"de\" y el pronombre va delante del verbo"},
+    {"t":"mc","q":"Vas a explicarle el diagnóstico a una señora de setenta y ocho años, ¿cómo empiezas?","opts":["Bah, dona Ivone, a senhora tá com o manguito tri rompido.","Dona Ivone, a senhora está com uma ruptura do manguito rotador, vou explicar com calma.","Dona Ivone, cê tá com o manguito arrebentado, tipo, bem feio."],"a":1,"why":"El informal aprendido esta semana es para colegas y con una paciente mayor el registro sube"},
+    {"t":"fix","q":"Ontem eu falei para o chefe que eu tinha operado o paciente que se quixou de dor no ombro depois da queda.","a":["Ontem falei pro chefe que tinha operado o paciente que se queixou de dor no ombro depois da queda.","Ontem falei para o chefe que tinha operado o paciente que se queixou de dor no ombro depois da queda."],"why":"Se escribe \"queixou\" con ei y los dos sujetos explícitos sobran en una sola idea"},
+    {"t":"tr","q":"Le dije a la familia que hoy no había nada que hacer, pero que mañana, si todo sale bien, le damos el alta.","a":["Falei pra família que hoje não tinha nada pra fazer, mas que amanhã, se tudo der certo, a gente dá alta pra ele.","Falei para a família que hoje não tinha nada para fazer, mas que amanhã, se tudo der certo, damos alta para ele."],"why":"\"Dar certo\" es salir bien y tras \"se\" de futuro vuelve el futuro do subjuntivo \"der\""},
+    {"t":"mc","q":"En la reunión de casos el chefe te pregunta si estás de acuerdo con la conducta y no lo estás, ¿qué dices?","opts":["Discordo totalmente, isso está errado.","Eu penso um pouco diferente, talvez valesse a pena considerar a artroscopia.","Capaz, tchê, isso não vai dar certo."],"a":1,"why":"Discrepar delante del jefe se hace con imperfecto do subjuntivo y condicional, que suavizan la objeción"},
+    {"t":"listen","q":"Depois que eu terminar o plantão passo na academia, mas capaz que eu acabe indo direto pra casa.","a":["Depois que eu terminar o plantão passo na academia, mas capaz que eu acabe indo direto pra casa."],"why":"Aquí conviven el futuro do subjuntivo y el \"capaz que\" gaúcho de la duda"},
+    {"t":"fix","q":"Bom dia, seu Antônio, cê tá tri melhor do ombro, né? Bah, tu vai poder voltar a trabalhar já.","a":["Bom dia, seu Antônio, o senhor está bem melhor do ombro, né? O senhor já vai poder voltar a trabalhar.","Bom dia, seu Antônio, o senhor está bem melhor do ombro? O senhor já vai poder voltar a trabalhar."],"why":"El error no es de gramática sino de registro: con un paciente mayor el gauchês suena a exceso de confianza"},
+    {"t":"tr","q":"Todavía no me acostumbré del todo a hablar así, pero cuando salgo del hospital ya me sale sin pensar.","a":["Ainda não me acostumei totalmente com esse jeito de falar, mas quando saio do hospital já sai sem pensar.","Ainda não me acostumei totalmente com esse jeito de falar, mas quando saio do hospital já vem sem pensar."],"why":"\"Acostumar-se\" pide \"com\" y no \"a\", que es la regência que más se te escapa"}
+  ],
+  "vocab": [
+    ["dar certo", "salir bien"],
+    ["o jeito de falar", "la manera de hablar"],
+    ["dar alta", "dar el alta"],
+    ["a conduta", "el manejo clínico"],
+    ["seu / dona", "don / doña (trato respetuoso)"],
+    ["capaz que", "a lo mejor, vaya a ser que"]
+  ],
+  "mission": "Graba dos versiones del mismo caso en el móvil: una como se la contarías al residente tomando café y otra como se la presentarías al chefe en la reunión del jueves. Escúchalas seguidas y marca los puntos donde se te mezclaron los dos registros."
+}
+]
+}

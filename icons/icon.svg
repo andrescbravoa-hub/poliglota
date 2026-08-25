@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Poliglota Clinico">
+  <rect width="512" height="512" rx="112" fill="#0f1720"/>
+  <g fill="none" stroke-width="38" stroke-linecap="round">
+    <path d="M 176 393 A 158 158 0 0 1 176 119" stroke="#2fb8a0"/>
+    <path d="M 336 119 A 158 158 0 0 1 336 393" stroke="#3aa6d8"/>
+  </g>
+  <text x="256" y="256" fill="#e8eef4" font-family="Segoe UI, Arial, Helvetica, sans-serif"
+        font-size="172" font-weight="700" text-anchor="middle" dominant-baseline="central">PC</text>
+</svg>
